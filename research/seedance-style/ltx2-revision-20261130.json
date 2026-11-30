@@ -1,0 +1,153 @@
+{
+  "date": "2026-11-30",
+  "version": "0.7",
+  "status": "passed",
+  "source_comparison": {
+    "original_ltx_commit": "bd92a5f408eb8c99f8c05e9fe2fcaaec8b56b638",
+    "local_ltx_head": "c3a7efb18256cba2d76cc32f5b47811d7c9ad642"
+  },
+  "addressed_review_items": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "references": {
+    "labels": 308,
+    "references": 286,
+    "missing": [],
+    "duplicates": []
+  },
+  "theory_files_unchanged": 44,
+  "books": {
+    "Seedance25": {
+      "pages": 139,
+      "bytes": 4035473,
+      "errors": [],
+      "undefined_references": [],
+      "missing_glyphs": [],
+      "overfull_boxes": [],
+      "broken_internal_links": [],
+      "text_outside_page": [],
+      "rendered_pages": 139
+    },
+    "StabelDiffusion": {
+      "pages": 205,
+      "bytes": 5669382,
+      "errors": [],
+      "undefined_references": [],
+      "missing_glyphs": [],
+      "overfull_boxes": [],
+      "broken_internal_links": [],
+      "text_outside_page": [],
+      "rendered_pages": 205
+    }
+  },
+  "new_content_pages": {
+    "Seedance25": {
+      "文本间传播": [
+        78
+      ],
+      "751": [
+        24,
+        70,
+        81,
+        84,
+        121
+      ],
+      "4.01": [
+        71,
+        121
+      ],
+      "第二阶段对象": [
+        71
+      ],
+      "文本读取偏置": [
+        56
+      ],
+      "零门控只保证新增残差初始为零": [
+        56
+      ]
+    },
+    "StabelDiffusion": {
+      "文本间传播": [
+        143
+      ],
+      "751": [
+        4,
+        89,
+        135,
+        146,
+        149,
+        186
+      ],
+      "4.01": [
+        136,
+        186
+      ],
+      "第二阶段对象": [
+        136
+      ],
+      "文本读取偏置": [
+        121
+      ],
+      "零门控只保证新增残差初始为零": [
+        121
+      ]
+    }
+  },
+  "visual_review": {
+    "network_plates": [
+      2,
+      5
+    ],
+    "seedance_pdf_pages": [
+      11,
+      19,
+      24,
+      47,
+      56,
+      57,
+      70,
+      71,
+      72,
+      77,
+      78,
+      79,
+      81,
+      84,
+      90,
+      91,
+      93,
+      120,
+      121
+    ],
+    "full_pdf_pages": [
+      121,
+      136,
+      143
+    ],
+    "result": "New equations, tables and diagrams inspected; no visual defects found."
+  },
+  "artifacts": {
+    "Seedance25.pdf": {
+      "sha256": "844739578537f2ce8878c413f09988eef97fbb35f012aef0810c182190148d00",
+      "bytes": 4035473
+    },
+    "StabelDiffusion.pdf": {
+      "sha256": "5741628a5f29881810043f10544e7afb5ceb2d7629b5e2dc4f5cc58849a75639",
+      "bytes": 5669382
+    },
+    "assets/seedance/figures/seedance25-inferred-network.pdf": {
+      "sha256": "1e21ff12ae458f1668420e3d88d515edcf0033189e982e24e631d501bc827638",
+      "bytes": 246004
+    },
+    "output/pdf/Seedance25-network.pdf": {
+      "sha256": "a1d5ad26ad3a365ea21c2cfc203b7696006f22126f2f640528cc4350b67a87ab",
+      "bytes": 246682
+    }
+  },
+  "scope": "Document, diagram and PDF revision only; no model weights downloaded, training performed or model quality measured."
+}

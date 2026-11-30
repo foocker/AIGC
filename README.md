@@ -12,9 +12,9 @@
 
 | 读物 | 内容与定位 | PDF | TeX |
 | --- | --- | --- | --- |
-| **自编 AIGC 完整书稿** | 手写数学笔记＋Seedance2.5完整方案人机梳理，包含扩散模型原理、部署与应用、音视频生成专题 | [203页](StabelDiffusion.pdf) | [源码](StabelDiffusion.tex) |
+| **自编 AIGC 完整书稿** | 手写数学笔记＋Seedance2.5完整方案人机梳理，包含扩散模型原理、部署与应用、音视频生成专题 | [205页](StabelDiffusion.pdf) | [源码](StabelDiffusion.tex) |
 | **扩散模型理论基础** | 保留原稿推导，补充生成目标、流匹配、最优传输与桥、引导对齐、快速生成及离散扩散 | [66页](AIGCTheory.pdf) | [源码](AIGCTheory.tex) |
-| **Seedance 2.5 专题** | 从完整候选网络出发，梳理表示、参考条件、联合模块、采样、长视频与训练流程 | [137页](Seedance25.pdf) | [源码](Seedance25.tex) |
+| **Seedance 2.5 专题** | 从完整候选网络出发，梳理表示、参考条件、联合模块、采样、长视频与训练流程 | [139页](Seedance25.pdf) | [源码](Seedance25.tex) |
 | **《扩散模型原理》中文初译** | 参考书 *The Principles of Diffusion Models* 的独立译本，基于 arXiv v3，含12章与4个附录 | [436页](the-principles-of-diffusion-models-zh/principles-diffusion-models-zh.pdf) | [源码与说明](the-principles-of-diffusion-models-zh/README.md) |
 
 ## 可以从这里开始
@@ -37,6 +37,8 @@
 自编书稿保留原有手写笔记的章节顺序、公式展开与图示，后续增补接在原稿基础上。[原理篇修订记录](docs/theory-update.md)和[理论补充对照](docs/theory-gaps.md)列出了新增内容及参考位置。
 
 Seedance2.5完整方案人机梳理参考 [multimodal-journey](https://github.com/foocker/multimodal-journey) 的 M00–M27，包含 VAE、流匹配、DiT、位置编码、联合音视频、多参考、编辑、长上下文、训练与推理。书中分别标注公开依据与候选设计；候选完整方案尚未经过模型训练验证。网络总图与正文顺序的说明见[专题修订记录](docs/seedance-style.md)。
+
+2026-11-30 的 v0.7 对照 LTX 原系列源码修订了文本因果依赖、分镜路由、精修阶段条件传递、音频长度和缓存预算，处理结果见[技术审阅记录](docs/seedance-ltx2-review-20261130.md)。
 
 《扩散模型原理》为非官方中文初译，本轮统一全书术语，重校前言、第一章和各章重点段落，并检查公式、引用和编译。逐段学术审校尚未完成。[译本说明](the-principles-of-diffusion-models-zh/README.md)记录了版本、来源和处理方式。
 

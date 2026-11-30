@@ -22,7 +22,7 @@
 
 \section{空间层怎样融合文字与画面}\label{seedance-m03-ux7a7aux95f4ux5c42ux600eux6837ux878dux5408ux6587ux5b57ux4e0eux753bux9762}
 
-MMDiT 再把文本也看成可更新的流。视觉与文本各自先经过归一化、QKV 投影和前馈网络，随后沿 token 维拼接，得到：
+MMDiT 再把文本也看成可更新的流。视觉与文本各自先经过归一化和 QKV 投影，再沿 token 维拼接，得到：
 
 \[
 Q=[Q_v;Q_c],\qquad K=[K_v;K_c],\qquad V=[V_v;V_c].

@@ -10,6 +10,7 @@
 - 参考与源条件沿后文 M07/M17/M27 的独立读取/残差候选路径，不把所有控制压成 AdaLN。
 - 噪声时间单列输入。图中 Norm 不指定是否自适应；省略具体时间参数化不等于断言模型没有 adaptive norm。
 - 长上下文整段联合生成是基线；另训的因果续写另标，不混为同一个推理模式。
+- 因果 MMDiT 派生版按时间块保存两分支各自的动态文本状态，文本读媒体、媒体读文本和文本间传播均满足 `b_k <= b_q`；历史文本不读取当前噪声块。缓存增加相应文本 K/V，不套用 LTX 只读文本 context 的四套媒体缓存清单。
 
 ## 原始材料核对
 
@@ -23,6 +24,6 @@
 
 “条件不走 AdaLN”在这里指文本与媒体的主要内容入口，不能扩写成“Seedance 从未使用 adaptive layer norm”。1.0 原文明确提到了它；2.5 的具体归一化与时间调制仍未确定。
 
-只修改图源与独立图册，不改书稿段落与既有章节顺序。
+2026-11-30 技术修订同步更新图源、书稿与独立图册；章节顺序沿用原稿。图版2保留整段联合结构，图版5明确其因果派生的文本状态与可见性。
 
 编译：`xelatex -interaction=nonstopmode -halt-on-error -output-directory=build/seedance-architecture figures/seedance-network-standalone.tex`。

@@ -40,15 +40,15 @@
 \node[box,text width=10.4cm] at (6.55,1.1)
   {Multishot MM-RoPE + 条件可见性 $B$\\整段联合去噪时不自动获得跨步历史 KV 缓存};
 
-\node[cond,text width=2.5cm] (h1) at (16.4,5.25) {Clean History\\$H_1$};
-\node[cond,text width=2.5cm] (h2) at (20.65,5.25) {Clean History\\$H_2$};
-\node[attn,text width=2.5cm] (ct) at (24.9,5.25) {Noisy Current\\$C_t$};
+\node[cond,text width=2.5cm] (h1) at (16.4,5.25) {History Block 1\\$H_1,\ h_c^{(1)}$};
+\node[cond,text width=2.5cm] (h2) at (20.65,5.25) {History Block 2\\$H_2,\ h_c^{(2)}$};
+\node[attn,text width=2.5cm] (ct) at (24.9,5.25) {Current Block\\$C_t,\ h_c^{(3)}$};
 \node[attn,text width=7.4cm] (cur) at (21.0,2.95)
-  {Current-block Attention\\读干净历史 + 当前块；两流使用相同时间边界};
+  {Block-causal Joint Attention\\文本与媒体均满足 $b_k\le b_q$；块内可双向};
 \draw[wire] (h1.south)--(cur.north west);
 \draw[wire] (h2.south)--(cur.north);
 \draw[wire] (ct.south)--(cur.north east);
 \node[lab,text width=10.5cm] at (21.0,1.1)
-  {块内可双向，块间不读未来；历史提交前按干净状态重算\\改变提示、参考或过去内容时重建受影响的缓存};
-\snNote{\snPlateRef{1--4}描述同一候选网络，\snPlateRef{5}说明调用顺序。基础方案先整段联合去噪；右下角是后文另行讨论的因果续写派生版，不能直接当成原基座的推理开关。固定 latent 与可缓存的隐藏特征也不同：声音流一旦读取当前视频，深层声音特征仍可能每步变化。}
+  {两分支各自按块保存文本状态；历史按零噪声重算再提交\\文本不共用可读未来的动态节点；条件变化时刷新缓存};
+\snNote{基础方案先整段联合去噪；右下角的因果派生版须另行训练。$h_c^{(b)}$代表该块两分支各自的文本状态；MMDiT须约束文本--媒体及文本间全部连接，并缓存历史文本K/V。LTX替代图使用只读文本context，不能直接套用同一缓存清单。固定音频latent后，声音流若读取当前视频，深层声音特征仍须逐步重算。}
 \end{tikzpicture}
