@@ -2,17 +2,28 @@
 \chapter{增量训练阶段与停止条件}\label{seedance-m13}
 \moduleinfo{M13}{增量路线与工程阅读；未运行教学代码}{\hyperref[src-seedance-1.0]{\texttt{seedance-1.0}}、\hyperref[src-seedance-1.5-pro]{\texttt{seedance-1.5-pro}}、\hyperref[src-wan-2.1]{\texttt{wan-2.1}}、\hyperref[src-long-context-tuning]{\texttt{long-context-tuning}}、\hyperref[src-dancegrpo]{\texttt{dancegrpo}}、\hyperref[src-rewarddance]{\texttt{rewarddance}}、\hyperref[src-diffsynth-code]{\texttt{diffsynth-code}}、\hyperref[src-longlive-code]{\texttt{longlive-code}}、\hyperref[src-ltx-code]{\texttt{ltx-code}}、\hyperref[src-dancegrpo-code]{\texttt{dancegrpo-code}}}
 
-接着沿上一章的 Wan 候选路线安排训练，保持它与联合音视频路线的权重及接口区别。
+在现有基座上补能力，最难的不是让 loss 下降，而是确认下降的 loss 代表真正的进步。
+新增的参考支路可能确实学会了读取身份，也可能只是主干被重新调整、学会了复制；
+编辑的保持误差变小，可能是编辑做得好，也可能是模型干脆不改了。
+训练规模越大、同时变化的东西越多，这些可能性就越难区分。
 
-上章给出了要增加哪些条件，这章接着看怎样训练。若从零训练视频基础模型，数据和预算都很大；若是在现有基座上补参考、局部编辑和多镜头，则可以先保留已学能力，把新增数据、梯度和损失接通，再逐项扩大任务。两种训练范围要先分清。
+训练范围也要先分清。从零训练视频基础模型，数据和预算都很大；
+在现有基座上补参考、局部编辑和多镜头，则可以先保留已学能力，把新增数据、梯度和损失接通，再逐项扩大任务。
+上一章给出了 Wan 路线要增加哪些条件，本章安排怎样训练它们。
+全章的思路是：\textbf{每个阶段只证明一件事，并且先定义好什么现象意味着停止}。
 
-下面仍以 Wan-2.1 T2V-1.3B 为候选。给出的参数用于开始试验，尚未经真实训练验证，后续是否增加规模，由各阶段测量结果决定。
-
-本流程面向较轻的视频增量试验。需要训练统一参考、编辑、结构条件和原生音视频时，采用单独的 \hyperref[seedance-m20]{联合候选训练配方}，与相应 \hyperref[seedance-m19]{完整架构} 配套；Wan 阶段的 latent、参数组和优化器状态不能直接挪用。
+\begin{evidence}
+本章仍以 Wan-2.1 T2V-1.3B 为候选，面向较轻的视频增量试验。
+给出的参数用于开始试验，尚未经真实训练验证；后续是否扩大规模，由各阶段的测量结果决定。
+需要训练统一参考、编辑、结构条件和原生音视频时，采用单独的 \hyperref[seedance-m20]{联合候选训练配方}，
+与相应的 \hyperref[seedance-m19]{完整架构} 配套；Wan 阶段的 latent、参数组和优化器状态不能直接挪用。
+文末列出的仓库是各自框架中的真实入口，环境、数据和权重按对应版本匹配，未在此执行训练。
+\end{evidence}
 
 \section{训练阶段为什么要分开}\label{seedance-m13-ux8badux7ec3ux9636ux6bb5ux4e3aux4ec0ux4e48ux8981ux5206ux5f00}
 
-典型生成系统先通过预训练学习宽分布，再用继续训练、高质量 SFT 和反馈优化强化能力；高分辨率精修模型也可能有自己的训练路径。
+分阶段是生成系统训练的常态。典型系统先通过预训练学习宽分布，再用继续训练、高质量 SFT 和反馈优化强化能力；
+高分辨率精修模型也可能有自己的训练路径。
 
 \begin{figure}
 \centering
@@ -20,19 +31,29 @@
 \caption{基础模型与精修模型的训练及推理组织 （论文示意，来源：seedance-1.0）}
 \end{figure}
 
-分阶段并不只是把一个大训练拆成几段。每一段可能改变数据分布、训练目标或可训练参数，同时要观察旧能力是否保留。预算有限时，先完成基座适配，比照搬某个基础模型的全部预训练规模更有实际意义。
+分阶段的价值在于每一段都改变一个可识别的东西：数据分布、训练目标或可训练参数，
+同时观察旧能力是否保留。这比把一个大训练机械地切成几段要多出一层含义。
+预算有限时，先完成基座适配，比照搬某个基础模型的全部预训练规模更有实际意义。
 
 \section{第一步：证明原版模型和数据链路正确}\label{seedance-m13-ux7b2cux4e00ux6b65ux8bc1ux660eux539fux7248ux6a21ux578bux548cux6570ux636eux94feux8defux6b63ux786e}
 
-先固定源码、模型、VAE、文本编码器、scheduler 和环境。运行原版生成与真实视频重建，保存固定种子的结果，再记精度、非确定性算子、显存和耗时。否则后面看到变化，连原来的对照是什么都不清楚。
+任何收益都要和一个对照比较，所以第一步是把对照本身做对。
+先固定源码、模型、VAE、文本编码器、scheduler 和环境。运行原版生成与真实视频重建，保存固定种子的结果，
+再记录精度、非确定性算子、显存和耗时。没有这一步，后面看到变化时，连原来的对照是什么都说不清。
 
-可先拿 32 个有权使用的真实样本调试，验证集按来源另留。暂时关掉随机增强与条件 dropout，观察能否过拟合，再换文本、移除参考，看输出是否对应变化。这不是泛化评价，而是在检查速度符号、latent 缩放和条件接线有没有错误。
+接着检查接线。可先拿 32 个有权使用的真实样本调试，验证集按来源另留。
+暂时关掉随机增强与条件 dropout，观察能否过拟合；再换文本、移除参考，看输出是否随之变化。
+这一步的目的是检查速度符号、latent 缩放和条件接线有没有错误，泛化要留到后面评价。
 
-再测有效样本/秒、有效 token/秒、step 时间、峰值显存和梯度范数。有了这些量，才能决定 batch、分辨率与预算；仅知道模型参数量，训练这笔账还没有算完。
+最后测吞吐：有效样本/秒、有效 token/秒、step 时间、峰值显存和梯度范数。
+有了这些量，才能决定 batch、分辨率与预算；只知道模型参数量，训练这笔账还没有算完。
 
 \section{第二步：只训练图片参考支路}\label{seedance-m13-ux7b2cux4e8cux6b65ux53eaux8badux7ec3ux56feux7247ux53c2ux8003ux652fux8def}
 
-参考阶段先固定原 VAE、文本编码器和主干，只更新参考投影、池化、角色嵌入与门控注意力。纯文本任务继续保留作回归，之后再用少量主干 LoRA 作对照。这样才能看出收益来自新增条件，还是来自主干被重新调整。
+参考阶段要回答的问题是：收益到底来自新增条件，还是来自主干被重新调整？
+为此先固定原 VAE、文本编码器和主干，只更新参考投影、池化、角色嵌入与门控注意力。
+纯文本任务继续保留作回归，之后再用少量主干 LoRA 作对照；两组结果一比，收益的来源就清楚了。
+起步配置如下：
 
 {\def\LTcaptype{table} % do not increment counter
 \small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
@@ -61,49 +82,75 @@
 \end{longtable}
 }
 
-全局 batch 由单卡 microbatch、梯度累积和卡数共同决定：
+表中的“有效全局 batch”不是某一个配置项，而是三者的乘积：
 
 \[
 B_{\mathrm{global}}=B_{\mathrm{micro}}\times K_{\mathrm{accum}}\times N_{\mathrm{GPU}}.
 \]
 
-目标 batch 为 8、每卡 microbatch 为 1 时，累积步数需与卡数匹配，不能简单使用向下取整悄悄改变有效 batch。损失应按有效元素归一化，避免长片或大图仅因 token 更多而主导更新。
+从式子可以看出，卡数一变，累积步数必须跟着变。
+目标 batch 为 8、每卡 microbatch 为 1 时，累积步数需与卡数匹配；
+若用向下取整凑数，有效 batch 会被悄悄改变。
+损失也应按有效元素归一化，避免长片或大图仅因 token 更多而主导更新。
 
-低分辨率可以降低验证成本，但形状合法不等于分布适配。身份改善、动作退化和纯文本回归都要通过固定任务集观察。随机裁剪、位置变换和更大分辨率应在基线正确后逐项加入，并同步变换 mask 与框。
+低分辨率能降低验证成本，但形状合法不等于分布适配。
+身份改善、动作退化和纯文本回归，都要通过固定任务集观察。
+随机裁剪、位置变换和更大分辨率，应在基线正确后逐项加入，并同步变换 mask 与框。
 
 \section{第三步：训练区域和区间编辑}\label{seedance-m13-ux7b2cux4e09ux6b65ux8badux7ec3ux533aux57dfux548cux533aux95f4ux7f16ux8f91}
 
-编辑阶段再增加源条件支路，读取源 latent、编辑与上下文 mask、指令及可选参考。先冻结已经验证的参考模块，在受控重渲染数据上检查，再逐步混入人工真实编辑对和弱监督对；监督可信度不同，不能一开始就当成同一类目标。
+编辑阶段新增源条件支路，读取源 latent、编辑与上下文 mask、指令及可选参考。
+关键是按监督的可信度分层引入数据：先冻结已经验证的参考模块，在受控重渲染数据上检查，
+再逐步混入人工真实编辑对和弱监督对。三类数据的可信度不同，从一开始就当作同一类目标，会把噪声当成信号学进去。
 
-起步任务可以是服装颜色、局部物体和背景替换；相机视角、全局光照和复杂遮挡另立切片。损失掩码、非目标保持损失以及最终像素合成要明确分工。latent 一致不保证像素无变化，外区直接复用也不保证边缘光照自然。
+任务也按难度分层。起步可以是服装颜色、局部物体和背景替换；相机视角、全局光照和复杂遮挡另立切片。
+损失掩码、非目标保持损失以及最终像素合成三者要明确分工，因为各自只保证一部分：
+latent 一致不保证像素无变化，外区直接复用也不保证边缘光照自然。
 
-目标变化、外区保持和时间边界需要一起看。如果只有保持误差变小，模型也可能只是在复制。没有同时改善时，先检查配对、mask 和任务约束，再考虑奖励设计，不能用一个更复杂的总分掩盖问题。
+验收时目标变化、外区保持和时间边界要一起看。只有保持误差变小，模型也可能只是在复制。
+三者没有同时改善时，先检查配对、mask 和任务约束，再考虑奖励设计；更复杂的总分只会掩盖问题。
 
 \section{第四步：扩大到场景级多镜头}\label{seedance-m13-ux7b2cux56dbux6b65ux6269ux5927ux5230ux573aux666fux7ea7ux591aux955cux5934}
 
-先做两镜头，再做四镜头，样本包含全局角色与环境、逐镜头动作、道具状态和时间顺序。按 token 预算组 batch，跨场景 packing 使用隔离 mask，避免不同故事互相读取。
+多镜头沿镜头数量逐步扩大：先做两镜头，再做四镜头。
+样本包含全局角色与环境、逐镜头动作、道具状态和时间顺序。
+按 token 预算组 batch，跨场景 packing 时使用隔离 mask，避免不同故事互相读取。
 
-异步噪声需要逐镜头噪声时间与相应调制。如果基座仅支持全局 timestep，必须增加并训练正确的逐 token 条件，而不是只替换 attention mask。
+镜头之间的异步噪声需要模型真正理解逐镜头的噪声时间。
+因此需要逐镜头噪声时间与相应的调制；如果基座仅支持全局 timestep，就必须增加并训练正确的逐 token 条件，
+只替换 attention mask 解决不了这个问题。
 
-联合双向模型先留下作对照，因果续写另存一个适配版本。缓存与完整重算等价之后再测速度；训练历史也逐步从真实转向自生成，观察条件分布如何变化。长程错误按时间分段记录，避免后段漂移被整段平均稀释。
+因果续写同样单独处理。联合双向模型先留作对照，因果续写另存一个适配版本。
+缓存与完整重算等价之后，才测速度；训练历史也逐步从真实转向自生成，观察条件分布如何变化。
+长程错误按时间分段记录，避免后段漂移被整段平均稀释。
 
 \section{第五步：把联合音频作为独立工程}\label{seedance-m13-ux7b2cux4e94ux6b65ux628aux8054ux5408ux97f3ux9891ux4f5cux4e3aux72ecux7acbux5de5ux7a0b}
 
-需要先确定音频 codec 和主干，明确采样率、token rate、延迟与授权数据。先冻结视频，训练音频及跨模态门控，再根据同步和音质收益决定是否联合解冻。
+联合音频涉及新的 codec、新的主干和新的数据，规模相当于另起一项工程。
+需要先确定音频 codec 和主干，明确采样率、token rate、延迟与授权数据。
+训练时先冻结视频，训练音频及跨模态门控，再根据同步和音质的收益决定是否联合解冻。
 
-缺失音轨的样本不计算音频目标，真实静音保留监督。嘴形、动作音效、语言、音色和音乐控制分别评估；不能只因为音轨时长对上，就认为联合生成已经正确。
+音频监督要区分“没有音轨”和“音轨是静音”：缺失音轨的样本不计算音频目标，真实静音则保留监督。
+嘴形、动作音效、语言、音色和音乐控制分别评估；音轨时长对上，只是联合生成正确的最低条件。
 
 \section{偏好优化和蒸馏放在哪一步}\label{seedance-m13-ux504fux597dux4f18ux5316ux548cux84b8ux998fux653eux5728ux54eaux4e00ux6b65}
 
-后训练先用高质量 SFT，再用固定候选检查奖励重排和人工判断是否一致。奖励可靠、任务分布稳定后，才讨论 RL 与低步数蒸馏。生成器、reward、数据和 student 都独立登记版本，否则比较过程中评价标准也在移动。
+偏好优化放在最后，因为它会放大评价信号里的任何偏差。
+后训练先用高质量 SFT，再用固定候选检查奖励重排和人工判断是否一致。
+奖励可靠、任务分布稳定后，才讨论 RL 与低步数蒸馏。
+生成器、reward、数据和 student 都独立登记版本，否则比较过程中评价标准本身也在移动。
 
-若奖励上涨但人工通过率下降，或者动作和构图趋于单一，应停止回滚。少步数 student 也需要与 teacher 比较身份、动作与交付可用率，不能只比较每秒出多少帧。
+停止条件同样要事先写好。若奖励上涨但人工通过率下降，或者动作和构图趋于单一，应停止并回滚。
+少步数 student 也需要与 teacher 比较身份、动作与交付可用率，每秒出多少帧只是其中一项。
 
 \section{怎样保证训练能恢复、成本能估算}\label{seedance-m13-ux600eux6837ux4fddux8bc1ux8badux7ec3ux80fdux6062ux590dux6210ux672cux80fdux4f30ux7b97}
 
-恢复训练时，真正要恢复的不是一份权重，而是某一步的完整状态：optimizer、scheduler、步数、随机状态、样本位置和梯度累积。可将中断后下一批的样本 ID 与损失同不中断运行对照。只加载模型再跑，可能得到可用结果，却还不等于沿同一轨迹续训。
+停止和回滚都依赖恢复，而真正要恢复的是某一步的完整状态，一份权重远远不够：
+optimizer、scheduler、步数、随机状态、样本位置和梯度累积都要在内。
+检验方法很直接：把中断后下一批的样本 ID 与损失，同不中断的运行对照。
+只加载模型再跑，可能得到可用的结果，却不等于沿同一轨迹续训。
 
-预算依据实测 step 时间计算：
+预算则依据实测的 step 时间计算。下式先由步数和单步耗时得到墙钟小时，再乘以卡数得到 GPU 小时：
 
 \[
 T_{\mathrm{hours}}=\frac{N_{\mathrm{steps}}t_{\mathrm{step}}}{3600},
@@ -111,8 +158,18 @@ T_{\mathrm{hours}}=\frac{N_{\mathrm{steps}}t_{\mathrm{step}}}{3600},
 C_{\mathrm{GPU\,hours}}=T_{\mathrm{hours}}N_{\mathrm{GPU}}.
 \]
 
-式子里的 GPU 时间还只是其中一项，数据制作、验证、存盘和失败重跑都要另计。学习率、batch、分辨率或更新参数范围一变，吞吐也可能变，所以预算应跟着实测更新，不能只从参数量推出固定小时数。
+式中起决定作用的是实测的 \(t_{\mathrm{step}}\)，而它会随学习率、batch、分辨率或更新参数范围变化，
+所以预算要跟着实测更新，从参数量推出固定小时数是靠不住的。
+这里的 GPU 时间也只是其中一项，数据制作、验证、存盘和失败重跑都要另计。
 
 \section{真实工程从哪里进入}\label{seedance-m13-ux771fux5b9eux5de5ux7a0bux4eceux54eaux91ccux8fdbux5165}
 
-LoRA 与全参训练先从 \href{https://github.com/modelscope/DiffSynth-Studio/blob/d32f72424cd22bc0ea8100cc57559149b4eac933/examples/wanvideo/model_training/train.py}{DiffSynth Wan train.py} 和 \href{https://github.com/modelscope/DiffSynth-Studio/blob/d32f72424cd22bc0ea8100cc57559149b4eac933/examples/wanvideo/model_training/lora/Wan2.1-T2V-1.3B.sh}{LoRA 配方} 阅读；流式长训练看 \href{https://github.com/NVlabs/LongLive/blob/31c70d9071cd7851d82939806dc9fac645fcabe5/LongLive1.0/pipeline/streaming_training.py}{LongLive1.0 streaming\_training}；联合音视频看 \href{https://github.com/Lightricks/LTX-2/blob/daa6b16fc7f0f1628f2c9e36a303e3312b333cc6/packages/ltx-trainer/README.md}{LTX trainer}；策略优化看 \href{https://github.com/XueZeyue/DanceGRPO/blob/15cc71d53cc2e6e18a68ee607d5fb6ba9a99e344/fastvideo/train_grpo_hunyuan.py}{DanceGRPO 视频训练}。这些是各自框架中的真实入口，环境、数据和权重按对应版本匹配，未在此执行训练。
+LoRA 与全参训练先从 \href{https://github.com/modelscope/DiffSynth-Studio/blob/d32f72424cd22bc0ea8100cc57559149b4eac933/examples/wanvideo/model_training/train.py}{DiffSynth Wan train.py} 和 \href{https://github.com/modelscope/DiffSynth-Studio/blob/d32f72424cd22bc0ea8100cc57559149b4eac933/examples/wanvideo/model_training/lora/Wan2.1-T2V-1.3B.sh}{LoRA 配方} 阅读；流式长训练看 \href{https://github.com/NVlabs/LongLive/blob/31c70d9071cd7851d82939806dc9fac645fcabe5/LongLive1.0/pipeline/streaming_training.py}{LongLive1.0 streaming\_training}；联合音视频看 \href{https://github.com/Lightricks/LTX-2/blob/daa6b16fc7f0f1628f2c9e36a303e3312b333cc6/packages/ltx-trainer/README.md}{LTX trainer}；策略优化看 \href{https://github.com/XueZeyue/DanceGRPO/blob/15cc71d53cc2e6e18a68ee607d5fb6ba9a99e344/fastvideo/train_grpo_hunyuan.py}{DanceGRPO 视频训练}。
+
+\begin{takeaways}
+\item 因为下降的 loss 可能来自复制或主干漂移，所以每个阶段只改变一个可识别的量，并保留冻结主干与 LoRA 两组对照来判断收益来源。
+\item 第一步先证明原版模型、数据链路和吞吐测量正确；小样本过拟合检查的是接线，泛化留给后面评价。
+\item 有效全局 batch 是 microbatch、累积步数与卡数的乘积，卡数一变累积就要跟着变；预算同样由实测 step 时间决定。
+\item 编辑要同时看目标变化、外区保持和时间边界；奖励上涨而人工下降、动作趋于单一时停止，并依靠完整状态恢复回滚。
+\item 两条候选路线的训练都已排好，下一章把这些局部机制与真实仓库的调用入口逐项对应起来。
+\end{takeaways}

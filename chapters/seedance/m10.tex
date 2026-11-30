@@ -2,73 +2,147 @@
 \chapter{推理优化与瓶颈分析}\label{seedance-m10}
 \moduleinfo{M10}{基础方法与机制解释}{\hyperref[src-seedance-1.0]{\texttt{seedance-1.0}}、\hyperref[src-seedance-1.5-pro]{\texttt{seedance-1.5-pro}}、\hyperref[src-rayflow]{\texttt{rayflow}}、\hyperref[src-adaspa]{\texttt{adaspa}}、\hyperref[src-seaweed-apt]{\texttt{seaweed-apt}}、\hyperref[src-longlive]{\texttt{longlive}}、\hyperref[src-wan21-code]{\texttt{wan21-code}}、\hyperref[src-diffsynth-code]{\texttt{diffsynth-code}}、\hyperref[src-longlive-code]{\texttt{longlive-code}}}
 
-速度输出进入采样回路后，再看哪些计算重复、哪些近似可以减少调用。
+上一章的采样器每走一步，就要调用一次网络、读一次速度。
+一段视频要走几十步，每步又要处理很长的序列，于是“太慢”成了最直观的抱怨，
+最直观的对策则是让采样器或主干更快。可是采样器更快，用户就一定等得更短吗？
 
-采样器更快，用户是不是就等得更短？先把整次请求写出来。输入解码、提示改写、参考编码、去噪、精修、VAE 解码、音轨处理、上传和排队，都可能占时间。若真正慢的部分没有改，优化一个已经很快的环节，总耗时也不会明显变化。
+不一定。一次请求里，输入解码、提示改写、参考编码、去噪、精修、VAE 解码、
+音轨处理、上传和排队都可能占时间。真正慢的部分如果没有动，
+优化一个本来就很快的环节，总耗时几乎不变。
+推理优化的难处因此不在于找到加速技巧，而在于\textbf{先知道时间花在哪里，
+再判断每种技巧改的是哪一项成本、又付出了什么}。
+本章沿这条线展开：先测量，再消除重复，然后分别看注意力、步数、VAE 与并行，
+最后用一个公式说明各处的加速为什么不能简单相乘。
 
-\section{用端到端路径建立测量基线}\label{seedance-m10-ux7528ux7aefux5230ux7aefux8defux5f84ux5efaux7acbux6d4bux91cfux57faux7ebf}
+\begin{evidence}
+本章讨论公开的通用推理方法：Seedance 1.0 与 1.5 pro 报告中涉及的加速方向、
+RayFlow、APT 等少步数路线，以及 Wan、DiffSynth 和 LongLive 的开源实现。
+TSCD、RayFlow 和 APT 等路线各自处理不同问题，整套系统的收益不能归结为其中一个模块。
+文中的预热与测量次数只是初步比较的建议，不能保证生产尾延迟已经稳定。
+所列代码入口来自不同基座，量化、稀疏和缓存不能在任意 checkpoint 上直接组合。
+\end{evidence}
 
-因此先按一次请求的实际顺序把耗时拆开：
+\section{时间到底花在哪里：先建立端到端基线}\label{seedance-m10-ux7528ux7aefux5230ux7aefux8defux5f84ux5efaux7acbux6d4bux91cfux57faux7ebf}
+
+优化的第一步是测量，而且要按一次请求的实际顺序把耗时拆开：
 
 \begin{verbatim}
 排队 → 输入处理 → 文本与参考编码 → 基础采样
      → 可选精修 → 视频/音频解码 → 编码混流 → 返回
 \end{verbatim}
 
-接着同时看墙钟与 GPU 内部时间。GPU 异步执行，计时边界不作同步，某段就可能显得异常便宜；冷启动、预热和缓存命中也要分开。否则拿热缓存结果解释所有请求，比较的起点已经不同。
+拆开之后，墙钟时间与 GPU 内部时间要同时看。GPU 是异步执行的：
+计时边界如果不做同步，某一段就会显得异常便宜。
+冷启动、预热和缓存命中也要分开记录；拿热缓存的结果解释所有请求，
+比较的起点就已经不同了。
 
-基本记录包括 GPU、精度、模型版本、分辨率、帧数、采样步数、CFG 分支、并发、batch、峰值显存，以及各阶段 p50/p95。试验可以先预热三次、测二十次，但这个样本量只适合初步比较，不能保证生产尾延迟已经稳定。
+一条可复现的基线至少记录这些量：GPU、精度、模型版本、分辨率、帧数、采样步数、
+CFG 分支、并发、batch、峰值显存，以及各阶段的 p50/p95。
+试验时可以先预热三次、再测二十次。这个样本量够做初步比较，
+生产环境的尾延迟则需要更多观测才能确认。
 
-\section{第一步是消除确实不变的重复工作}\label{seedance-m10-ux7b2cux4e00ux6b65ux662fux6d88ux9664ux786eux5b9eux4e0dux53d8ux7684ux91cdux590dux5de5ux4f5c}
+\section{最便宜的加速是什么：消除确实不变的重复}\label{seedance-m10-ux7b2cux4e00ux6b65ux662fux6d88ux9664ux786eux5b9eux4e0dux53d8ux7684ux91cdux590dux5de5ux4f5c}
 
-同一提示、参考图片和固定预处理的编码结果可以缓存，键中需要包括内容哈希、裁剪缩放、编码器与适配器版本。
+有了基线，最先该找的是“同样的东西算了好几遍”。
+同一提示、同一参考图片和固定预处理的编码结果，可以直接缓存；
+缓存键要包括内容哈希、裁剪缩放方式、编码器与适配器版本，
+任何一项变了，结果就不再是同一个计算。
 
-这里缓存的是固定输入的编码结果，和历史 K/V、跨去噪步的近似特征复用不同。后两者依赖隐藏状态，仅看文件是否变化还不够。每一种都先与关闭缓存的结果比较，确认复用的是同一个计算量，再讨论收益。
+这类缓存与另外两种复用性质不同。历史 K/V 和跨去噪步的近似特征复用，
+依赖的是隐藏状态，而隐藏状态会随噪声和上下文变化，只看输入文件有没有变是不够的。
+所以每一种复用都先与关闭缓存的结果对比，确认复用的确实是同一个计算量，再谈收益。
 
-\section{注意力优化主要解决哪一类成本}\label{seedance-m10-ux6ce8ux610fux529bux4f18ux5316ux4e3bux8981ux89e3ux51b3ux54eaux4e00ux7c7bux6210ux672c}
+\section{注意力优化减少的是哪一类成本}\label{seedance-m10-ux6ce8ux610fux529bux4f18ux5316ux4e3bux8981ux89e3ux51b3ux54eaux4e00ux7c7bux6210ux672c}
 
-Flash attention 改的是计算组织与显存访问，因此可以少保存中间量；完整 attention 的二次连接并没有因此消失。窗口或稀疏结构则直接改变可读范围，才减少连接数，同时也可能丢掉远距离信息。两类加速需要分别算。
+重复消除之后，剩下的主要是主干本身的计算，其中注意力最显眼。
+但“注意力加速”其实分两类，改的是不同的成本。
 
-GQA 主要缩小 K/V 投影与缓存，参数布局也随之改变，所以不能当作任意 MHA checkpoint 的无损选项。量化、融合与并行同样要注明作用对象，例如通信使用 FP8，不表示整个模型已经按 FP8 运行。
+Flash attention 改变的是计算的组织方式和显存访问：它分块计算，
+不必保存完整的中间矩阵，因此省显存、省带宽；
+完整注意力的二次连接仍然全部要算。
+窗口或稀疏结构则直接缩小每个 token 的可读范围，这才真正减少连接数，
+代价是可能丢掉远距离信息。两类加速的收益和风险都要分开计算。
 
-\section{步数减少为什么需要专门训练}\label{seedance-m10-ux6b65ux6570ux51cfux5c11ux4e3aux4ec0ux4e48ux9700ux8981ux4e13ux95e8ux8badux7ec3}
+其他技巧也要说清作用对象。GQA 主要缩小 K/V 投影与缓存，
+参数布局随之改变，所以它是一种结构选择，不能当作任意 MHA checkpoint 的无损开关。
+量化、融合与并行同理：例如通信使用 FP8，
+只说明通信这一环用了 FP8，整个模型未必按 FP8 运行。
 
-再看网络调用次数。未蒸馏模型从五十步直接减到四步，是用更粗的步长近似原来的场；另训一个四步 student，则是在重新学习少步映射。前一种做法没有自动得到后一种能力，步长增大后也更容易显露场的预测误差与积分误差。
+\section{步数能直接砍吗：少步数需要专门训练}\label{seedance-m10-ux6b65ux6570ux51cfux5c11ux4e3aux4ec0ux4e48ux9700ux8981ux4e13ux95e8ux8badux7ec3}
 
-蒸馏可以让 student 学习 teacher 的局部轨迹、跨时间一致性或预测分布；对抗与偏好监督还可用于改善少步数下的感知质量。TSCD、RayFlow 和 APT 等路线分别处理其中不同问题，不能将整套系统收益归结为一个模块。
+注意力决定每次调用多贵，步数决定调用多少次。把步数砍掉看似收益最大，
+但两种“少步数”是不同的事。未蒸馏模型从五十步直接减到四步，
+是用更粗的步长去近似原来的速度场；步长一大，场的预测误差和积分误差都会更明显。
+另训一个四步 student，则是重新学习一个少步映射。
+前一种做法并不会自动获得后一种能力。
 
-因此蒸馏前先固定 teacher、噪声约定、scheduler、CFG 与任务分布，再同时比较速度和高运动、手部、多参考、低光、长镜头的表现。teacher 已经给错身份或动作时，student 只是更快，不能由速度推出它会纠错。
+蒸馏的监督可以有几种来源：让 student 学习 teacher 的局部轨迹、
+跨时间的一致性，或者预测分布；对抗与偏好监督还能改善少步数下的感知质量。
+TSCD、RayFlow 和 APT 等路线分别针对其中不同的问题。
 
-\section{VAE、量化和并行怎样选择}\label{seedance-m10-vaeux91cfux5316ux548cux5e76ux884cux600eux6837ux9009ux62e9}
+因此，蒸馏之前要先固定 teacher、噪声约定、scheduler、CFG 与任务分布，
+蒸馏之后同时比较速度和困难情形：高运动、手部、多参考、低光、长镜头。
+还要记住 student 的上限来自 teacher：teacher 已经给错身份或动作时，
+student 只会更快地给出同样的错误，速度本身推不出纠错能力。
 
-VAE 靠近像素端的阶段可能占用较多时间和显存，可以考虑更窄解码器、时空分块或分辨率级联。分块需要历史特征或空间 overlap，必须检查接缝、色差和快速运动。
+\section{VAE、量化和并行：每一项都有自己的代价}\label{seedance-m10-vaeux91cfux5316ux548cux5e76ux884cux600eux6837ux9009ux62e9}
 
-量化应覆盖不同噪声区间和条件数量，尤其观察低噪末段的细节、细字和音频杂声。权重量化、激活量化和缓存量化分别测量，不将一个部分的误差结论推广到全部模块。
+主干变快以后，原本不起眼的环节会冒出来。VAE 靠近像素端的阶段
+可能占用较多时间和显存，可选的办法有更窄的解码器、时空分块或分辨率级联。
+分块解码需要历史特征或空间 overlap 才能接上，所以必须检查接缝、色差和快速运动。
 
-多卡可以增加容量，也可能降低延迟，但需要付通信成本；CPU offload 少占显存，又可能受 PCIe 限制。判断是否划算，要看具体设备与并发方式。模型能装进去，和一次请求能更快完成，并不是同一个结论。
+量化的误差并不均匀，评估要覆盖不同噪声区间和条件数量，
+尤其要看低噪末段的细节、细字和音频杂声。
+权重量化、激活量化和缓存量化分别测量，
+一个部分的误差结论不能推广到全部模块。
 
-\section{各模块加速倍数为什么不能直接相乘}\label{seedance-m10-ux5404ux6a21ux5757ux52a0ux901fux500dux6570ux4e3aux4ec0ux4e48ux4e0dux80fdux76f4ux63a5ux76f8ux4e58}
+多卡与卸载换来的是容量还是速度，要看具体情况。多卡可以增加容量，
+也可能降低延迟，但要付通信成本；CPU offload 少占显存，又可能受 PCIe 带宽限制。
+是否划算取决于具体设备与并发方式。
+要分清两个结论：“模型能装进去”说的是容量，“一次请求更快完成”说的是延迟，
+二者并不相同。
 
-设被优化部分原本占总耗时比例 \(f\)，该部分加速 \(s\) 倍，则整体加速比为：
+\section{各模块的加速倍数为什么不能直接相乘}\label{seedance-m10-ux5404ux6a21ux5757ux52a0ux901fux500dux6570ux4e3aux4ec0ux4e48ux4e0dux80fdux76f4ux63a5ux76f8ux4e58}
+
+前面每一节都在说“某一段变快了”，最后要回答的是整次请求快了多少。
+设被优化部分原本占总耗时的比例为 \(f\)，这一部分加速 \(s\) 倍，整体加速比为：
 
 \[
 S=\frac{1}{(1-f)+f/s}.
 \]
 
-例如 DiT 占总耗时 70\%，即便它加速四倍，整体也只有：
+这个式子的要点是：没被优化的 \(1-f\) 是整体加速的硬上限，\(s\) 再大也越不过 \(1/(1-f)\)。
+代入一个具体例子：DiT 占总耗时 70\%，即使它加速四倍，整体也只有：
 
 \[
 S=\frac{1}{0.3+0.7/4}\approx2.11.
 \]
 
-DiT 加速后，原来较小的 VAE 与输入处理就会占更大比例。所以下一个加速倍数的分母已经变了，不同模块、不同基线的数字不能任意相乘。网络求值次数、采样时间、吞吐和端到端延迟，都要保留各自的定义。
+四倍的局部加速，只换来约两倍的整体加速。更重要的是，DiT 变快以后，
+原来较小的 VAE 与输入处理在总耗时里的比例变大了，
+下一项优化的 \(f\) 已经不是原来的值。所以不同模块、不同基线下的加速倍数不能随意相乘。
+同理，网络求值次数、采样时间、吞吐和端到端延迟是四个不同的量，各自保留定义，不能互相替代。
 
-\section{用质量预算决定是否保留优化}\label{seedance-m10-ux7528ux8d28ux91cfux9884ux7b97ux51b3ux5b9aux662fux5426ux4fddux7559ux4f18ux5316}
+\section{加速值不值得保留，由质量预算决定}\label{seedance-m10-ux7528ux8d28ux91cfux9884ux7b97ux51b3ux5b9aux662fux5426ux4fddux7559ux4f18ux5316}
 
-每次只改变一个主要因素，固定任务、候选预算和可复用的随机条件，再做配对比较。先约定允许的质量变化与严重失败上限，避免看到结果后再放宽标准。
+速度可以用公式算，质量却要靠对照实验。做法是每次只改变一个主要因素，
+固定任务、候选预算和可复用的随机条件，做配对比较。
+允许的质量变化和严重失败的上限要事先约定，
+以免看到结果后再放宽标准。
 
-最后还要把结果带回交付。少步数省了十秒，若可用率下降，需要反复重生和额外审片，单位交付成本仍可能上升。加速方案的收益要连同这些新增工作一起算，不能只停在一次模型前向。
+最终的账要算到交付上。少步数省了十秒，如果可用率下降，
+带来反复重生成和额外审片，单位交付成本反而可能上升。
+加速方案的收益要连同这些新增工作一起计算，而不是停在一次模型前向上。
 
 \section{真实工程从哪里进入}\label{seedance-m10-ux771fux5b9eux5de5ux7a0bux4eceux54eaux91ccux8fdbux5165}
 
-基础采样与解码流程看 \href{https://github.com/Wan-Video/Wan2.1/blob/9737cba9c1c3c4d04b33fcad41c111989865d315/wan/text2video.py}{Wan text2video}，现成推理调用看 \href{https://github.com/modelscope/DiffSynth-Studio/blob/d32f72424cd22bc0ea8100cc57559149b4eac933/examples/wanvideo/model_inference/Wan2.1-T2V-1.3B.py}{DiffSynth 样例}，因果缓存看 \href{https://github.com/NVlabs/LongLive/blob/31c70d9071cd7851d82939806dc9fac645fcabe5/LongLive1.0/pipeline/causal_inference.py}{LongLive1.0}。先选择一个完整基线，再按具体瓶颈阅读对应模块；这些入口不意味着量化、稀疏和缓存可以在任意 checkpoint 上直接组合。
+读代码时，先选一个完整基线，再按测得的瓶颈去看对应模块。
+基础采样与解码流程看 \href{https://github.com/Wan-Video/Wan2.1/blob/9737cba9c1c3c4d04b33fcad41c111989865d315/wan/text2video.py}{Wan text2video}，现成推理调用看 \href{https://github.com/modelscope/DiffSynth-Studio/blob/d32f72424cd22bc0ea8100cc57559149b4eac933/examples/wanvideo/model_inference/Wan2.1-T2V-1.3B.py}{DiffSynth 样例}，因果缓存看 \href{https://github.com/NVlabs/LongLive/blob/31c70d9071cd7851d82939806dc9fac645fcabe5/LongLive1.0/pipeline/causal_inference.py}{LongLive1.0}。
+
+\begin{takeaways}
+\item 推理优化先是测量问题：只有按请求阶段拆出耗时，才知道哪一段值得优化。
+\item 加速技巧各改一类成本：Flash 省显存访问但不减连接，稀疏减连接却可能丢远程信息，GQA 改了参数布局。
+\item 少步数不能靠直接砍步得到，需要专门训练的 student，而 student 继承 teacher 的错误。
+\item 因为未优化部分构成硬上限，局部加速四倍可能只带来约两倍的整体收益，各模块倍数不能相乘。
+\item 加速是否保留，要按交付成本算。下一章就沿一次完整请求，把模型状态、参考缓存、解码与返工的资源逐项算清。
+\end{takeaways}

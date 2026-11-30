@@ -23,6 +23,16 @@
   {\small\textbf{材料 #1}\quad #2。\par
   参考：#3。固定版本与适用范围见末尾来源登记。\par}
   \medskip}
+% Knowledge-writing blocks: one evidence boundary per chapter, one takeaway list at the end.
+\newtcolorbox{evidence}{breakable,enhanced,colback=gray!6,colframe=gray!6,
+  borderline west={2pt}{0pt}{second},arc=0pt,boxrule=0pt,
+  left=8pt,right=6pt,top=4pt,bottom=4pt,before skip=8pt,after skip=10pt,
+  fontupper=\small,
+  before upper={\textcolor{second}{\textbf{已知与推测}}\quad}}
+\newenvironment{takeaways}{%
+  \section*{本章要点}
+  \begin{itemize}\setlength{\itemsep}{2pt}}{%
+  \end{itemize}}
 \newcommand{\sourceentry}[4]{%
   \par\medskip\phantomsection\label{src-#1}%
   \noindent\textbf{\texttt{#1}}\quad #2\par

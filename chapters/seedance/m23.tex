@@ -2,13 +2,28 @@
 \chapter{音视频编辑状态与四类掩码}\label{seedance-m23}
 \moduleinfo{M23}{候选设计与工程选型；组合效果待验证}{\hyperref[src-vace]{\texttt{vace}}、\hyperref[src-videocof]{\texttt{videocof}}、\hyperref[src-vincie-next]{\texttt{vincie-next}}、\hyperref[src-ltx-2]{\texttt{ltx-2}}、\hyperref[src-ltx-original-code]{\texttt{ltx-original-code}}、\hyperref[src-ltx-original-model]{\texttt{ltx-original-model}}}
 
-接着把源条件扩到音视频：分别决定哪条流、哪个区间需要更新，最终在哪个表示域保持原内容。
+同样叫“局部编辑”，改外套和改台词需要更新的东西完全不同。
+改外套时，声音可能要求逐采样保持；改台词时，声音必须变，嘴形还要跟上。
+所以“局部”二字推不出输入该怎样构造：哪条流进入去噪、哪个区间被更新、
+原内容最终在哪个表示域被保留，每一项都要单独决定。
 
-同样叫局部编辑，改外套与改台词需要更新的模态并不相同。前者可能要求声音逐采样保持；后者则要改变声音并让嘴形跟上。因此先定义保留规则，再决定视频和声音中哪些位置进入去噪，不能从“局部”二字直接推出同一种输入。
+上一章为画面编辑建立了源条件接口；本章把它扩展到音视频。
+思路仍是在同一个音视频主干上增加干净源条件和区域支路，
+关键在于\textbf{先定义保留规则，再决定去噪状态}：
+严格外区由最终合成保持，几何不再对齐的任务另按语义检查。
 
-这里仍在同一音视频主干上增加干净源条件和区域支路。严格外区由最终合成保持，几何不再对齐的任务另按语义检查。下面把这个候选过程逐步写出，尚未经过实际训练。
+\begin{evidence}
+本章是候选设计，尚未经过实际训练，组合效果待验证。
+它借用 VACE 的条件组织、VideoCoF 的区域中间表示，以及 LTX 系列的开源代码与模型；
+已有的 LTX 视频 IC-LoRA 策略只是实现起点，文中的音频状态、区域损失和最终合成需要另外接入。
+关于原系列编解码器，已知的只是视频 encoder 时间因果；这并不推出 decoder 不读未来。
+状态构造的机制代码仅作说明。
+\end{evidence}
 
-\section{一次编辑保存四类mask}\label{seedance-m23-ux4e00ux6b21ux7f16ux8f91ux4fddux5b58ux56dbux7c7bmask}
+\section{一次编辑为什么要保存四类 mask}\label{seedance-m23-ux4e00ux6b21ux7f16ux8f91ux4fddux5b58ux56dbux7c7bmask}
+
+编辑在不同阶段问的是不同的问题：注意力里谁能读谁？采样器改哪些位置？
+损失算哪些预测？交付文件替换哪些像素？每个问题对应一类 mask：
 
 {\def\LTcaptype{table} % do not increment counter
 \small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
@@ -35,30 +50,46 @@
 \end{longtable}
 }
 
-四种 mask 虽可从同一用户范围派生，作用却不相同。VAE 有时间感受野，模型工作区往往比最终替换区大；甚至可以先生成整个目标，再只合成一个小区域。共用一份不加说明的 mask，就把这些区别抹掉了。
+四类 mask 可以从同一个用户范围派生，大小却经常不同。VAE 有时间感受野，
+模型工作区往往比最终替换区大；极端时甚至可以先生成整个目标，再只合成一个小区域。
+共用一份不加说明的 mask，这些区别就被抹掉了。
 
-\section{从时间戳到latent不是简单除八}\label{seedance-m23-ux4eceux65f6ux95f4ux6233ux5230latentux4e0dux662fux7b80ux5355ux9664ux516b}
+\section{从时间戳到 latent，为什么不是简单除以八}\label{seedance-m23-ux4eceux65f6ux95f4ux6233ux5230latentux4e0dux662fux7b80ux5355ux9664ux516b}
 
-用户区间使用共同媒体时钟的半开区间 \([a,b)\)。视频帧由PTS选择，音频按采样时间选择；VFR视频先建立真实重采样映射。
+四类 mask 都从用户区间出发，而用户区间是物理时间。
+它使用共同媒体时钟上的半开区间 \([a,b)\)：视频帧按 PTS 选择，音频按采样时间选择；
+VFR 视频先建立真实的重采样映射。
 
-latent先保存原生位置网格边界，工作区选择与 \([a,b)\) 相交的token，再依据encoder、源塔与decoder的实际感受野扩张。位置网格只用于时间对应，不表示某个token只依赖或只影响这段像素。空间mask按主体跟踪传播，并考虑下采样与卷积覆盖；只取中心点可能漏掉边缘。
+落到 latent 上，要分两步。先按 latent 保存的原生位置网格边界，选出与 \([a,b)\) 相交的 token；
+再依据 encoder、源塔与 decoder 的实际感受野向外扩张。
+位置网格只负责时间对应，一个 token 并不只依赖或只影响它名下那段像素。
+空间 mask 同样按主体跟踪传播，并考虑下采样与卷积覆盖；只取中心点可能漏掉边缘。
 
-还要看解码端的依赖。原系列视频 encoder 时间因果，并不推出 decoder 不读未来；直接逐块解码，未必等于整段解码。因此首版先保存完整 latent、统一解码再合成。若以后分块，还需按实际感受野安排 halo 和边界处理。
+解码端也有依赖。视频 encoder 时间因果，decoder 却可能读未来，
+所以直接逐块解码，结果未必等于整段解码。
+首版因此先保存完整 latent，统一解码后再合成。以后若要分块，需按实际感受野安排 halo 和边界处理。
 
 \section{源条件保持干净，目标可以全部去噪}\label{seedance-m23-ux6e90ux6761ux4ef6ux4fddux6301ux5e72ux51c0ux76eeux6807ux53efux4ee5ux5168ux90e8ux53bbux566a}
 
-源条件先拆待变与保留部分，各自编码；参考与目标也独立编码。首版在工作窗口内对目标完整去噪，再在像素端处理严格保持，避免先假设每个保留像素都对应一个完全独立的已知 latent。
+既然 latent 位置和像素之间没有一一对应，保持就不宜放在 latent 里做。
+首版的做法是：源条件先拆成待变与保留两部分，各自编码；参考与目标也独立编码；
+在工作窗口内对目标完整去噪，再在像素端处理严格保持。
+这样就不必假设每个保留像素都对应一个完全独立的已知 latent。
 
-已知区重噪覆盖是可选的第二种策略：
+另一种可选策略是已知区重噪覆盖：每一步把已知区替换成源 latent 沿固定噪声路径加噪后的值。
 
 \[
 z_{\sigma}^{\mathrm{known}}=(1-\sigma)z_0^{\mathrm{source}}+
 \sigma\epsilon^{\mathrm{fixed}}.
 \]
 
-若采用已知区覆盖，每步要沿同一条固定噪声路径，训练中也见过相同方式。它和干净源条件不同，仍不能保证像素无损。边界像素共享 latent 时，可先让边界 token 进入工作区，最后按允许区域合成。
+式中的噪声 \(\epsilon^{\mathrm{fixed}}\) 是固定的，这正是它的要求：每步都沿同一条路径，
+而且训练中也见过同样的方式。它和干净源条件是两种机制，同样保证不了像素无损。
+边界像素共享 latent 时，可以先让边界 token 进入工作区，最后按允许区域合成。
 
-\section{先区分四种音轨任务}\label{seedance-m23-ux5148ux533aux5206ux56dbux79cdux97f3ux8f68ux4efbux52a1}
+\section{声音该怎么处理，先看是哪种任务}\label{seedance-m23-ux5148ux533aux5206ux56dbux79cdux97f3ux8f68ux4efbux52a1}
+
+画面的状态定好了，声音的状态取决于任务。下表按音频是否要变，把常见编辑分成四类：
 
 {\def\LTcaptype{table} % do not increment counter
 \small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
@@ -88,45 +119,75 @@ z_{\sigma}^{\mathrm{known}}=(1-\sigma)z_0^{\mathrm{source}}+
 \end{longtable}
 }
 
-台词任务还要给转录、speaker、时间预算和声音参考。新句子若长于原片段，就必须重写或明确允许延长；偷偷截掉字、任意拉伸声音，都没有满足原来的逐字与时间要求。
+台词任务的条件最多：除了新文本，还要给转录、speaker、时间预算和声音参考。
+时间预算是硬约束。新句子若长于原片段，就必须重写，或明确允许延长；
+偷偷截掉字、任意拉伸声音，都没有满足原来的逐字与时间要求。
 
 \section{固定音频与局部音频怎样参加去噪}\label{seedance-m23-ux56faux5b9aux97f3ux9891ux4e0eux5c40ux90e8ux97f3ux9891ux600eux6837ux53c2ux52a0ux53bbux566a}
 
-固定音轨每步使用同一干净音频latent，噪声时间为0，声音流参与隐藏状态计算，音频损失与latent更新关闭。局部重生成时，仅活动区间加噪和更新，外部为干净条件。
+表中的音频目标要落实成采样器的状态。音轨固定时，每步都使用同一个干净音频 latent，噪声时间为0；
+声音流照样参与隐藏状态计算，只是音频损失与 latent 更新关闭。
+局部重生成时，只有活动区间加噪和更新，外部作为干净条件。
 
-候选分布为：
+两种情况可以用一个按位置缩放噪声时间的候选分布统一写出：
 
 \[
 \sigma_i^a=A_i\sigma,\quad
 z_i^a=(1-\sigma_i^a)z_{0,i}^a+\sigma_i^a\epsilon_i^a.
 \]
 
-\(A_i\)表示音频工作区。它必须从codec覆盖区间派生，不能把每个40毫秒位置视为互不重叠的独立波形块。混响与卷积上下文也会跨过最终剪辑边界。
+\(A_i\) 表示音频工作区：\(A_i=0\) 的位置始终干净，\(A_i=1\) 的位置随全局噪声时间去噪。
+这里的难点在于 \(A_i\) 怎样得到。它必须从 codec 的覆盖区间派生，
+每个40毫秒位置并不是互不重叠的独立波形块；混响与卷积上下文也会跨过最终剪辑边界。
 
-状态构造的机制代码见 \hyperref[code-condition-state]{condition\_state.py}，仅作说明。这里再强调一个依赖：固定输入音频 latent 后，AV 交互仍读取每步的视频，所以深层声音特征不固定，默认仍逐步重算。
+状态构造的机制代码见 \hyperref[code-condition-state]{condition\_state.py}。
+还有一个依赖值得记住：固定输入音频 latent 之后，AV 交互仍在读取每一步的视频，
+所以深层声音特征并不固定，默认仍要逐步重算。
 
-\section{自动区域错误怎样回退}\label{seedance-m23-ux81eaux52a8ux533aux57dfux9519ux8befux600eux6837ux56deux9000}
+\section{自动定位出错时怎样回退}\label{seedance-m23-ux81eaux52a8ux533aux57dfux9519ux8befux600eux6837ux56deux9000}
 
-无用户mask时，先用指令定位、检测与跟踪产生候选区域。区域ID、置信度和目标主体槽一起进入第二阶段。定位错误与生成错误分别标注，低置信目标可退回关键帧修正。
+前面都假设区域已知。用户没给 mask 时，先用指令定位、检测与跟踪产生候选区域，
+区域 ID、置信度和目标主体槽一起进入第二阶段。
+定位错误与生成错误分别标注，低置信的目标可以退回关键帧修正。
 
-定位输出也有误差，生成阶段必须见过它。训练可混入可控腐蚀、膨胀、漂移以及真实预测区域，避免始终用完美 mask 训练。灰度区域生成和分割头是两种实现，首版先固定其一，使输出与监督含义对应。
+定位总有误差，所以生成阶段必须见过它。训练可以混入可控的腐蚀、膨胀、漂移以及真实预测区域，
+避免始终用完美 mask 训练。
+灰度区域生成和分割头是两种实现，首版先固定其一，让输出与监督的含义对应起来。
 
 \section{遮挡、阴影与运动边界怎样定义}\label{seedance-m23-ux906eux6321ux9634ux5f71ux4e0eux8fd0ux52a8ux8fb9ux754cux600eux6837ux5b9aux4e49}
 
-例如手或道具挡住外套，mask 就还要记录衣服的可见部分、遮挡物归属和边界置信度。若遮挡物应保持，可单独复用原 alpha；若要生成新姿态，被遮住区域又可能必须重建。保持范围因此要随任务改变。
+区域的难处不只在定位，还在边界本身的含义。手或道具挡住外套时，
+mask 要记录衣服的可见部分、遮挡物归属和边界置信度。
+遮挡物应保持时，可以单独复用原 alpha；要生成新姿态时，被遮住的区域又可能必须重建。
+保持范围随任务而变。
 
-颜色变化若需要改变反光和阴影，应显式增加允许影响区域。若用户只批准外套像素，输出可以严格局部合成，但不能同时保证全局光照物理一致。
+光照是同样的问题。颜色变化若需要改变反光和阴影，就应显式增加允许影响的区域。
+若用户只批准外套像素，输出可以严格局部合成，但这时无法同时保证全局光照的物理一致。
 
-\section{交付合成的保证范围}\label{seedance-m23-ux4ea4ux4ed8ux5408ux6210ux7684ux4fddux8bc1ux8303ux56f4}
+\section{交付合成能保证什么，保证不了什么}\label{seedance-m23-ux4ea4ux4ed8ux5408ux6210ux7684ux4fddux8bc1ux8303ux56f4}
 
-合成放在高质量工作表示上：视频按 alpha 取源帧或生成帧，音频按原采样率和时间取相应波形，之后统一编码混流。这里保持的是编码前外区；有损重编码会再次改变表示，所以不能连带保证文件字节或最终解码像素完全相同。
+最终的保持在合成这一步兑现。合成放在高质量工作表示上：
+视频按 alpha 取源帧或生成帧，音频按原采样率和时间取相应波形，之后统一编码混流。
+所以保证的范围是编码前的外区；有损重编码会再次改变表示，
+文件字节或最终解码像素的完全相同就不在保证之内。
 
-音频交界可以交叉淡化，淡化区必须包含在允许编辑时间内。声学连续性与逐采样外区保持冲突时，需要在任务规格中明确哪项优先，不能把淡化悄悄扩到禁止区间。
+音频交界可以交叉淡化，但淡化区必须落在允许编辑的时间内。
+声学连续性与逐采样外区保持冲突时，任务规格要写明哪项优先，不能把淡化悄悄扩到禁止区间。
 
-绿幕输出还需要独立前景alpha、边缘去色溢出和颜色管理。背景替换后的人物光照若需变化，应放入可编辑条件；单独输出一个绿色背景不是可靠matte。
+绿幕输出另有要求：独立的前景 alpha、边缘去色溢出和颜色管理。
+单独输出一个绿色背景，并不是可靠的 matte；背景替换后人物光照若需变化，应放入可编辑条件。
 
 \section{怎样判断改对而不是没改}\label{seedance-m23-ux600eux6837ux5224ux65adux6539ux5bf9ux800cux4e0dux662fux6ca1ux6539}
 
-评价时把目标变化与外区保持放在一起，再看边界、身份、动作、台词、speaker 和声画偏差。只让保持误差变小，复制整段源视频也能做到，因此它不能单独证明编辑有效。
+评价必须把目标变化与外区保持放在一起看，再看边界、身份、动作、台词、speaker 和声画偏差。
+原因很简单：只让保持误差变小，复制整段源视频也能做到，单独这一项证明不了编辑有效。
 
-真实条件组织看 \href{https://github.com/ali-vilab/VACE}{VACE}，区域中间表示看 \href{https://github.com/knightyxp/VideoCoF}{VideoCoF}。已有LTX \href{https://github.com/Lightricks/LTX-2/blob/bd92a5f408eb8c99f8c05e9fe2fcaaec8b56b638/packages/ltx-trainer/src/ltx_trainer/training_strategies/video_to_video.py}{视频IC-LoRA策略} 是实现起点；上述音频状态、区域损失和最终合成需要另外接入。
+真实条件组织看 \href{https://github.com/ali-vilab/VACE}{VACE}，区域中间表示看 \href{https://github.com/knightyxp/VideoCoF}{VideoCoF}。已有LTX \href{https://github.com/Lightricks/LTX-2/blob/bd92a5f408eb8c99f8c05e9fe2fcaaec8b56b638/packages/ltx-trainer/src/ltx_trainer/training_strategies/video_to_video.py}{视频IC-LoRA策略} 是实现起点。
+
+\begin{takeaways}
+\item 可见性、去噪更新、监督有效位和合成 alpha 回答的是四个不同问题，所以一次编辑要保存四类 mask，而不是共用一份。
+\item latent 位置只负责时间对应，感受野会跨过边界；因此首版对工作窗口完整去噪，把严格保持留到像素和波形上合成。
+\item 音频是否参与去噪由任务决定：固定音轨取噪声时间为0但仍参与计算，局部重生成只让 \(A_i\) 覆盖的区间加噪。
+\item 合成只保证编码前外区；评价必须同时看改了没有和保住没有，否则“复制源视频”也能拿高分。
+\item 编辑的条件到这里仍是像素与声音；下一章换一种源条件——白模和相机，让几何结构直接进入生成。
+\end{takeaways}

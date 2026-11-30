@@ -2,11 +2,25 @@
 
 \label{seedance-code}
 
-本章收录来源仓库自行编写的16份教学机制片段，以便离线对照正文。代码省略生产接口与边界处理，未在本次任务中执行；它们不是完整训练框架或闭源模型实现。
+正文里许多关键区别，落到代码上只是一行 reshape 或一个 mask：哪个维度被合进序列，哪些位置参与损失，哪一侧提供 query。
+这类选择写错了通常不会报错，只会让模型悄悄变差，而文字和公式又很容易把它们一笔带过。
+本章收录来源仓库自行编写的16份教学机制片段，目的就是把这些选择写成可以逐行核对的形式，便于离线对照正文。
+
+阅读时请把它们当作“机制说明”，而不是可直接运行的系统：代码省略了生产接口与边界处理，未在本次任务中执行；
+它们不是完整训练框架，也不是闭源模型的实现。每段开头的文档字符串写明了省略了什么，比代码本身更值得先看。
+
+各片段按文件名排列。按主题读，大致可分为五组：
+表示与位置（\texttt{causal\_conv.py}、\texttt{rope.py}、\texttt{camera\_rays.py}）；
+注意力的组织（\texttt{attention\_layout.py}、\texttt{audio\_video\_exchange.py}、\texttt{block\_causal\_mask.py}）；
+条件与编辑（\texttt{condition\_unit.py}、\texttt{condition\_state.py}、\texttt{reference\_adapter.py}、\texttt{gated\_condition.py}、\texttt{reference\_timing.py}、\texttt{local\_edit.py}）；
+训练目标（\texttt{flow\_matching.py}、\texttt{masked\_sample\_loss.py}、\texttt{preference\_objectives.py}）；
+推理缓存（\texttt{cache\_context.py}）。
 
 \Needspace{12\baselineskip}
 \section{attention\_layout.py}
 \label{code-attention-layout}
+同一组 token，只因 reshape 方式不同，就成了空间注意力、逐位置时间注意力或窗口时空注意力。这段代码把连接范围之外的部分全部省掉，正好用来核对“哪些维度合进了序列”；最后一个函数演示多模态 token 怎样在注意力这一步拼接、再按模态拆回。
+
 \begin{verbatim}
 """用单头 SDPA 展示连接范围；省略 QKV 投影、位置编码、残差和 FFN。"""
 import torch
@@ -53,6 +67,8 @@ def multimodal_attention(qv, kv, vv, qt, kt, vt):
 \Needspace{12\baselineskip}
 \section{audio\_video\_exchange.py}
 \label{code-audio-video-exchange}
+音视频双向交换的要点在数据依赖：两个方向都读取更新前的输入，谁也不先改写对方。末尾的注释提醒了两件容易出错的事：同步要映射到同一物理时间轴，以及缺失音轨与真实静音的区别。
+
 \begin{verbatim}
 """说明双向交换的数据依赖；省略 codec、多头、时间 mask 和噪声调制。"""
 from torch import nn
@@ -78,6 +94,8 @@ class AudioVideoExchange(nn.Module):
 \Needspace{12\baselineskip}
 \section{block\_causal\_mask.py}
 \label{code-block-causal-mask}
+续写和长视频需要块间因果：每个块只能读取自己和更早的块。这里用一行比较写出这一规则，再套到视频自读、音频自读和两个跨模态方向上，得到四类掩码。
+
 \begin{verbatim}
 """四类音视频注意力的块间因果关系；仅用于解释，未运行。
 
@@ -102,6 +120,8 @@ def audiovisual_masks(video_blocks, audio_blocks):
 \Needspace{12\baselineskip}
 \section{cache\_context.py}
 \label{code-cache-context}
+缓存能否复用，取决于条件有没有变。这段代码把条件序列化后取哈希，一旦上下文变化就清空旧状态；它展示的是失效规则，而不是完整的 KV-cache。
+
 \begin{verbatim}
 """展示缓存失效规则；不是完整自回归 attention/KV-cache。"""
 import hashlib
@@ -134,6 +154,8 @@ class FixedContextCache:
 \Needspace{12\baselineskip}
 \section{camera\_rays.py}
 \label{code-camera-rays}
+相机条件可以表示为每个像素一条射线。这段代码从像素、内参、旋转和相机中心算出射线方向与矩，拼成 6 维的 Plücker 条件；坐标约定写在文档字符串里，阅读时应先确认。
+
 \begin{verbatim}
 """相机射线与 Plücker 条件；R为camera→world，尺度与坐标由调用者保证。"""
 import torch
@@ -150,6 +172,8 @@ def plucker_rays(pixel_homogeneous, intrinsics, rotation, camera_center):
 \Needspace{12\baselineskip}
 \section{causal\_conv.py}
 \label{code-causal-conv}
+因果三维卷积只在时间维左侧补零，所以输出帧不会读到未来帧。末尾的形状例子说明了时间压缩的效果，也提醒完整 VAE 还需要空间下采样和编解码结构。
+
 \begin{verbatim}
 """因果三维卷积的教学实现；不包含完整 VAE、归一化或分块缓存。"""
 import torch.nn.functional as F
@@ -181,6 +205,8 @@ class CausalConv3d(nn.Module):
 \Needspace{12\baselineskip}
 \section{condition\_state.py}
 \label{code-condition-state}
+干净条件和带噪目标可以放在同一条序列里，区别只在每个 token 的噪声时间。这段代码用 \texttt{active} 标记哪些位置参与生成，训练构造与采样更新都只作用于这些位置，其余位置保持干净值。
+
 \begin{verbatim}
 """每token干净条件/带噪目标的教学构造；省略codec边界与采样器。
 
@@ -210,6 +236,8 @@ def euler_active(state, velocity, active, sigma, sigma_next, clean):
 \Needspace{12\baselineskip}
 \section{condition\_unit.py}
 \label{code-condition-unit}
+源视频、参考和结构条件可以用同一种数据结构表示：帧、掩码和类型。\texttt{edit\_mask} 演示怎样由时间区间和空间掩码合成编辑范围。
+
 \begin{verbatim}
 """统一视频条件的最小表示；省略编码器和 context adapter。"""
 from dataclasses import dataclass
@@ -234,6 +262,8 @@ def edit_mask(frame_pts, spatial_mask, start, end):
 \Needspace{12\baselineskip}
 \section{flow\_matching.py}
 \label{code-flow-matching}
+这是正文流匹配约定的最小版本：$t=0$ 为数据、$t=1$ 为噪声，网络预测速度，Euler 采样沿时间从 1 走到 0。损失只在有效元素上平均，这一点在变长视频中尤其容易被忽略。
+
 \begin{verbatim}
 """极简流匹配：统一 t=0 数据、t=1 噪声；不直接适配任何基座 scheduler。"""
 import torch
@@ -268,6 +298,8 @@ def euler_sample(model, noise, condition, steps=20):
 \Needspace{12\baselineskip}
 \section{gated\_condition.py}
 \label{code-gated-condition}
+新增的参考读取支路需要在初始时不扰动基座。这段候选实现用初始化为零的标量门控制残差，并在文档字符串中写明了张量形状与 null 位置的要求。
+
 \begin{verbatim}
 """单头候选参考残差；不执行训练，不是上游LTX模块。
 
@@ -302,6 +334,8 @@ class GatedReference(nn.Module):
 \Needspace{12\baselineskip}
 \section{local\_edit.py}
 \label{code-local-edit}
+局部编辑涉及三种不同的范围：时间区间、潜变量中的已知区域、像素空间的最终合成。这段代码把它们写成三个函数，便于看清为什么不能用同一个 mask 代替。
+
 \begin{verbatim}
 """时间区间、已知 latent 覆盖与最终像素合成；三者不是同一个 mask。"""
 
@@ -330,6 +364,8 @@ def composite_pixels(generated, source, edit_alpha):
 \Needspace{12\baselineskip}
 \section{masked\_sample\_loss.py}
 \label{code-masked-sample-loss}
+当一个 batch 中有的样本缺少某种模态时，损失怎样平均就成了问题。这段代码先逐样本计算有效元素的误差，再只对有效样本求平均；没有监督时返回空值，而不是伪造零损失。
+
 \begin{verbatim}
 """FP32逐样本有效元素MSE；pred/target [B,N,C], token_mask [B,N]。
 
@@ -357,6 +393,8 @@ def mean_valid(per_sample, valid):
 \Needspace{12\baselineskip}
 \section{preference\_objectives.py}
 \label{code-preference-objectives}
+偏好对齐的两种常见目标，在代码里只差几行：DPO 比较选中与拒绝答案相对参考模型的差值，组内优势则在同一 prompt 的候选之间做标准化。这里只展示目标本身，不包含采样和奖励模型。
+
 \begin{verbatim}
 """只展示两个目标的计算；不包含策略采样、答案 logp 或奖励模型。"""
 import torch.nn.functional as F
@@ -385,6 +423,8 @@ def clipped_policy_loss(new_logp, old_logp, advantages, clip=0.2):
 \Needspace{12\baselineskip}
 \section{reference\_adapter.py}
 \label{code-reference-adapter}
+参考支路的最小形式是一次带掩码的交叉注意力，加上零初始化的门。\texttt{allowed} 决定每个 query 能读哪些参考，这正是正文所说“绑定”在代码中的位置。
+
 \begin{verbatim}
 """极简参考支路：单头、全 query 均有有效参考；不是 Phantom/Wan 的原实现。"""
 import torch
@@ -420,6 +460,8 @@ class ReferenceAdapter(nn.Module):
 \Needspace{12\baselineskip}
 \section{reference\_timing.py}
 \label{code-reference-timing}
+参考不一定在整段视频中都有效。这段代码用两个 sigmoid 构造区间内接近 1、区间外接近 0 的软时间门，再取对数作为注意力偏置。
+
 \begin{verbatim}
 """参考时间门教学代码；每行参考一个合法区间，只展示 soft bias。
 
@@ -446,6 +488,8 @@ def attention_bias(query_times, intervals, eps=1e-4):
 \Needspace{12\baselineskip}
 \section{rope.py}
 \label{code-rope}
+三轴 RoPE 把通道分成 $t,y,x$ 三段，每段按各自坐标独立旋转。读这段代码可以确认两件事：相邻维度怎样配对，以及 \texttt{sections} 的单位是通道数。
+
 \begin{verbatim}
 """三轴 RoPE 的教学构造：相邻维配对，每轴独立频率；不兼容任意 checkpoint。"""
 import torch

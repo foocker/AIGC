@@ -2,13 +2,30 @@
 \chapter{联合数据生产、噪声课程与参数组}\label{seedance-m25}
 \moduleinfo{M25}{候选设计与工程选型；组合效果待验证}{\hyperref[src-ltx-2]{\texttt{ltx-2}}、\hyperref[src-ltx-original-code]{\texttt{ltx-original-code}}、\hyperref[src-tarsier2]{\texttt{tarsier2}}、\hyperref[src-tarsier-code]{\texttt{tarsier-code}}、\hyperref[src-alchemint]{\texttt{alchemint}}、\hyperref[src-vace]{\texttt{vace}}、\hyperref[src-videocof]{\texttt{videocof}}、\hyperref[src-longlive]{\texttt{longlive}}}
 
-样本对象确定之后，继续写任务抽样、有效损失、参数组与恢复状态，明确一次更新到底包含什么。
+上一章把样本定义清楚了，但样本混在一起并不会自动变成能力。
+参考、编辑、几何与长叙事各有可行方法，并不表示样本一混合就能同时学好：
+它们的条件状态、监督有效位和梯度路径各不相同，还可能相互干扰，例如身份更稳但动作更静。
+条件在网络里已经分路，训练却要把它们重新接到同一个损失和同一次参数更新上。
 
-条件已经分路以后，训练还要把它们重新接到同一损失和参数更新中。参考、编辑、几何与长叙事各有可行方法，并不表示样本一混合就能同时学好；它们的条件状态、监督有效位和梯度路径不同，也可能相互干扰，例如身份更稳但动作更静。
+所以本章要回答一个具体问题：\textbf{一次更新到底包含什么}？
+答案要写到可以逐项检查的程度：样本从哪条生产线来，处于什么状态，在什么噪声水平上训练，
+损失怎样平均，更新哪些参数，恢复时要带上哪些状态。
+只要其中一项含糊，出了退化就无法定位原因。
 
-下面把这套联合主干的数据与更新过程写到可以检查的程度。任务比例、阈值和学习率是候选初值，用于开始实施与比较，不是已经测出的最优配方。
+\begin{evidence}
+本章是针对联合主干的候选训练协议，组合效果待验证，也不代表 Seedance 2.5 的内部配方。
+长度相关 shifted logit-normal 的公式及其外推行为、原生推理示例的 scheduler 调用方式、
+trainer 的保存逻辑，都来自 LTX-2 原系列固定版本的实现（LTX 规格）。
+任务比例、阈值、学习率、LoRA 设置、长阶段噪声策略和审阅批次大小都是候选初值，
+用于开始实施与比较，不是已经测出的最优配方。
+表中的工具是候选生产组件，名称不代表已经安装或运行。
+本协议规定新增工作如何组织，没有把纸面候选值当成已收敛训练结果。
+\end{evidence}
 
-\section{数据生产分为八个可重做步骤}\label{seedance-m25-ux6570ux636eux751fux4ea7ux5206ux4e3aux516bux4e2aux53efux91cdux505aux6b65ux9aa4}
+\section{数据生产为什么要拆成八个可重做步骤}\label{seedance-m25-ux6570ux636eux751fux4ea7ux5206ux4e3aux516bux4e2aux53efux91cdux505aux6b65ux9aa4}
+
+先看样本从哪里来。生产线拆成步骤，是为了让任何一步出错时只重做那一步及其下游，
+而不必从原始素材整体重来。八个步骤依次是：
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
@@ -31,9 +48,15 @@
   编码打包：固定codec和文本特征，按形状/任务分桶，保存变换与编码版本。
 \end{enumerate}
 
-来源分组还会随新数据改变。若新参考把原来两个来源组连起来，就要重新检查 split；测试身份已经固定时，也不能把它的新视角加进训练，再继续声称身份隔离。去重关系因此需要随数据版本一起维护。
+注意来源划分排在任务派生之前，而且它并非一次完成：来源分组会随新数据改变。
+若新参考把原来两个来源组连起来，就要重新检查 split；
+测试身份已经固定时，也不能把它的新视角加进训练，再继续声称身份隔离。
+去重关系因此需要随数据版本一起维护。
 
-\section{每种自动工具输出什么}\label{seedance-m25-ux6bcfux79cdux81eaux52a8ux5de5ux5177ux8f93ux51faux4ec0ux4e48}
+\section{每种自动工具必须留下可核查的输出}\label{seedance-m25-ux6bcfux79cdux81eaux52a8ux5de5ux5177ux8f93ux51faux4ec0ux4e48}
+
+生产线中的大部分步骤要靠自动工具完成。工具本身可以替换，
+关键是每一环保存什么结果，后面才能核查和重做。下表列出各环节的候选工具与必须保存的结果。
 
 {\def\LTcaptype{table} % do not increment counter
 \small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
@@ -62,9 +85,13 @@
 \end{longtable}
 }
 
-工具是候选生产组件，名称不代表已经安装或运行。阈值先在开发集按人工错误类型校准并登记版本；评估集上不再反复调阈值。
+每一行的“必须保存的结果”都带着版本、置信度或映射，这正是后续重做所依赖的信息。
+工具阈值先在开发集按人工错误类型校准并登记版本；评估集上不再反复调阈值，以免评估失去独立性。
 
-\section{八个数据池如何构造监督}\label{seedance-m25-ux516bux4e2aux6570ux636eux6c60ux5982ux4f55ux6784ux9020ux76d1ux7763}
+\section{每个数据池都有自己的伪真值陷阱}\label{seedance-m25-ux516bux4e2aux6570ux636eux6c60ux5982ux4f55ux6784ux9020ux76d1ux7763}
+
+工具产出的原料要按能力派生成数据池。每个池的配对方式决定它监督什么，
+而每个池也都有一种看似合理、实际错误的“伪真值”，混进来就会教错东西。下表把两者并列。
 
 {\def\LTcaptype{table} % do not increment counter
 \small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
@@ -95,13 +122,20 @@
 \end{longtable}
 }
 
-难例也要主动收集：参考与目标相隔较远、同人换衣、中途缺席、动作换身份，以及 speaker 重叠。它们分别检验条件的不同含义。故意错绑参考的样本改用于冲突检测或比较，不继续拿原目标作普通 flow 真值。
+难例要主动收集，因为它们分别检验条件的不同含义：参考与目标相隔较远、同人换衣、中途缺席、
+动作换身份，以及 speaker 重叠。
+故意错绑参考的样本改用于冲突检测或比较，不继续拿原目标作普通 flow 真值。
 
-先为每池制作一个分层审阅批次，例如200条、其中50条双人独立标注。这是流程校准数量。记录配对、时间、mask、caption和speaker各自错误率；没有足够真实样本时，减少解锁能力，而不是凭空补足池大小。
+每个池先制作一个分层审阅批次用于流程校准，例如200条、其中50条双人独立标注。
+记录配对、时间、mask、caption和speaker各自的错误率。
+真实样本不够时，宁可减少解锁的能力，也不凭空补足池的大小。
 
-\section{样本有三个独立状态轴}\label{seedance-m25-ux6837ux672cux6709ux4e09ux4e2aux72ecux7acbux72b6ux6001ux8f74}
+\section{样本状态要沿三个独立轴记录}\label{seedance-m25-ux6837ux672cux6709ux4e09ux4e2aux72ecux7acbux72b6ux6001ux8f74}
 
-每个模态分别记录是否存在、是否算隐藏状态、是否更新 latent，每个目标再记录监督有效位。全局 batch 尽量按相同任务、形状和声音状态组织，是为了减少 padding 与分布式未使用参数的歧义，不是说所有样本天生使用同一损失。
+样本进入 batch 时，要回答的第一个问题是：哪一项损失应当存在？
+只记“有没有音频”是不够的，因为模态的存在、是否计算隐藏状态、是否更新 latent 三件事可以独立变化。
+所以每个模态分别记录这三个轴，每个目标再记录监督有效位。
+几种典型样本的状态组合如下：
 
 \begin{verbatim}
 基础AV：两流均存在、处理、更新，计算两流loss。
@@ -111,11 +145,17 @@
 因果续写：历史为干净条件，只监督当前块，两流同一块划分。
 \end{verbatim}
 
-缺音轨没有声音目标，静音则有；保留声音又是另一种状态，它固定音频输出，却仍可能需要声音隐藏流提供口型条件。先区分这些变量，才能知道哪一项损失应当存在。
+最容易混淆的是三种“没有新声音”的情况。缺音轨没有声音目标，静音则有；
+保留声音又是第三种状态：它固定音频输出，却仍可能需要声音隐藏流提供口型条件。
+先区分这些变量，才能确定哪一项损失应当存在。
 
-\section{噪声课程不能盲目按长序列外推}\label{seedance-m25-ux566aux58f0ux8bfeux7a0bux4e0dux80fdux76f2ux76eeux6309ux957fux5e8fux5217ux5916ux63a8}
+全局 batch 尽量按相同任务、形状和声音状态组织。
+这样做是为了减少 padding 与分布式未使用参数的歧义，并不意味着所有样本天生使用同一损失。
 
-原系列训练sampler使用长度相关的shifted logit-normal。它的偏移为：
+\section{长序列会把原噪声课程推向纯噪声}\label{seedance-m25-ux566aux58f0ux8bfeux7a0bux4e0dux80fdux76f2ux76eeux6309ux957fux5e8fux5217ux5916ux63a8}
+
+状态定下之后，下一个问题是在什么噪声水平上训练。
+原系列训练sampler使用长度相关的shifted logit-normal，序列越长，偏移越大。它的偏移为：
 
 \[
 \mu(N)=0.95+\frac{1.10}{3072}(N-1024),
@@ -123,16 +163,27 @@
 \xi\sim\mathcal N(0,1).
 \]
 
-原实现按实际长度外推，并没有在4096处自动截断。当 \(N=40\,768\) 时，\(\mu\approx15.18\)，分布中位数接近0.9999997。长阶段照抄会高度集中在几乎纯噪声的位置，缺少足够的中低噪声训练。
+这个式子里 \(\mu\) 随 token 数 \(N\) 线性增长，而原实现按实际长度外推，并没有在4096处自动截断。
+把三十秒目标代进去，问题就暴露出来：当 \(N=40\,768\) 时，\(\mu\approx15.18\)，分布中位数接近0.9999997。
+长阶段若照抄，训练会高度集中在几乎纯噪声的位置，缺少足够的中低噪声训练。
 
-候选长阶段采用：90\%有界shifted logit-normal、10\%均匀sigma；偏移限制在0.95至2.05之间。长度只计算目标视频token，不加参考摘要数；短片原生配置单独保留为对照。推理sigma调度也固定同一候选shift策略与原生端点处理，避免训练改了、验证仍使用另一套外推。
-这里的纯噪声集中结论针对上述训练sampler。固定版本的原生推理示例调用scheduler时没有传入latent，使用默认token锚点，不能据此断言它也按40,768个token外推。候选若启用长度相关推理调度，应显式传入目标尺寸、限制shift，并同时保存端点拉伸和实际sigma序列。
+候选长阶段因此给偏移加上边界：90\%有界shifted logit-normal、10\%均匀sigma，偏移限制在0.95至2.05之间。
+长度只计算目标视频token，不加参考摘要数；短片原生配置单独保留为对照。
+推理sigma调度也固定同一候选shift策略与原生端点处理，避免训练改了、验证仍使用另一套外推。
 
-这个课程明确改变了原配方，所以必须保留原生对照，不能先叫作无损改进。基础 AV 两流共用 sigma，固定条件为 0，异步镜头另抽镜头 sigma；首版暂不增加没有依据的任意双流独立组合。
+上面“集中于纯噪声”的结论只针对训练sampler。
+固定版本的原生推理示例调用scheduler时没有传入latent，使用默认token锚点，
+因此不能据此断言推理也按40,768个token外推。
+候选若启用长度相关推理调度，应显式传入目标尺寸、限制shift，并同时保存端点拉伸和实际sigma序列。
 
-\section{损失先按样本有效元素平均}\label{seedance-m25-ux635fux5931ux5148ux6309ux6837ux672cux6709ux6548ux5143ux7d20ux5e73ux5747}
+这个课程明确改变了原配方，所以必须保留原生对照，在比较之前不称为无损改进。
+基础 AV 两流共用 sigma，固定条件为 0，异步镜头另抽镜头 sigma；
+首版暂不增加没有依据的任意双流独立组合。
 
-对样本 \(b\)、模态 \(m\)，先在FP32中计算：
+\section{损失先在样本内按有效元素平均}\label{seedance-m25-ux635fux5931ux5148ux6309ux6837ux672cux6709ux6548ux5143ux7d20ux5e73ux5747}
+
+有了状态和噪声水平，就可以算损失。关键在平均的方式，因为它决定了每个样本在更新中占多大分量。
+对样本 \(b\)、模态 \(m\)，先在FP32中计算有效元素上的均方误差：
 
 \[
 \ell_b^m=\frac{\sum_i W_{bi}^m
@@ -140,15 +191,24 @@
 \qquad u^{m*}=\epsilon^m-z_0^m.
 \]
 
-分子累加真正参与训练的标量误差，分母累计同一组标量的有效权重，所以求得的是每样本均值。缺少目标时分母为零，含义是该模态没有监督，而不是一个需要用极小常数掩盖的数值问题。
+分子累加真正参与训练的标量误差，分母累计同一组标量的有效权重，所以求得的是每样本均值。
+这里 \(i\) 遍历标量通道元素，token mask需广播到通道。
 
-\(i\)遍历标量通道元素，token mask需广播到通道。没有有效目标的样本不进入该模态平均；不能给零分母加epsilon后把缺失监督当作一个低loss样本。
+分母为零有明确含义：该模态没有监督。
+这样的样本直接不进入该模态平均；不能给零分母加epsilon，把缺失监督当作一个低loss样本。
 
-平均的顺序也定义了训练对象。先在每个样本内归一，再对同任务的有效样本平均，长样本就不会只因 token 多而自动占更大权重。多卡有效数量不同时，应归约全局计数并修正梯度缩放，不能再简单平均各卡均值。
+平均的顺序也定义了训练对象。先在每个样本内归一，再对同任务的有效样本平均，
+长样本就不会只因 token 多而自动占更大权重。
+多卡上各卡的有效数量不同，因此应归约全局计数并修正梯度缩放，而不是简单平均各卡均值。
 
-基础目标为 \(\ell_v+\lambda_a\ell_a\)，初始 \(\lambda_a=1\)。区域头使用BCE＋Dice或独立区域flow，选择一种输出形式；保持项初始权重0.1且仅用于适用的对齐编辑。极简有效位归一化见 \hyperref[code-masked-sample-loss]{masked\_sample\_loss.py}。
+在此基础上，基础目标为 \(\ell_v+\lambda_a\ell_a\)，初始 \(\lambda_a=1\)。
+区域头使用BCE＋Dice或独立区域flow，选择一种输出形式；保持项初始权重0.1且仅用于适用的对齐编辑。
+极简有效位归一化见 \hyperref[code-masked-sample-loss]{masked\_sample\_loss.py}。
 
-\section{参数组与解冻顺序}\label{seedance-m25-ux53c2ux6570ux7ec4ux4e0eux89e3ux51bbux987aux5e8f}
+\section{参数组按阶段解冻，冻结省下的只是更新}\label{seedance-m25-ux53c2ux6570ux7ec4ux4e0eux89e3ux51bbux987aux5e8f}
+
+损失算出来之后，要决定梯度更新哪些参数。思路是从新增模块开始，逐步扩大到原生主干，
+每一阶段的学习率按模块的新旧分开设置：
 
 {\def\LTcaptype{table} % do not increment counter
 \small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
@@ -175,24 +235,51 @@
 \end{longtable}
 }
 
-codec、vocoder和文本模型首版冻结。LoRA起点rank16、alpha16、A正常初始化而B置零；先只匹配原生self与AV注意力的 \codepath{to_q}、\codepath{to_v}，排除文本注意力和新增支路，再登记实际模块全名及参数数。通用后缀 \codepath{to_q} 可能匹配所有分支，不能直接作为精确参数组。
+表中学习率随阶段递减：越接近原生主干，改动越要小心。
+codec、vocoder和文本模型首版冻结。
+LoRA起点rank16、alpha16、A正常初始化而B置零，因此刚接入时输出与原模型一致。
+匹配范围要精确：先只匹配原生self与AV注意力的 \codepath{to_q}、\codepath{to_v}，排除文本注意力和新增支路，
+再登记实际模块全名及参数数。通用后缀 \codepath{to_q} 可能匹配所有分支，不能直接作为精确参数组。
 
-LoRA 或新增支路参数较少，但损失到它们的梯度仍可能经过很多冻结块。冻结权重只是不更新它，并未取消这段导数。把整个主干放入 \codepath{no_grad()} 会截断路径，梯度检查点减少 activation，也没有让主干反传成本消失。
+冻结降低的是更新量，反向传播的路径却还在。
+LoRA 或新增支路参数较少，但损失到它们的梯度仍可能经过很多冻结块；冻结权重只是不更新它，这段导数照样要算。
+把整个主干放入 \codepath{no_grad()} 会截断这条路径；梯度检查点减少 activation，也没有让主干反传成本消失。
 
-候选有效batch8、全局范数裁剪1.0、100步预热、每100次更新固定验证；先1000次更新做短pilot。AdamW的weight decay对bias、norm和门控单列为0，普通投影初始0.01。所有数值都是实施起点。
+其余优化设置的候选值是：有效batch8、全局范数裁剪1.0、100步预热、每100次更新固定验证；先1000次更新做短pilot。
+AdamW的weight decay对bias、norm和门控单列为0，普通投影初始0.01。所有数值都是实施起点。
 
-\section{任务混合与干扰处理}\label{seedance-m25-ux4efbux52a1ux6df7ux5408ux4e0eux5e72ux6270ux5904ux7406}
+\section{任务混合的设计目标是能定位退化}\label{seedance-m25-ux4efbux52a1ux6df7ux5408ux4e0eux5e72ux6270ux5904ux7406}
 
-支路阶段按20\%基础AV、30\%图片参考、20\%动作/相机、20\%声音参考、10\%几何采样；编辑阶段按15\%基础、20\%参考、30\%编辑对、20\%示例传播、15\%区域定位采样。缺某池时重新发布混合版本，不悄悄沿用一个无法实现的比例。
+多任务同时训练，迟早会出现某项能力变差。任务混合要设计成退化发生时能找到原因。
+比例按阶段固定：支路阶段按20\%基础AV、30\%图片参考、20\%动作/相机、20\%声音参考、10\%几何采样；
+编辑阶段按15\%基础、20\%参考、30\%编辑对、20\%示例传播、15\%区域定位采样。
+缺某池时重新发布混合版本，而不是悄悄沿用一个无法实现的比例。
 
-每次全局更新先按比例抽任务，再抽来源组与形状桶。参考数从1--2到4/8，再到容量上限；时长从8到16/30秒。不要同时改变时长、分辨率、参考数和可训练模块，导致无法定位退化。
+抽样顺序是：每次全局更新先按比例抽任务，再抽来源组与形状桶。
+难度逐级放开：参考数从1--2到4/8，再到容量上限；时长从8到16/30秒。
+每次只改变一个维度；同时改变时长、分辨率、参考数和可训练模块，退化就无法定位。
 
-出现退化后先按任务看独立 loss、固定切片与共享参数梯度。身份提高但动作趋静，检查是否复制数据或条件过强；音频压过视频，检查有效元素与梯度比例；编辑变成复制，再看目标变化，不只看保持项下降。这样观察才对应得上前面定义的未知量。
+出现退化后，先按任务看独立 loss、固定切片与共享参数梯度，再对症检查。
+身份提高但动作趋静，检查是否复制数据或条件过强；音频压过视频，检查有效元素与梯度比例；
+编辑变成复制，再看目标变化，不只看保持项下降。
+每一种症状都对应前面定义过的一个变量，这样观察才对应得上。
 
-\section{checkpoint是一个组合对象}\label{seedance-m25-checkpointux662fux4e00ux4e2aux7ec4ux5408ux5bf9ux8c61}
+\section{checkpoint 是一个组合对象}\label{seedance-m25-checkpointux662fux4e00ux4e2aux7ec4ux5408ux5bf9ux8c61}
 
-一个恢复点要能说明这一步怎样得到：基座、新模块、LoRA、参数组、optimizer、scheduler、随机状态、采样游标、数据、任务混合、sigma 与条件预算，都要一起保存。只存 LoRA 可能丢条件塔，只存模型又丢掉更新状态，均不能证明恢复了同一训练轨迹。
+训练过程的最后一环是恢复。一个恢复点要能说明这一步是怎样得到的，因此要一起保存：
+基座、新模块、LoRA、参数组、optimizer、scheduler、随机状态、采样游标、数据、任务混合、sigma 与条件预算。
+只存 LoRA 可能丢条件塔，只存模型又丢掉更新状态，两者都不能证明恢复了同一训练轨迹。
 
-因此选定 trainer 后还要补训练状态的保存与恢复。原函数主要写模型权重，LoRA 路径又经 PEFT 筛选，未自动满足上面的要求。接入新模块时，反向检查优化器参数组和保存清单是否对应，避免训练确实更新了，交付却没有这份权重。
+所以选定 trainer 后还要补上训练状态的保存与恢复。原函数主要写模型权重，
+LoRA 路径又经 PEFT 筛选，未自动满足上面的要求。
+接入新模块时，要反向检查优化器参数组和保存清单是否对应，避免训练确实更新了，交付却没有这份权重。
 
-真实训练接口读 \href{https://github.com/Lightricks/LTX-2/blob/bd92a5f408eb8c99f8c05e9fe2fcaaec8b56b638/packages/ltx-trainer/src/ltx_trainer/training_strategies/text_to_video.py}{基础AV策略}、\href{https://github.com/Lightricks/LTX-2/blob/bd92a5f408eb8c99f8c05e9fe2fcaaec8b56b638/packages/ltx-trainer/src/ltx_trainer/timestep_samplers.py}{timestep samplers} 与 \href{https://github.com/Lightricks/LTX-2/blob/bd92a5f408eb8c99f8c05e9fe2fcaaec8b56b638/packages/ltx-trainer/src/ltx_trainer/trainer.py}{trainer}。本协议规定新增工作如何组织，没有把纸面候选值当成已收敛训练结果。
+真实训练接口读 \href{https://github.com/Lightricks/LTX-2/blob/bd92a5f408eb8c99f8c05e9fe2fcaaec8b56b638/packages/ltx-trainer/src/ltx_trainer/training_strategies/text_to_video.py}{基础AV策略}、\href{https://github.com/Lightricks/LTX-2/blob/bd92a5f408eb8c99f8c05e9fe2fcaaec8b56b638/packages/ltx-trainer/src/ltx_trainer/timestep_samplers.py}{timestep samplers} 与 \href{https://github.com/Lightricks/LTX-2/blob/bd92a5f408eb8c99f8c05e9fe2fcaaec8b56b638/packages/ltx-trainer/src/ltx_trainer/trainer.py}{trainer}。
+
+\begin{takeaways}
+\item 多任务样本的条件状态、有效位和梯度路径各不相同，所以一次更新必须写到可逐项检查：数据来源、样本状态、噪声水平、损失平均、参数组和恢复状态。
+\item 模态的存在、隐藏计算和 latent 更新是三个独立轴；缺音轨、静音和保留声音因此是三种不同状态，各自决定哪项损失存在。
+\item 原长度相关 shift 按实际长度外推，在40,768个视频 token 下几乎只训练纯噪声；候选长阶段为偏移加边界并混入均匀 sigma，同时保留原生对照。
+\item 先在样本内按有效元素平均、零分母视为无监督，长样本才不会凭 token 数占更大权重；冻结参数省下的只是更新，反传路径仍在。
+\item 本章规定了一次更新的组成；下一章把这些更新排成课程，回答各项能力按什么顺序训练、何时解冻、何时增加长程难度。
+\end{takeaways}
