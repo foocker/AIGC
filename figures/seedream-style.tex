@@ -1,0 +1,23 @@
+\documentclass[border=5mm]{standalone}
+\usepackage[UTF8,fontset=fandol]{ctex}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc,backgrounds}
+\definecolor{sdInk}{HTML}{253341}
+\definecolor{sdBlue}{HTML}{DBEAF3}
+\definecolor{sdGreen}{HTML}{E1EEE7}
+\definecolor{sdGold}{HTML}{F6EBD3}
+\definecolor{sdPurple}{HTML}{E9E2F1}
+\tikzset{
+ sd/.style={x=1cm,y=1cm,font=\fontsize{10}{12}\selectfont,text=sdInk},
+ box/.style={draw=sdInk!65,rounded corners=2pt,align=center,
+   text width=4cm,minimum height=.85cm,inner sep=5pt,fill=white},
+ blue/.style={box,fill=sdBlue},
+ green/.style={box,fill=sdGreen},
+ gold/.style={box,fill=sdGold},
+ purple/.style={box,fill=sdPurple},
+ wire/.style={-{Stealth[length=2mm]},line width=.7pt,draw=sdInk!85},
+ note/.style={align=left,font=\fontsize{9}{11}\selectfont},
+ heading/.style={font=\bfseries\fontsize{15}{18}\selectfont,align=center},
+ plus/.style={circle,draw=sdInk!65,fill=white,inner sep=0pt,minimum size=5mm}
+}

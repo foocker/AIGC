@@ -1,0 +1,53 @@
+% Generated from series/seedream55/s13-data.md
+\chapter{数据生产：配对、透明图层与隔离}\label{seedream-s13}
+\moduleinfo{S13}{历史机制与候选数据协议}{\hyperref[sd-src-sd30]{\texttt{sd30}}、\hyperref[sd-src-sd40]{\texttt{sd40}}、\hyperref[sd-src-seededit30]{\texttt{seededit30}}、\hyperref[sd-src-qwen-image]{\texttt{qwen-image}}、\hyperref[sd-src-qwen-layered]{\texttt{qwen-layered}}}
+
+模型有统一接口，不等于把所有图片混在一起就能学会生成、编辑与透明素材。训练数据首先要说明：给定哪些条件，目标应当改变什么，哪些差异真实存在。
+
+\section{从来源开始建关系}\label{seedream-s13-ux4eceux6765ux6e90ux5f00ux59cbux5efaux5173ux7cfb}
+
+每条样本保存原始资产哈希、来源组、可用范围、加工记录、尺寸与色彩信息，然后才派生任务。主体相同、来自同一PSD、同一视频或同一设计模板的样本，应共享隔离关系。
+
+{\def\LTcaptype{table} % do not increment counter
+\begin{longtable}[]{@{}lll@{}}
+\toprule\noalign{}
+数据池 & 目标与条件 & 主要风险 \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+基础图文 & 图片与事实caption & 描述猜测内容，文字转录错误 \\
+真实编辑 & 源、指令、目标、变化范围 & 目标包含未描述变化 \\
+参考合成 & 多资产、角色与目标 & 参考实际泄漏了目标整图 \\
+多轮链 & 接受状态、每轮任务与结果 & 把失败候选当下一轮真值 \\
+RGBA素材 & 前景颜色、alpha、合成背景 & 抠图伪标签冒充透明真值 \\
+图层设计 & 有序层栈与合成图 & 混合模式或效果无法用普通alpha表达 \\
+小字排版 & 原文、字体、布局与栅格图 & 缺字字体被当正确渲染 \\
+\end{longtable}
+}
+
+\section{编辑配对先核对实际差异}\label{seedream-s13-ux7f16ux8f91ux914dux5bf9ux5148ux6838ux5bf9ux5b9eux9645ux5deeux5f02}
+
+SeedEdit 3.0 提出先识别图像对的差异与相似，再生成编辑说明，并结合来源标签与编辑标记。这个顺序能减少``提示说只改衣服，实际脸也变了''的矛盾。
+
+视频相邻帧不是天然严格局部编辑对。相机、姿势与遮挡都可能改变，只有在变换关系得到确认时，才可给相应保持监督。其它帧对可以用于语义变化或多视角任务，不能强行标成外区逐像素相同。
+
+传统编辑算子能提供精确变化与真值，但覆盖面有限。合成模型能扩展任务，却继承生成偏差。候选课程保留来源和置信度，分别测真实输入与合成输入，不把总量当作同一种质量。
+
+\section{PSD不能只导出可见层}\label{seedream-s13-psdux4e0dux80fdux53eaux5bfcux51faux53efux89c1ux5c42}
+
+图层数据需要解析顺序、位置、透明度、剪切蒙版和混合模式。普通 source-over alpha 合成不等同于任意PSD效果；不支持的效果应规范化、栅格化到明确层组，或剔除并记录。
+
+完全不影响合成的层可以按规则处理，但被遮挡的有效背景与半透明层不能仅因当前看不见就全部删除。合并空间不重叠层能降低层数，却会改变可编辑语义，应记录合并映射。
+
+\section{隔离发生在任务派生之前}\label{seedream-s13-ux9694ux79bbux53d1ux751fux5728ux4efbux52a1ux6d3eux751fux4e4bux524d}
+
+设样本关系图中的边表示共享身份、原片、模板或三维资产。先按连通组划分训练与评估，再做裁切、改字、换背景和多轮派生。否则同一海报换几个字，就可能一份进训练、一份进测试。
+
+未见字体与未见模板是不同评价目标，可分别设置测试切片；不是要求所有测试都同时隔离每一种视觉元素，而是说明每组到底检验什么。
+
+\section{质量闭环与版本}\label{seedream-s13-ux8d28ux91cfux95edux73afux4e0eux7248ux672c}
+
+首轮可以每池抽100条、其中20条双人复核，用于校准配对、alpha、OCR和保持区域的错误类型。这是候选质检数量，不是保证足够的数据规模。
+
+caption、mask、codec或尺寸规则一变，缓存也要带新版本。训练读取的不是一个文件名，而是一份确定加工链的结果。数据哈希与加工参数应能解释某个样本为什么在这一轮进入损失。

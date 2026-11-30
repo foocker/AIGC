@@ -1,0 +1,64 @@
+{
+  "claims": [
+    {
+      "id": "C01",
+      "status": "公开能力",
+      "source_id": "sd55-release",
+      "statement": "官方演示同一人物图连续100轮编辑；不能解释为每种任务100轮均无误差。"
+    },
+    {
+      "id": "C02",
+      "status": "公开能力",
+      "source_id": "sd55-release",
+      "statement": "原生RGBA支持完全与部分透明；没有据此确定RGBA-VAE或多层内部表示。"
+    },
+    {
+      "id": "C03",
+      "status": "厂商评测",
+      "source_id": "sd55-release",
+      "statement": "严重文字损坏0.4%、轻微1.7%是发布页指定评测口径，不是CER或业务失败概率。"
+    },
+    {
+      "id": "C04",
+      "status": "历史机制",
+      "source_id": "sd30",
+      "statement": "3.0公开MMDiT、flow matching、REPA和跨模态RoPE；并非5.5参数披露。"
+    },
+    {
+      "id": "C05",
+      "status": "历史机制",
+      "source_id": "sd40",
+      "statement": "4.0的speculative decoding明确用于PE，不写成对DiT图像token的投机解码。"
+    },
+    {
+      "id": "C06",
+      "status": "替代规格",
+      "source_id": "qwen-image",
+      "statement": "原系列MMDiT为60层、24头、head128、20B；VAE C16和空间/8、patch2。"
+    },
+    {
+      "id": "C07",
+      "status": "公开实现",
+      "source_id": "diffusers-qwen",
+      "statement": "Qwen MMDiT更新文本隐藏状态；原始VLM条件固定不等于深层文本K/V跨去噪步固定。"
+    },
+    {
+      "id": "C08",
+      "status": "公开替代边界",
+      "source_id": "layered-code",
+      "statement": "已发布Layered权重专用于图像分解，不能当已验证的通用透明文生图替代。"
+    },
+    {
+      "id": "C09",
+      "status": "候选设计",
+      "source_id": "qwen-layered",
+      "statement": "本文选择RGBA codec分阶段适配和工作表示最终合成，不代表Seedream同样实现。"
+    },
+    {
+      "id": "C10",
+      "status": "算术示例",
+      "source_id": "qwen-image",
+      "statement": "有效patch边长16像素时1024方图4096token；4096方图65536token。"
+    }
+  ]
+}

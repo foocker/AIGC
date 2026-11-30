@@ -1,0 +1,133 @@
+{
+  "date": "2026-11-30",
+  "version": "0.1",
+  "status": "passed",
+  "content": {
+    "articles": 20,
+    "display_math": 43,
+    "tables": 10,
+    "code_blocks": 6
+  },
+  "sources": 10,
+  "code_revision": "08d5de30ed6ccde08f27ef2884e9c4c971cc3bbb",
+  "checks": {
+    "articles": 20,
+    "unique_labels": 124,
+    "source_references": 88,
+    "missing_references": [],
+    "syntax_checks": "generator, review script and three Python mechanism snippets parsed; mechanisms not executed",
+    "generated_tex_reproducible": true,
+    "prior_seedance_and_theory_files_unchanged": 80
+  },
+  "pdf_checks": {
+    "Seedream55": {
+      "pages": 54,
+      "bytes": 1321937,
+      "errors": [],
+      "undefined_references": [],
+      "missing_glyphs": [],
+      "overfull_boxes": [],
+      "broken_internal_links": [],
+      "text_outside_page": [],
+      "rendered_pages": 54
+    },
+    "StabelDiffusion": {
+      "pages": 278,
+      "bytes": 6253776,
+      "errors": [],
+      "undefined_references": [],
+      "missing_glyphs": [],
+      "overfull_boxes": [],
+      "broken_internal_links": [],
+      "text_outside_page": [],
+      "rendered_pages": 278
+    }
+  },
+  "visual_review": {
+    "standalone_contact_sheets": "All 54 pages scanned",
+    "focused_pdf_pages": [
+      8,
+      10,
+      17,
+      19,
+      24,
+      25,
+      28,
+      39,
+      44,
+      45,
+      46,
+      50,
+      53
+    ],
+    "integrated_pdf_pages": [
+      231,
+      247,
+      267,
+      276
+    ],
+    "figures": [
+      "system",
+      "mmdit",
+      "editing",
+      "rgba"
+    ],
+    "result": "Equations, tables, code, diagrams and page breaks inspected; no visual defects found."
+  },
+  "artifacts": {
+    "Seedream55.pdf": {
+      "bytes": 1321937,
+      "sha256": "1c665036f6d4ea3e600afd93266222a22334b593499a365f1ecd6d05697709fe"
+    },
+    "StabelDiffusion.pdf": {
+      "bytes": 6253776,
+      "sha256": "0a99f86727c69cf5526de9fe50870fe7d8920f4d603e2e56a7b59509a4f89740"
+    }
+  },
+  "content_spot_checks": {
+    "Seedream55": {
+      "原生RGBA": [
+        2,
+        4,
+        8,
+        28,
+        53
+      ],
+      "预乘": [
+        5,
+        28,
+        29,
+        45,
+        48
+      ],
+      "不用于估计Seedream实际成功率": [
+        33
+      ],
+      "发布权重偏重输入图到多RGBA分解": [
+        44
+      ]
+    },
+    "StabelDiffusion": {
+      "原生RGBA": [
+        12,
+        231,
+        251,
+        276
+      ],
+      "预乘": [
+        13,
+        251,
+        252,
+        268,
+        271
+      ],
+      "不用于估计Seedream实际成功率": [
+        256
+      ],
+      "发布权重偏重输入图到多RGBA分解": [
+        267
+      ]
+    }
+  },
+  "scope": "Source research, article authoring, static code comparison and PDF rendering only. No model weights downloaded, no image inference, training, GPU performance or business success-rate measurement."
+}

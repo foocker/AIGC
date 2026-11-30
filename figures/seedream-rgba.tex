@@ -1,0 +1,26 @@
+\input{figures/seedream-style}
+\begin{document}
+\begin{tikzpicture}[sd]
+\path[use as bounding box](-.3,-.3)rectangle(18.3,11.9);
+\node[heading] at (9,11.35) {RGBA：生成前景颜色与透明度};
+\node[green] (fg) at (3.4,9.6) {前景颜色 $F$\\相同线性光颜色空间};
+\node[purple] (a) at (9,9.6) {透明度 $\alpha\in[0,1]$\\不是普通RGB的gamma通道};
+\node[box] (bg) at (14.6,9.6) {背景 $B$\\用于合成与重建检验};
+\node[blue,text width=13.8cm] (comp) at (9,7.5)
+ {直通道：$C=\alpha F+(1-\alpha)B$\\
+ 预乘表示：$P=\alpha F$，合成为 $C=P+(1-\alpha)B$};
+\foreach \n in {fg,a,bg}\draw[wire](\n.south)--(comp.north);
+\node[gold,text width=6.8cm] (one) at (4.5,5.1)
+ {单个黑底观测：$C=0.25$\\
+ $\alpha=0.5,\ F=0.5$\\或 $\alpha=0.25,\ F=1$};
+\node[green,text width=6.8cm] (many) at (13.5,5.1)
+ {训练与验收\\alpha真值 + 预乘颜色\\黑 / 白 / 彩色背景合成};
+\draw[wire](comp.south west)--(one.north);
+\draw[wire](comp.south east)--(many.north);
+\node[box,text width=15.5cm] at (9,2.65)
+ {一个背景下的RGB一般不能唯一反推RGBA。\\
+ 图层、渲染或可靠matting提供监督；完全透明处的隐藏RGB不由可见结果确定。};
+\node[note,text width=17cm] at (9,.65)
+ {原生RGBA是公开能力；四通道VAE是Qwen-Image-Layered的公开实现前例，不是Seedream 5.5已披露的唯一内部结构。};
+\end{tikzpicture}
+\end{document}

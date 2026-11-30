@@ -1,0 +1,36 @@
+\documentclass[lang=cn,newtx,10pt,scheme=chinese]{elegantbook}
+\title{Seedream 5.5：基础原理与候选系统设计}
+\subtitle{从图文联合生成到多轮编辑、透明素材与设计交付}
+\author{Sisyphes}
+\institute{AIGC 技术笔记}
+\date{2026年11月30日}
+\version{0.1 · 技术系列初稿}
+\logo{logo-blue.png}
+\cover{cover.jpg}
+\definecolor{customcolor}{RGB}{32,178,170}
+\colorlet{coverlinecolor}{customcolor}
+\input{tex/seedance-preamble}
+\input{tex/seedream-preamble}
+\setcounter{tocdepth}{1}
+\begin{document}
+\maketitle
+\frontmatter
+\chapter*{阅读说明}
+\addcontentsline{toc}{chapter}{阅读说明}
+本册将 Seedream 5.5 的公开能力放回图像生成系统中，依次讨论表示、图文联合主干、
+参考与编辑、多轮状态、RGBA、文字排版、数据训练、推理资源和工程交付。
+正文由可独立阅读的 S00--S19 二十篇文章组成，Markdown 原稿位于
+\codepath{series/seedream55/}，本册与完整 AIGC 书稿共用生成后的 TeX 章节。
+
+官方产品材料、历史论文、公开替代实现与本文候选设计分别标记。
+Seedream 5.5 的百轮编辑演示、原生 RGBA 和小字改善属于公开能力描述；
+本文没有据此认定其层数、压缩率、透明度编码器或内部历史缓存结构。
+Qwen-Image 与 Qwen-Image-Layered 提供另一套可核查接口，并不构成 Seedream 的源码披露。
+
+本版读取固定论文、查阅上游代码，并于2026年11月30日核对官方网页。
+没有下载模型权重、执行生成、训练或性能测量；训练初值与成本算例均为候选或算术示例。
+每篇重新定义主要符号，读者可按问题选择章节；要理解完整候选系统，可从第一篇顺序读到最后。
+\tableofcontents
+\mainmatter
+\input{chapters/seedream/contents}
+\end{document}

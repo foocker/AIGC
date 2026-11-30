@@ -1,12 +1,12 @@
 
 \documentclass[lang=cn,newtx,10pt,scheme=chinese]{elegantbook}
 \title{AIGC}
-\subtitle{扩散模型与 Seedance 2.5 音视频生成}
+\subtitle{扩散模型、Seedance 2.5 与 Seedream 5.5}
 
 \author{Sisyphes}
 \institute{家里蹲}
 \date{2026年11月30日}
-\version{0.7 · Seedance 技术修订稿}
+\version{0.8 · 图像与音视频专题稿}
 
 \setcounter{tocdepth}{1}
 
@@ -26,6 +26,7 @@
 \addbibresource{theory.bib} % 参考文献，不要删除
 
 \input{tex/seedance-preamble}
+\input{tex/seedream-preamble}
 \input{tex/theory-preamble}
 \begin{document}
 
@@ -41,6 +42,8 @@
 \input{chapters/operations-and-applications}
 % Shared Seedance supplement.
 \input{chapters/seedance/contents}
+% Shared Seedream supplement; Markdown sources live in series/seedream55.
+\input{chapters/seedream/contents}
 
 \nocite{yang2023diffusion,276}
 \printbibliography[heading=bibintoc, title=\ebibname]

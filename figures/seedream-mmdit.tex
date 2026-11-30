@@ -1,0 +1,23 @@
+\input{figures/seedream-style}
+\begin{document}
+\begin{tikzpicture}[sd]
+\path[use as bounding box](-.3,-.45)rectangle(18.3,12.5);
+\node[heading] at (9,12) {MMDiT：文字与图像共同更新};
+\node[box] (txt) at (3.8,10.7) {文本状态 $h_c$\\第一层来自固定条件编码};
+\node[box] (img) at (14.2,10.7) {图像状态 $h_i$\\目标与已知图像按协议组织};
+\node[purple] (tq) at (3.8,8.9) {各自Norm与Q/K/V投影\\$Q_c,K_c,V_c$};
+\node[green] (iq) at (14.2,8.9) {各自Norm与Q/K/V投影\\$Q_i,K_i,V_i$};
+\node[blue,text width=14cm,minimum height=1.05cm] (joint) at (9,6.9)
+ {联合注意力：拼接Q/K/V，位置与mask作用于连接\\
+ $Y=\operatorname{softmax}(QK^\top/\sqrt{d_h}+A)V$};
+\node[purple] (to) at (3.8,4.8) {取文本query行\\输出投影 + 残差};
+\node[green] (io) at (14.2,4.8) {取图像query行\\输出投影 + 残差};
+\node[gold] (tf) at (3.8,2.9) {Norm + 独立FFN + 残差\\更新文本 $h_c'$};
+\node[gold] (if) at (14.2,2.9) {Norm + 独立FFN + 残差\\更新图像 $h_i'$};
+\foreach \a/\b in {txt/tq,img/iq,tq/joint,iq/joint,joint/to,joint/io,to/tf,io/if}
+ \draw[wire](\a.south)--(\b.north);
+\node[note,text width=16.9cm] at (9,.8)
+ {文本也有query，并会读到当前带噪图像。因此原始VLM编码可固定，深层文本K/V却不自动跨去噪步固定。\\
+ Qwen原系列公开实例：60块、24头、每头128维；这些数字不用于标定Seedream 5.5。};
+\end{tikzpicture}
+\end{document}

@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--books', nargs='+', default=['AIGCTheory', 'StabelDiffusion', 'Seedance25'])
+    parser.add_argument('--books', nargs='+', default=['AIGCTheory', 'StabelDiffusion', 'Seedance25', 'Seedream55'])
     args = parser.parse_args()
     summary = {}
     for name in args.books:
@@ -28,8 +28,12 @@ def main():
         log = (ROOT / "build" / name / (name + ".log")).read_text(encoding="utf-8", errors="replace")
         report = {
             "pages": len(pdf), "bytes": (ROOT / (name + ".pdf")).stat().st_size,
-            "module_presence": ({f"M{i:02d}": f"M{i:02d}" in text for i in range(28)}
+            "module_presence": ({f"S{i:02d}": f"S{i:02d}" in text for i in range(20)}
+                                if name == 'Seedream55' else
+                                {f"M{i:02d}": f"M{i:02d}" in text for i in range(28)}
                                 if name != 'AIGCTheory' else {}),
+            "seedream_presence": ({f"S{i:02d}": f"S{i:02d}" in text for i in range(20)}
+                                  if name == 'StabelDiffusion' else {}),
             "errors": re.findall(r"^.*(?:LaTeX Error|Undefined control sequence).*$", log, re.M),
             "undefined_references": re.findall(r"^.*(?:LaTeX Warning:.*undefined|multiply defined).*$", log, re.M),
             "missing_glyphs": re.findall(r"^Missing character:.*$", log, re.M),

@@ -1,0 +1,27 @@
+\input{figures/seedream-style}
+\begin{document}
+\begin{tikzpicture}[sd]
+\path[use as bounding box](-.3,-.4)rectangle(18.3,12.3);
+\node[heading] at (9,11.8) {局部编辑：工作区与交付区分别定义};
+\draw[draw=sdInk!70,fill=sdGreen!30,line width=.7pt] (.8,4.15)rectangle(8.1,10.65);
+\fill[sdBlue!55](2.3,5.45)rectangle(6.6,9.4);
+\fill[sdGold](3.3,6.45)rectangle(5.5,8.35);
+\draw[draw=sdInk!75,dashed](2.3,5.45)rectangle(6.6,9.4);
+\draw[draw=sdInk!75](3.3,6.45)rectangle(5.5,8.35);
+\node[note,anchor=north west] at (1.0,10.35) {源图与保护背景};
+\node[note] at (4.45,8.95) {扩张后的生成工作区 $W$};
+\node[note,align=center] at (4.4,7.4) {最终允许替换区\\$S\subseteq W$};
+\node[note,text width=7cm] at (4.45,4.75) {VAE感受野与边界共享会越过小物体；\\工作区不能只按token中心点选择。};
+\node[purple,text width=6.4cm] (vis) at (13.4,10) {条件可见性\\定义目标能读取的源与参考};
+\node[blue,text width=6.4cm] (den) at (13.4,8.25) {去噪活动位\\只更新活动目标latent};
+\node[green,text width=6.4cm] (loss) at (13.4,6.5) {监督有效位\\排除padding、无真值与条件位置};
+\node[gold,text width=6.4cm] (alpha) at (13.4,4.75) {最终合成alpha $A$\\工作表示上 $A=0$ 区直接复制源图};
+\foreach \a/\b in {vis/den,den/loss,loss/alpha}
+ \draw[wire](\a.south)--(\b.north);
+\node[box,text width=15.5cm] at (9,2.65)
+ {$y=A\odot\hat x+(1-A)\odot x_s$\\
+ 外区复制可定义保持保证；目标改对、边界自然与阴影合理仍须单独验收。};
+\node[note,text width=17cm] at (9,.6)
+ {源图、坐标、尺寸与颜色工作表示必须一致；有损重编码或后续缩放会再次改变像素。此图定义本文交付方案，不推断官方内部同样实现。};
+\end{tikzpicture}
+\end{document}

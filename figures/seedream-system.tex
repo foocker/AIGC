@@ -1,0 +1,32 @@
+\input{figures/seedream-style}
+\begin{document}
+\begin{tikzpicture}[sd]
+\path[use as bounding box](-.3,-.5)rectangle(18.3,12.4);
+\node[heading] at (9,11.9) {Seedream 5.5 能力导向的候选系统};
+\node[box,text width=14cm] (task) at (9,10.55)
+ {任务编译：文字 / 主体与参考 / 源图 / 允许变化区 / 尺寸 / RGB或RGBA};
+\node[purple] (sem) at (3.5,8.65) {语义条件\\VLM / 提示编码};
+\node[green] (detail) at (14.5,8.65) {细节条件\\源图与参考独立VAE编码};
+\node[blue,text width=7cm,minimum height=1.1cm] (net) at (9,6.55)
+ {图文联合生成主干\\带噪目标 $z_\sigma$ + 干净源 / 参考 / 文本};
+\node[box,text width=3.2cm] (state) at (2.0,6.55) {$z_\sigma,\ \sigma$\\当前目标与噪声状态};
+\node[gold,text width=3.2cm] (sam) at (16.0,6.55) {目标速度预测\\采样器更新目标};
+\node[green,text width=7cm] (decode) at (9,4.55) {匹配codec解码\\RGB路径 / 经训练适配的RGBA路径};
+\node[gold,text width=14cm] (deliver) at (9,2.65)
+ {工作表示合成与验收：精确文字 / 保护区域 / alpha / 色彩 / 交付尺寸};
+\node[box,text width=14cm] (version) at (9,1.05)
+ {已接受状态与版本：当前画布、原始依据、资产/图层、编辑依赖与返工记录};
+\draw[wire](task.south west)--(sem.north);
+\draw[wire](task.south east)--(detail.north);
+\draw[wire](sem.south)--(net.north west);
+\draw[wire](detail.south)--(net.north east);
+\draw[wire](state.east)--(net.west);
+\draw[wire](net.east)--(sam.west);
+\draw[wire](sam.south)--(16,5.5)--(2,5.5)--(state.south);
+\draw[wire](net.south)--(decode.north);
+\draw[wire](decode.south)--(deliver.north);
+\draw[wire](deliver.south)--(version.north);
+\node[note,text width=18cm] at (9,-.15)
+ {候选连接，不是官方层级图。公开能力不唯一确定主干、codec、RGBA与保持实现；Qwen路线仅提供独立工程对照。};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,259 @@
+{
+  "version": "0.1",
+  "date": "2026-11-30",
+  "articles": [
+    {
+      "id": "S00",
+      "title": "公开能力、历史演进与证据边界",
+      "kind": "公开依据与阅读起点",
+      "file": "s00-evidence.md",
+      "source_ids": [
+        "sd55-release",
+        "sd55-product",
+        "sd30",
+        "sd40",
+        "seededit30"
+      ],
+      "part": "公开依据与整体系统"
+    },
+    {
+      "id": "S01",
+      "title": "先看完整系统：条件、目标与交付",
+      "kind": "候选系统设计",
+      "file": "s01-system.md",
+      "source_ids": [
+        "sd55-release",
+        "sd40",
+        "qwen-image",
+        "qwen-layered"
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "图像VAE：压缩、细字与RGBA表示",
+      "kind": "基础方法与公开替代规格",
+      "file": "s02-vae.md",
+      "source_ids": [
+        "sd30",
+        "sd40",
+        "qwen-image",
+        "qwen-layered",
+        "diffusers-qwen"
+      ],
+      "part": "表示、主干与采样"
+    },
+    {
+      "id": "S03",
+      "title": "文字与图像怎样成为条件",
+      "kind": "基础机制与候选接口",
+      "file": "s03-conditions.md",
+      "source_ids": [
+        "sd40",
+        "seededit30",
+        "qwen-image",
+        "diffusers-qwen"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "MMDiT、位置编码与多图边界",
+      "kind": "数学机制与源码对照",
+      "file": "s04-mmdit.md",
+      "source_ids": [
+        "sd30",
+        "qwen-image",
+        "diffusers-qwen",
+        "qwen-layered"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "流匹配、条件目标与采样方向",
+      "kind": "数学推导与参数化约定",
+      "file": "s05-flow.md",
+      "source_ids": [
+        "sd30",
+        "qwen-image",
+        "qwen-layered",
+        "diffusers-qwen"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "多参考、多主体与多图输出",
+      "kind": "候选条件协议",
+      "file": "s06-references.md",
+      "source_ids": [
+        "sd40",
+        "sd55-product",
+        "qwen-image",
+        "diffusers-qwen"
+      ],
+      "part": "参考、编辑与透明素材"
+    },
+    {
+      "id": "S07",
+      "title": "局部编辑：四类mask与保持保证",
+      "kind": "数学机制与候选交付规则",
+      "file": "s07-local-edit.md",
+      "source_ids": [
+        "sd55-release",
+        "seededit30",
+        "qwen-image",
+        "diffusers-qwen"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "百轮编辑：累积误差、锚点与版本状态",
+      "kind": "候选状态设计与评价方法",
+      "file": "s08-multiturn.md",
+      "source_ids": [
+        "sd55-release",
+        "sd55-product",
+        "qwen-image",
+        "diffusers-qwen"
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "原生RGBA：透明度、合成与训练歧义",
+      "kind": "数学机制与公开方法类比",
+      "file": "s09-rgba.md",
+      "source_ids": [
+        "sd55-release",
+        "qwen-layered",
+        "layered-code",
+        "diffusers-qwen"
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "从透明素材到可编辑图层",
+      "kind": "公开方法与候选扩展",
+      "file": "s10-layers.md",
+      "source_ids": [
+        "sd55-product",
+        "qwen-layered",
+        "layered-code",
+        "diffusers-qwen"
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "小字、汉字与版式的联合生成",
+      "kind": "数据机制与候选设计",
+      "file": "s11-typography.md",
+      "source_ids": [
+        "sd55-release",
+        "sd30",
+        "sd40",
+        "qwen-image"
+      ],
+      "part": "文字、真实感与数据训练"
+    },
+    {
+      "id": "S12",
+      "title": "真实感、材质与奖励目标",
+      "kind": "机制分析与评价设计",
+      "file": "s12-realism.md",
+      "source_ids": [
+        "sd55-release",
+        "sd30",
+        "sd40",
+        "seededit30",
+        "qwen-image"
+      ]
+    },
+    {
+      "id": "S13",
+      "title": "数据生产：配对、透明图层与隔离",
+      "kind": "历史机制与候选数据协议",
+      "file": "s13-data.md",
+      "source_ids": [
+        "sd30",
+        "sd40",
+        "seededit30",
+        "qwen-image",
+        "qwen-layered"
+      ]
+    },
+    {
+      "id": "S14",
+      "title": "增量训练课程与参数更新",
+      "kind": "候选实施配方，尚未训练",
+      "file": "s14-training.md",
+      "source_ids": [
+        "sd40",
+        "seededit30",
+        "qwen-image",
+        "qwen-layered",
+        "diffusers-qwen"
+      ]
+    },
+    {
+      "id": "S15",
+      "title": "偏好优化、蒸馏与端到端加速",
+      "kind": "历史方法与候选优化顺序",
+      "file": "s15-posttraining.md",
+      "source_ids": [
+        "sd30",
+        "sd40",
+        "qwen-image",
+        "diffusers-qwen"
+      ]
+    },
+    {
+      "id": "S16",
+      "title": "公开工程路线与最小机制代码",
+      "kind": "固定源码阅读，未运行模型",
+      "file": "s16-engineering.md",
+      "source_ids": [
+        "qwen-image",
+        "qwen-layered",
+        "qwen-code",
+        "layered-code",
+        "diffusers-qwen"
+      ],
+      "part": "工程、成本与完整方案"
+    },
+    {
+      "id": "S17",
+      "title": "Token、显存、推理与交付成本",
+      "kind": "算术示例，非GPU实测或报价",
+      "file": "s17-resources.md",
+      "source_ids": [
+        "qwen-image",
+        "diffusers-qwen",
+        "qwen-layered",
+        "sd40"
+      ]
+    },
+    {
+      "id": "S18",
+      "title": "如何验证编辑、透明度与百轮稳定",
+      "kind": "候选评估与业务验收",
+      "file": "s18-evaluation.md",
+      "source_ids": [
+        "sd55-release",
+        "qwen-image",
+        "qwen-layered"
+      ]
+    },
+    {
+      "id": "S19",
+      "title": "Seedream5.5完整候选方案与投入选择",
+      "kind": "完整候选设计，效果待验证",
+      "file": "s19-plan.md",
+      "source_ids": [
+        "sd55-release",
+        "sd40",
+        "seededit30",
+        "qwen-image",
+        "qwen-layered",
+        "layered-code",
+        "diffusers-qwen"
+      ]
+    }
+  ]
+}

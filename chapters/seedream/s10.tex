@@ -1,0 +1,63 @@
+% Generated from series/seedream55/s10-layers.md
+\chapter{从透明素材到可编辑图层}\label{seedream-s10}
+\moduleinfo{S10}{公开方法与候选扩展}{\hyperref[sd-src-sd55-product]{\texttt{sd55-product}}、\hyperref[sd-src-qwen-layered]{\texttt{qwen-layered}}、\hyperref[sd-src-layered-code]{\texttt{layered-code}}、\hyperref[sd-src-diffusers-qwen]{\texttt{diffusers-qwen}}}
+
+一张透明贴纸、四张角色素材和一幅图的四层分解，输出都可能是多个 RGBA 文件，但任务含义不同。把它们统称为``多图层生成''，容易高估现成模型能够替代哪些环节。
+
+\section{三种任务分别定义}\label{seedream-s10-ux4e09ux79cdux4efbux52a1ux5206ux522bux5b9aux4e49}
+
+设文本为 \(p\)，输入栅格图为 \(I\)，第 \(\ell\) 层为 \(L_\ell=(F_\ell,\alpha_\ell)\)。
+
+{\def\LTcaptype{table} % do not increment counter
+\begin{longtable}[]{@{}lll@{}}
+\toprule\noalign{}
+任务 & 条件与目标 & 必须检查 \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+单素材生成 & \(p\to L_1\) & 主体、alpha和边缘 \\
+多素材生成 & \(p\to\{L_\ell\}\) & 各素材身份与整体用途 \\
+图像分解 & \(I\to(L_1,\ldots,L_K)\) & 层顺序、遮挡补全与重合成 \\
+\end{longtable}
+}
+
+Seedream 5.5 产品展示支持透明素材与分开的角色图，但不能仅由此确定其内部训练的是哪种可变层分解网络。
+
+Qwen-Image-Layered 论文研究了从文本到 RGBA、再到多层、再到输入图分解的阶段路径。其官方仓库同时明确：发布权重专门微调于图像分解，直接文本多层生成能力有限。因此本系列把它作为图层分解路线的基座，不承诺它已经替代通用透明文生图。
+
+\section{图层怎样重合成}\label{seedream-s10-ux56feux5c42ux600eux6837ux91cdux5408ux6210}
+
+在固定背景 \(C_0=B\) 上，按从后到前的顺序叠加：
+
+\[
+C_\ell=\alpha_\ell F_\ell+(1-\alpha_\ell)C_{\ell-1}.
+\]
+
+调换两层一般会改变结果，特别是半透明遮挡。图层列表必须保存顺序、坐标、尺寸及颜色约定，而不是只把文件按字母排列后交给下游猜。
+
+分解还会恢复原图中不可见的背景。被人物挡住的墙面没有唯一真实答案，生成补全可能合理却不等于实拍真值。不能把``能移动前景''进一步描述成恢复了不可观测的真实三维世界。
+
+\section{层编号怎样进入主干}\label{seedream-s10-ux5c42ux7f16ux53f7ux600eux6837ux8fdbux5165ux4e3bux5e72}
+
+Qwen-Image-Layered 对每层独立 VAE 编码，层轴不作时间压缩，再用 Layer3D RoPE 表达层编号与二维位置。输入条件图与待生成层使用不同标号，在联合注意力中交互。
+
+设每层 \(N\) 个 token，目标 \(K\) 层、源图 \(R\) 个 token，文本长度为 \(L\)，则总长度近似
+
+\[
+N_{\mathrm{all}}=KN+R+L.
+\]
+
+层数从2变为4，不是只多保存两张PNG；dense attention 的二次项会随总长度变化。所谓支持可变层数，还包括位置范围、训练分布、padding与最大预算，不能只在数组维度上增加一个整数。
+
+\section{图层隔离能保证到哪里}\label{seedream-s10-ux56feux5c42ux9694ux79bbux80fdux4fddux8bc1ux5230ux54eaux91cc}
+
+在已接受的图层栈中，若只平移某一前景层、完全不重生成其它层，其它层文件确实可以保持不变。但最终合成图在原遮挡处会显露背景，视觉结果变化范围可能大于前景的新位置。
+
+如果先把图片重新分解一次，每层的边界、颜色或分组都可能变。原图与新合成之间的差异不能被``每层都独立''掩盖。首版工作流应保存已接受图层栈，再做局部确定性操作；需要重生成某一层时，对该层重新验证内容和alpha。
+
+\section{如何比较不同分解}\label{seedream-s10-ux5982ux4f55ux6bd4ux8f83ux4e0dux540cux5206ux89e3}
+
+同一张图可能存在多个合理层序列，不能只按第1层对第1层逐像素评分。先评价重合成，再评价语义可编辑性和层序，必要时采用允许相邻层合并的对齐方法。
+
+对设计交付，用户关心的是标题能否独立换字、商品能否移动、背景能否延展。这些任务测试比``分出了五层''更能说明分解是否有用。

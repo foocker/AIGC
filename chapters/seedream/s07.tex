@@ -1,0 +1,75 @@
+% Generated from series/seedream55/s07-local-edit.md
+\chapter{局部编辑：四类mask与保持保证}\label{seedream-s07}
+\moduleinfo{S07}{数学机制与候选交付规则}{\hyperref[sd-src-sd55-release]{\texttt{sd55-release}}、\hyperref[sd-src-seededit30]{\texttt{seededit30}}、\hyperref[sd-src-qwen-image]{\texttt{qwen-image}}、\hyperref[sd-src-diffusers-qwen]{\texttt{diffusers-qwen}}}
+
+把外套改成红色，同时保持脸、背景和手部。这个任务至少包含两个评价：外套是否真的改对，外套之外是否保持。只看整体相似度，原图原样返回就可能取得很高分，却没有完成编辑。
+
+\begin{figure}[H]
+\centering
+\seedreambounded{\includegraphics[keepaspectratio,alt={工作区、活动目标与最终替换区域分别保存}]{assets/seedream/figures/editing.pdf}}
+\caption{工作区、活动目标与最终替换区域分别保存}
+\end{figure}
+
+\section{同一个区域需要四种定义}\label{seedream-s07-ux540cux4e00ux4e2aux533aux57dfux9700ux8981ux56dbux79cdux5b9aux4e49}
+
+设用户允许变化的像素区域为 \(M\)。模型内部还需要区分：
+
+{\def\LTcaptype{table} % do not increment counter
+\begin{longtable}[]{@{}lll@{}}
+\toprule\noalign{}
+掩码 & 控制对象 & 为什么不共用 \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+条件可见性 & query 能读哪些源与参考 & 注意力可见不代表目标要更新 \\
+去噪活动位 & 哪些 latent 参与采样更新 & 一个 latent 可能影响区域内外 \\
+监督有效位 & 哪些预测计入训练损失 & padding 与无真值不能作普通监督 \\
+最终合成 alpha & 交付时替换哪些像素 & 保持保证在最终工作表示上执行 \\
+\end{longtable}
+}
+
+原生 pipeline 的 mask 参数含义由源码决定，不能把本文的四类名字直接当作已有接口。
+
+\section{像素区域怎样进入latent网格}\label{seedream-s07-ux50cfux7d20ux533aux57dfux600eux6837ux8fdbux5165latentux7f51ux683c}
+
+令 \(S=\{i:M_i=1\}\) 是最终替换区。VAE encoder、主干与 decoder 都可能使附近位置相互影响，因此先为生成建立更大的工作区 \(W\supseteq S\)，再在输出中只替换允许区域。
+
+Qwen 替代实例的有效 token 步长为16像素，不能据此把一个10像素按钮映射成完全独立的一个 token。真实感受野、下采样与边缘混合会越过按钮边界。首版可让目标工作窗口完整去噪，用对齐源图作条件，最后在像素端合成。
+
+\section{干净条件与重噪覆盖}\label{seedream-s07-ux5e72ux51c0ux6761ux4ef6ux4e0eux91cdux566aux8986ux76d6}
+
+源图编码成干净条件 \(z_s\) 后，可以保持不随采样变化。另一种常见候选是在已知区覆盖
+
+\[
+z_\sigma^{\mathrm{known}}=(1-\sigma)z_s+\sigma\epsilon_{\mathrm{fixed}}.
+\]
+
+这种做法仍是一条随 \(\sigma\) 变化的已知噪声路径，和干净源条件不同。固定噪声便于定义路径与复现，但不构成像素无损保证；训练与推理是否采用覆盖也必须匹配任务。
+
+不能把干净条件的零噪声标记、当前活动目标的时间和 loss mask 合并成一个全局标量，否则模型收到的噪声语义会与真实输入不一致。
+
+\section{最终硬保持能保证什么}\label{seedream-s07-ux6700ux7ec8ux786cux4fddux6301ux80fdux4fddux8bc1ux4ec0ux4e48}
+
+对工作图 \(\hat x\)，使用允许变化的 alpha \(A\) 合成：
+
+\[
+y_i=\begin{cases}
+x_{s,i},&A_i=0,\\
+A_i\hat x_i+(1-A_i)x_{s,i},&A_i>0.
+\end{cases}
+\]
+
+严格零区直接复制源数据，避免无谓的浮点往返。保证成立的范围包括同一尺寸、坐标与已规范化的工作色彩表示。若后续缩放、色彩变换或有损编码，最终文件解码像素仍可能改变；应在交付格式上重新核对，不能只检查合成前数组。
+
+阴影、反射和遮挡是常见边界。如果只允许外套像素改变，新的红色反光便不能同时要求修改到脸上。任务编译时先说明允许影响范围，才能评价模型是否做对。
+
+\section{两个分项指标一起报告}\label{seedream-s07-ux4e24ux4e2aux5206ux9879ux6307ux6807ux4e00ux8d77ux62a5ux544a}
+
+设保护区为 \(P=\{i:A_i=0\}\)，保持误差可以用
+
+\[
+e_P=\frac1{|P|}\sum_{i\in P}\|y_i-x_{s,i}\|_1.
+\]
+
+同时记录目标区域的指令成功率、边界自然度和主体身份。没有目标成功，低 \(e_P\) 只说明可能没有改；没有保持检查，目标成功又可能靠重画整张图取得。

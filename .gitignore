@@ -25,6 +25,7 @@ t.py
 *.fls
 # These selected paper excerpts belong to the editable Seedance chapter set.
 !assets/seedance/figures/*.png
+!assets/seedream/figures/*.png
 
 # README previews of the translated and original book tables of contents.
 !assets/principles-of-diffusion-models/toc-*.png

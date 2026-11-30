@@ -1,0 +1,55 @@
+\chapter{来源、固定版本与结论范围}
+\label{seedream-sources}
+公开网页按2026年11月30日取证；论文按下列固定版本阅读。
+代码仅查阅实现，没有下载模型权重或运行生成训练。
+逐项定位与文件哈希保存在仓库的研究记录，不能把公开替代模型的配置解释成Seedream参数。
+\par\medskip\phantomsection\label{sd-src-sd55-release}
+\noindent\textbf{\texttt{sd55-release}}\quad Seedream 5.5 官方发布说明\par
+2026-11-09发布；2026-11-30读取\par
+百轮编辑演示、未编辑区域保持、原生RGBA、真实感与小字改善；厂商评测口径。未披露本文的完整网络、训练量或算力。\par
+\url{https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5}
+\par\medskip\phantomsection\label{sd-src-sd55-product}
+\noindent\textbf{\texttt{sd55-product}}\quad Seedream 5.5 官方产品展示\par
+2026-11-30读取\par
+编辑、透明素材与参考生成的产品示例。展示不能确定内部实现或通用成功率。\par
+\url{https://seed.bytedance.com/en/seedream5_5}
+\par\medskip\phantomsection\label{sd-src-sd30}
+\noindent\textbf{\texttt{sd30}}\quad Seedream 3.0 Technical Report\par
+arXiv:2504.11346v3\par
+MMDiT、混合分辨率、跨模态RoPE、流匹配与REPA、数据与后训练、采样加速。属于3.0，不能视为5.5原样配置。\par
+\url{https://arxiv.org/abs/2504.11346v3}
+\par\medskip\phantomsection\label{sd-src-sd40}
+\noindent\textbf{\texttt{sd40}}\quad Seedream 4.0: Toward Next-generation Multimodal Image Generation\par
+arXiv:2509.20427v3，包含4.5\par
+高压缩VAE与高效DiT、统一生成编辑、多图输入输出、PE、ADP/ADM、量化；speculative decoding用于PE。精确5.5拓扑未由此确定。\par
+\url{https://arxiv.org/abs/2509.20427v3}
+\par\medskip\phantomsection\label{sd-src-seededit30}
+\noindent\textbf{\texttt{seededit30}}\quad SeedEdit 3.0: Fast and High-Quality Generative Image Editing\par
+arXiv:2506.05083v2\par
+多源编辑配对、meta-info、VLM与扩散的连接、编辑与保持权衡。不是5.5逐层实现。\par
+\url{https://arxiv.org/abs/2506.05083v2}
+\par\medskip\phantomsection\label{sd-src-qwen-image}
+\noindent\textbf{\texttt{qwen-image}}\quad Qwen-Image Technical Report\par
+arXiv:2508.02324v1\par
+公开替代基座的VLM/VAE双编码、20B MMDiT、60层、24头、8倍VAE与2倍patch、小字训练、DPO与GRPO。\par
+\url{https://arxiv.org/abs/2508.02324v1}
+\par\medskip\phantomsection\label{sd-src-qwen-layered}
+\noindent\textbf{\texttt{qwen-layered}}\quad Qwen-Image-Layered: Towards Inherent Editability via Layer Decomposition\par
+arXiv:2512.15603v1\par
+RGBA-VAE、独立层编码、Layer3D RoPE、可变层分解、多阶段训练与PSD数据。层分解不等于一般文本生成RGBA。\par
+\url{https://arxiv.org/abs/2512.15603v1}
+\par\medskip\phantomsection\label{sd-src-qwen-code}
+\noindent\textbf{\texttt{qwen-code}}\quad QwenLM/Qwen-Image\par
+commit 6b5e1f5cec987d404be5ac6657db3b9aacb56a89\par
+官方使用入口与模型系列说明；实际替代实现按对应权重版本选择。\par
+\url{https://github.com/QwenLM/Qwen-Image/tree/6b5e1f5cec987d404be5ac6657db3b9aacb56a89}
+\par\medskip\phantomsection\label{sd-src-layered-code}
+\noindent\textbf{\texttt{layered-code}}\quad QwenLM/Qwen-Image-Layered\par
+commit 54c4fe47e76d745775e03fc66ee38457280ed9ea\par
+官方明确发布权重侧重image-to-multi-RGBA分解，文本直接多层生成能力有限；代码许可证说明。\par
+\url{https://github.com/QwenLM/Qwen-Image-Layered/tree/54c4fe47e76d745775e03fc66ee38457280ed9ea}
+\par\medskip\phantomsection\label{sd-src-diffusers-qwen}
+\noindent\textbf{\texttt{diffusers-qwen}}\quad huggingface/diffusers\par
+commit 08d5de30ed6ccde08f27ef2884e9c4c971cc3bbb\par
+固定Qwen图像、Edit、EditPlus、Layered pipelines和Transformer/VAE实现；接口与动态文本依赖。\par
+\url{https://github.com/huggingface/diffusers/tree/08d5de30ed6ccde08f27ef2884e9c4c971cc3bbb}

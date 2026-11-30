@@ -1,0 +1,176 @@
+{
+  "retrieved_date": "2026-11-30",
+  "sources": [
+    {
+      "id": "sd55-release",
+      "title": "Seedream 5.5 官方发布说明",
+      "version": "2026-11-09发布；2026-11-30读取",
+      "url": "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5",
+      "supports": "百轮编辑演示、未编辑区域保持、原生RGBA、真实感与小字改善；厂商评测口径。未披露本文的完整网络、训练量或算力。",
+      "locations": [
+        "Multi-turn editing with pixel-level preservation",
+        "Native RGBA assets",
+        "Seedream 5.5 evaluations"
+      ],
+      "sha256": "57655bd8139e3ecb45968b0a6b7e09c2832c2be224958b3c3100d6f8e9f6ea00"
+    },
+    {
+      "id": "sd55-product",
+      "title": "Seedream 5.5 官方产品展示",
+      "version": "2026-11-30读取",
+      "url": "https://seed.bytedance.com/en/seedream5_5",
+      "supports": "编辑、透明素材与参考生成的产品示例。展示不能确定内部实现或通用成功率。",
+      "locations": [
+        "Multi-turn editing",
+        "Transparent creatives"
+      ],
+      "sha256": "8c15a54abf0bfc6d4fc6dc2eff8cf348750d241c8f3b310637c96aa72c1cbdcf"
+    },
+    {
+      "id": "sd30",
+      "title": "Seedream 3.0 Technical Report",
+      "version": "arXiv:2504.11346v3",
+      "url": "https://arxiv.org/abs/2504.11346v3",
+      "supports": "MMDiT、混合分辨率、跨模态RoPE、流匹配与REPA、数据与后训练、采样加速。属于3.0，不能视为5.5原样配置。",
+      "locations": [
+        "PDF pp.5-8, sections 2.1-2.4"
+      ],
+      "file": "I02_Seedream_3.0_2504.11346v3.pdf",
+      "sha256": "aff968bdd9c7cfe897b5235c9549a2674f415285f12c7eb211fcfb73f2a95e31"
+    },
+    {
+      "id": "sd40",
+      "title": "Seedream 4.0: Toward Next-generation Multimodal Image Generation",
+      "version": "arXiv:2509.20427v3，包含4.5",
+      "url": "https://arxiv.org/abs/2509.20427v3",
+      "supports": "高压缩VAE与高效DiT、统一生成编辑、多图输入输出、PE、ADP/ADM、量化；speculative decoding用于PE。精确5.5拓扑未由此确定。",
+      "locations": [
+        "PDF pp.4-6, sections 1-2.3",
+        "PDF p.14, section 4"
+      ],
+      "file": "I01_Seedream_4.0_and_4.5_2509.20427v3.pdf",
+      "sha256": "80c7dd17a29c2645e12180df05a8e43563da8d5b9475635f7205c01703f3b019"
+    },
+    {
+      "id": "seededit30",
+      "title": "SeedEdit 3.0: Fast and High-Quality Generative Image Editing",
+      "version": "arXiv:2506.05083v2",
+      "url": "https://arxiv.org/abs/2506.05083v2",
+      "supports": "多源编辑配对、meta-info、VLM与扩散的连接、编辑与保持权衡。不是5.5逐层实现。",
+      "locations": [
+        "PDF pp.4-8, sections 3.1-3.4"
+      ],
+      "file": "I03_SeedEdit_3.0_2506.05083v2.pdf",
+      "sha256": "1574e67ed4272b7ed2f23ef55e12edebc14c0e1830ecaaa807dc8ae4d7373d9c"
+    },
+    {
+      "id": "qwen-image",
+      "title": "Qwen-Image Technical Report",
+      "version": "arXiv:2508.02324v1",
+      "url": "https://arxiv.org/abs/2508.02324v1",
+      "supports": "公开替代基座的VLM/VAE双编码、20B MMDiT、60层、24头、8倍VAE与2倍patch、小字训练、DPO与GRPO。",
+      "locations": [
+        "PDF pp.7-9, sections 2.1-2.4 and Table 1",
+        "PDF pp.17-19, sections 4.2-4.3"
+      ],
+      "file": "I04_Qwen_Image_2508.02324v1.pdf",
+      "sha256": "16538964f7c446ec1fe422d0c7293b7ff7d7f009bc3788a116b20456607779bf"
+    },
+    {
+      "id": "qwen-layered",
+      "title": "Qwen-Image-Layered: Towards Inherent Editability via Layer Decomposition",
+      "version": "arXiv:2512.15603v1",
+      "url": "https://arxiv.org/abs/2512.15603v1",
+      "supports": "RGBA-VAE、独立层编码、Layer3D RoPE、可变层分解、多阶段训练与PSD数据。层分解不等于一般文本生成RGBA。",
+      "locations": [
+        "PDF pp.5-7, sections 3.1-4.2"
+      ],
+      "file": "I05_Qwen_Image_Layered_2512.15603v1.pdf",
+      "sha256": "af8994674db763027ce9ed86262f96c1ecff253e6c583bd70167c8643070ca28"
+    },
+    {
+      "id": "qwen-code",
+      "title": "QwenLM/Qwen-Image",
+      "version": "commit 6b5e1f5cec987d404be5ac6657db3b9aacb56a89",
+      "url": "https://github.com/QwenLM/Qwen-Image/tree/6b5e1f5cec987d404be5ac6657db3b9aacb56a89",
+      "supports": "官方使用入口与模型系列说明；实际替代实现按对应权重版本选择。",
+      "locations": [
+        "README.md"
+      ],
+      "revision": "6b5e1f5cec987d404be5ac6657db3b9aacb56a89"
+    },
+    {
+      "id": "layered-code",
+      "title": "QwenLM/Qwen-Image-Layered",
+      "version": "commit 54c4fe47e76d745775e03fc66ee38457280ed9ea",
+      "url": "https://github.com/QwenLM/Qwen-Image-Layered/tree/54c4fe47e76d745775e03fc66ee38457280ed9ea",
+      "supports": "官方明确发布权重侧重image-to-multi-RGBA分解，文本直接多层生成能力有限；代码许可证说明。",
+      "locations": [
+        "README.md"
+      ],
+      "revision": "54c4fe47e76d745775e03fc66ee38457280ed9ea"
+    },
+    {
+      "id": "diffusers-qwen",
+      "title": "huggingface/diffusers",
+      "version": "commit 08d5de30ed6ccde08f27ef2884e9c4c971cc3bbb",
+      "url": "https://github.com/huggingface/diffusers/tree/08d5de30ed6ccde08f27ef2884e9c4c971cc3bbb",
+      "supports": "固定Qwen图像、Edit、EditPlus、Layered pipelines和Transformer/VAE实现；接口与动态文本依赖。",
+      "locations": [
+        "src/diffusers/pipelines/qwenimage/ and models/transformers/transformer_qwenimage.py"
+      ],
+      "revision": "08d5de30ed6ccde08f27ef2884e9c4c971cc3bbb"
+    }
+  ],
+  "code_files": [
+    {
+      "source_id": "diffusers-qwen-pinned",
+      "revision": "08d5de30ed6ccde08f27ef2884e9c4c971cc3bbb",
+      "path": "src/diffusers/models/autoencoders/autoencoder_kl_qwenimage.py",
+      "url": "https://raw.githubusercontent.com/huggingface/diffusers/08d5de30ed6ccde08f27ef2884e9c4c971cc3bbb/src/diffusers/models/autoencoders/autoencoder_kl_qwenimage.py",
+      "sha256": "617335a19409052b308b6115a799a50df4108935d880961b35bc7b9fa05354fa"
+    },
+    {
+      "source_id": "diffusers-qwen-pinned",
+      "revision": "08d5de30ed6ccde08f27ef2884e9c4c971cc3bbb",
+      "path": "src/diffusers/models/transformers/transformer_qwenimage.py",
+      "url": "https://raw.githubusercontent.com/huggingface/diffusers/08d5de30ed6ccde08f27ef2884e9c4c971cc3bbb/src/diffusers/models/transformers/transformer_qwenimage.py",
+      "sha256": "df956f9c910c559388ecac05f2e7c3b08f592c68ae362f90e4fcd369c15acb69"
+    },
+    {
+      "source_id": "diffusers-qwen-pinned",
+      "revision": "08d5de30ed6ccde08f27ef2884e9c4c971cc3bbb",
+      "path": "src/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit.py",
+      "url": "https://raw.githubusercontent.com/huggingface/diffusers/08d5de30ed6ccde08f27ef2884e9c4c971cc3bbb/src/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit.py",
+      "sha256": "dad5566fdc1cee95b2d5c068276accbc947d5fd017d5cac4e9b424ab7114182f"
+    },
+    {
+      "source_id": "diffusers-qwen-pinned",
+      "revision": "08d5de30ed6ccde08f27ef2884e9c4c971cc3bbb",
+      "path": "src/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py",
+      "url": "https://raw.githubusercontent.com/huggingface/diffusers/08d5de30ed6ccde08f27ef2884e9c4c971cc3bbb/src/diffusers/pipelines/qwenimage/pipeline_qwenimage_edit_plus.py",
+      "sha256": "a621316b1e860b71cbde38782167d54c50864aa75d61f9bb8d73199b7b31561c"
+    },
+    {
+      "source_id": "diffusers-qwen-pinned",
+      "revision": "08d5de30ed6ccde08f27ef2884e9c4c971cc3bbb",
+      "path": "src/diffusers/pipelines/qwenimage/pipeline_qwenimage_layered.py",
+      "url": "https://raw.githubusercontent.com/huggingface/diffusers/08d5de30ed6ccde08f27ef2884e9c4c971cc3bbb/src/diffusers/pipelines/qwenimage/pipeline_qwenimage_layered.py",
+      "sha256": "a1e3b85c6744ec329c0b76bd0a355b8e54f91b3ce5204472ad6b2573fef4e161"
+    },
+    {
+      "source_id": "qwen-image-repo",
+      "revision": "6b5e1f5cec987d404be5ac6657db3b9aacb56a89",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/QwenLM/Qwen-Image/6b5e1f5cec987d404be5ac6657db3b9aacb56a89/README.md",
+      "sha256": "12878946f055f1e1bd5f58e90891b845ad178171a71154dbb6a841dcb1fed5c6"
+    },
+    {
+      "source_id": "qwen-layered-repo",
+      "revision": "54c4fe47e76d745775e03fc66ee38457280ed9ea",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/QwenLM/Qwen-Image-Layered/54c4fe47e76d745775e03fc66ee38457280ed9ea/README.md",
+      "sha256": "fdb63812e595f581d9edb46501cf84ef36403e327f0f90f8d01bff4ea3a0fd32"
+    }
+  ]
+}
