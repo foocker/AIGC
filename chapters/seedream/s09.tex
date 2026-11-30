@@ -2,7 +2,9 @@
 \chapter{原生RGBA：透明度、合成与训练歧义}\label{seedream-s09}
 \moduleinfo{S09}{数学机制与公开方法类比}{\hyperref[sd-src-sd55-release]{\texttt{sd55-release}}、\hyperref[sd-src-qwen-layered]{\texttt{qwen-layered}}、\hyperref[sd-src-layered-code]{\texttt{layered-code}}、\hyperref[sd-src-diffusers-qwen]{\texttt{diffusers-qwen}}}
 
-透明背景图不是在棋盘格背景上画一个主体。真正的 RGBA 文件包含颜色与 alpha，换到黑底、白底和彩色背景时都应有合理边缘。玻璃、烟雾和发丝还需要连续透明度，而非只有0与1的前景分割。
+把主体从棋盘格背景上抠下来，得到的往往不是一个能用的透明素材。真正可用的 RGBA 文件保存颜色与 alpha，放到黑底、白底或彩色背景上边缘都要成立；玻璃、烟雾和发丝还需要连续透明度，而不是前景与背景的二值分割。
+
+难的是 alpha 很难从图像里被''读出来''：一个像素只告诉我们合成后的颜色，前景色和覆盖比例却各有一份自由度。下面从合成约定开始，说明这个歧义为什么绕不过去，以及候选方案怎么在它上面建立监督。
 
 \section{先固定合成约定}\label{seedream-s09-ux5148ux56faux5b9aux5408ux6210ux7ea6ux5b9a}
 
@@ -12,7 +14,7 @@
 C=\alpha F+(1-\alpha)B.
 \]
 
-预乘形式保存 \(P=\alpha F\)，合成为 \(C=P+(1-\alpha)B\)。两者在 \(\alpha>0\) 时可换算；当 \(\alpha=0\) 时，\(F\) 不由可见图像确定，不能除以0来``恢复真实隐藏颜色''。
+预乘形式保存 \(P=\alpha F\)，合成为 \(C=P+(1-\alpha)B\)。两者在 \(\alpha>0\) 时可换算；当 \(\alpha=0\) 时，\(F\) 不由可见图像确定，不能除以0来''恢复真实隐藏颜色''。
 
 alpha 本身是线性覆盖量，不应套用 RGB 的 gamma 曲线。PNG、内部工作数组与下游设计工具采用何种约定，要在读写边界明确转换。对预乘 RGB 再乘一次 alpha，会把半透明边缘变暗。
 
@@ -49,7 +51,7 @@ alpha 本身是线性覆盖量，不应套用 RGB 的 gamma 曲线。PNG、内�
 
 Qwen-Image-Layered 提供了四通道 VAE 的公开前例：RGB 补不透明 alpha，与 RGBA 共同训练，并让每个图层独立编码。候选工程先验证 codec 重建，再让生成主干适配新潜空间；相同 latent 维度并不意味着旧生成权重天然认识新分布。
 
-若没有训练资源，可以用公开分解模型产出可编辑图层，或采用 RGB生成加抠图的组合，但要按实际路径说明。后者与原生联合生成有不同的失败方式，尤其在透明反射和柔软边缘上。
+没有训练资源时，可以用公开分解模型产出可编辑图层，或采用 RGB 生成加抠图的组合，但要在交付说明里写清实际走的是哪条路径。后者的失败方式和原生联合生成不同，集中在透明反射和柔软边缘上。
 
 \section{交付时看哪些背景}\label{seedream-s09-ux4ea4ux4ed8ux65f6ux770bux54eaux4e9bux80ccux666f}
 

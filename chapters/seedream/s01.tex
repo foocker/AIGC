@@ -2,7 +2,7 @@
 \chapter{先看完整系统：条件、目标与交付}\label{seedream-s01}
 \moduleinfo{S01}{候选系统设计}{\hyperref[sd-src-sd55-release]{\texttt{sd55-release}}、\hyperref[sd-src-sd40]{\texttt{sd40}}、\hyperref[sd-src-qwen-image]{\texttt{qwen-image}}、\hyperref[sd-src-qwen-layered]{\texttt{qwen-layered}}}
 
-给一张商品照片，要求把瓶盖改成磨砂金属、保留瓶身文字，再输出透明背景素材。这句话已经包含三个不同任务：理解编辑意图、生成目标内容、按规则交付像素与 alpha。若只画一个``图像模型''方框，后面很难检查保持与透明度在哪一步成立。
+给一张商品照片，要求把瓶盖改成磨砂金属、保留瓶身文字，再输出透明背景素材。这句话已经包含三个不同任务：理解编辑意图、生成目标内容、按规则交付像素与 alpha。若只画一个“图像模型”方框，后面很难检查保持与透明度在哪一步成立。
 
 \section{先定义未知量}\label{seedream-s01-ux5148ux5b9aux4e49ux672aux77e5ux91cf}
 
@@ -37,7 +37,7 @@
 
 \section{模型内部的候选连接}\label{seedream-s01-ux6a21ux578bux5185ux90e8ux7684ux5019ux9009ux8fdeux63a5}
 
-第一条内容路径由 VLM 读取文字与图像，得到语义条件 \(h_c\)；第二条由 VAE 读取源图和参考，得到重建细节 latent \(z_s,z_R\)。带噪目标 \(z_\sigma\) 与条件一起进入图文联合主干，预测目标的去噪方向。采样器只更新目标，源内容的``干净''指输入 latent 固定，不意味着它的深层隐藏状态必然固定。
+第一条内容路径由 VLM 读取文字与图像，得到语义条件 \(h_c\)；第二条由 VAE 读取源图和参考，得到重建细节 latent \(z_s,z_R\)。带噪目标 \(z_\sigma\) 与条件一起进入图文联合主干，预测目标的去噪方向。采样器只更新目标，源内容的“干净”指输入 latent 固定，不意味着它的深层隐藏状态必然固定。
 
 语义与细节双路径是 Qwen 编辑公开实现中的可检查前例。本文可以借它提出替代方案，但不能据此断定 Seedream 5.5 的 VLM 恰好以同样方式输出隐藏状态，或其源图只走一层 VAE。
 

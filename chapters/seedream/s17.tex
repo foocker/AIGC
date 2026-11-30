@@ -2,17 +2,17 @@
 \chapter{Token、显存、推理与交付成本}\label{seedream-s17}
 \moduleinfo{S17}{算术示例，非GPU实测或报价}{\hyperref[sd-src-qwen-image]{\texttt{qwen-image}}、\hyperref[sd-src-diffusers-qwen]{\texttt{diffusers-qwen}}、\hyperref[sd-src-qwen-layered]{\texttt{qwen-layered}}、\hyperref[sd-src-sd40]{\texttt{sd40}}}
 
-一张4K图不是一张1K图的四倍计算。图像边长、参考数与图层数都改变序列长度，dense attention还带来二次交互项。先算对象和单位，再讨论硬件与速度。
+一张 4K 图不是一张 1K 图的四倍计算。边长、参考数与图层数都在改变序列长度，dense attention 还带来二次交互项。成本讨论的第一步，是把对象和单位算清楚。
 
 \section{使用一套明确的替代规格}\label{seedream-s17-ux4f7fux7528ux4e00ux5957ux660eux786eux7684ux66ffux4ee3ux89c4ux683c}
 
-本章只采用Qwen-Image原系列的公开算例：VAE空间/8、主干patch每轴2、latent16通道、24头、隐藏宽3072。令交付尺寸为 \(H\times W\)，无padding时
+本章只采用 Qwen-Image 原系列的公开算例：VAE 空间/8、主干 patch 每轴2、latent16通道、24头、隐藏宽3072。令交付尺寸为 \(H\times W\)，无 padding 时
 
 \[
 N=(H/16)(W/16).
 \]
 
-下表暂不含文本和参考，按每头显式分数矩阵、24头、BF16每元素2字节计算：
+下表暂不含文本和参考，按每头显式分数矩阵、24头、BF16 每元素2字节计算：
 
 {\def\LTcaptype{table} % do not increment counter
 \begin{longtable}[]{@{}lrr@{}}
@@ -28,36 +28,36 @@ N=(H/16)(W/16).
 \end{longtable}
 }
 
-这些数是矩阵体积，不是Flash Attention实际峰值显存。Flash避免保存完整矩阵，但dense连接仍参与算术。两轴各放大2倍，token变4倍，完整交互变16倍。
+这些是矩阵体积，不是 Flash Attention 的实际峰值显存。Flash 避免了保存完整矩阵，dense 连接仍然参与算术。两轴各放大2倍，token 变4倍，完整交互变16倍。
 
 \section{参考和图层怎样增加预算}\label{seedream-s17-ux53c2ux8003ux548cux56feux5c42ux600eux6837ux589eux52a0ux9884ux7b97}
 
 一张同尺寸干净源与一张目标拼接，视觉序列变成约 \(2N\)，交互约为单图4倍。三张同尺寸参考加一张目标约为 \(4N\)，视觉交互约16倍，另加文字。
 
-若改用摘要cross-attention，设参考预算为 \(r\)，读取项约为 \(Nr\)，但编码器与池化器仍要处理原图。不能把摘要后的长度误作原始输入也只花同样计算。
+改用摘要 cross-attention，设参考预算为 \(r\)，读取项约为 \(Nr\)，但编码器与池化器仍要处理原图。摘要之后的长度，不能当作原始输入也只花同样计算。
 
-图层任务用 \(KN+R+L\) 计算总长度。没有沿层轴压缩时，每层都要编码与解码；只减少输出PNG文件体积不会减少latent主干计算。
+图层任务用 \(KN+R+L\) 计算总长度。没有沿层轴压缩时，每层都要编码与解码；只缩小输出 PNG 的体积，减不掉 latent 主干的计算。
 
 \section{权重、激活和训练状态分别计算}\label{seedream-s17-ux6743ux91cdux6fc0ux6d3bux548cux8badux7ec3ux72b6ux6001ux5206ux522bux8ba1ux7b97}
 
-20B主干按每元素2字节约40GB，仅是权重量级。VLM、VAE、激活、attention工作区和通信缓冲另计；组件分阶段卸载与量化可以减少同时驻留，但需要测PCIe与重新加载开销。
+20B 主干按每元素2字节约40GB，这只是权重量级。VLM、VAE、激活、attention 工作区和通信缓冲另计；组件分阶段卸载与量化可以减少同时驻留，代价是要测 PCIe 与重新加载的开销。
 
-全参Adam训练按每参数约16字节作混合精度状态估算，20B约320GB，激活仍在外面。具体实现的梯度、主副本与优化器精度会改变数字。LoRA减少可训练状态，不取消从损失到adapter经过冻结主干的反传。
+全参 Adam 训练按每参数约16字节作混合精度状态估算，20B 约320GB，激活还在外面。具体实现的梯度、主副本与优化器精度都会改变这个数字。LoRA 减少的是可训练状态，不取消''从损失到 adapter 穿过冻结主干''的反传。
 
-缓存也需要明确对象。例如12处、512维、4096参考位置的BF16 K/V为
+缓存同样要说明对象。例如12处、512维、4096参考位置的 BF16 K/V 为
 
 \[
 12\times4096\times512\times2_{K,V}\times2_{\mathrm{bytes}}
 \approx100.7\ \mathrm{MB}.
 \]
 
-这只是本文另训摘要reader时的候选预算，不是原生Qwen拼接路径已有的缓存项。
+这只是本文另训摘要 reader 时的候选预算，不是原生 Qwen 拼接路径已有的缓存项。
 
 \section{网络求值与墙钟}\label{seedream-s17-ux7f51ux7edcux6c42ux503cux4e0eux5899ux949f}
 
-设采样步数 \(K\)，每步guidance求值数为 \(G\)，逻辑NFE约为 \(KG\)。合成batch会改变吞吐，但没有消除多分支计算；PE自回归调用与RGBA解码另计。
+设采样步数 \(K\)，每步 guidance 求值数为 \(G\)，逻辑 NFE 约为 \(KG\)。合成 batch 会改变吞吐，但没有消除多分支计算；PE 自回归调用与 RGBA 解码另计。
 
-延迟至少分冷启动、热缓存、单请求与并发。只有给出GPU、精度、尺寸、参考数、步数、分支数与输出格式，测得的秒数才有可比较含义。本系列不以论文中的历史速度代替当前业务机器测量。
+延迟至少分冷启动、热缓存、单请求与并发四种情形。只有给出 GPU、精度、尺寸、参考数、步数、分支数与输出格式，测出来的秒数才有可比较的含义。本系列不用论文里的历史速度替代当前业务机器上的测量。
 
 \section{交付成本算到失败为止}\label{seedream-s17-ux4ea4ux4ed8ux6210ux672cux7b97ux5230ux5931ux8d25ux4e3aux6b62}
 
@@ -67,4 +67,4 @@ N=(H/16)(W/16).
 C_{\mathrm{delivery}}=\frac{200\times2+600+200}{80}=15\text{元/项}.
 \]
 
-2元是算例单价，不是Seedream报价。超时、放弃和未通过候选仍进入分子；零交付时单位成本不定义，报告已消耗费用。优化的目标是更少成本达到同样交付标准，而不只是降低单次出图时间。
+2元是算例单价，不是 Seedream 报价。超时、放弃和未通过的候选仍然进入分子；零交付时单位成本没有定义，应报告已消耗费用。优化的目标是''用更少成本达到同样的交付标准''，而不只是降低单次出图时间。

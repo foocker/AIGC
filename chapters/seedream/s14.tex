@@ -2,13 +2,13 @@
 \chapter{增量训练课程与参数更新}\label{seedream-s14}
 \moduleinfo{S14}{候选实施配方，尚未训练}{\hyperref[sd-src-sd40]{\texttt{sd40}}、\hyperref[sd-src-seededit30]{\texttt{seededit30}}、\hyperref[sd-src-qwen-image]{\texttt{qwen-image}}、\hyperref[sd-src-qwen-layered]{\texttt{qwen-layered}}、\hyperref[sd-src-diffusers-qwen]{\texttt{diffusers-qwen}}}
 
-给现成图像基座补多轮保持和RGBA，至少涉及两种变化：任务改变，表示也可能改变。它们不应一开始同时打开所有参数，否则结果退化时无法判断原因。
+给现成的图像基座补上多轮保持和 RGBA，至少涉及两种变化：任务变了，表示也可能变。这两件事不该在一开始就同时打开所有参数——结果一旦退化，就分不清是哪一样引起的。
 
 \section{先锁定一个可复现基线}\label{seedream-s14-ux5148ux9501ux5b9aux4e00ux4e2aux53efux590dux73b0ux57faux7ebf}
 
-RGB编辑首版选择与公开 Qwen Edit pipeline 配套的权重、VLM、VAE和scheduler。先确认原版生成、真实图重建与编辑能被固定任务解释，再接应用层状态与保持合成。
+RGB 编辑的首版选择与公开 Qwen Edit pipeline 配套的权重、VLM、VAE 和 scheduler。先确认原版生成、真实图重建与编辑都能被固定任务解释，再接应用层状态与保持合成。
 
-模型是否训练、API是否支持，本系列不作假设。只能调用闭源产品时，工作范围是任务、资产、评估与交付；没有内部微调入口就不能按本章上传任意adapter。下表面向可自建的公开替代路线。
+模型是否可训练、API 是否开放，本系列不作假设。只能调用闭源产品时，工作范围就是任务、资产、评估与交付；没有内部微调入口，就没法按本章上传任意 adapter。下面的表面向可自建的公开替代路线。
 
 {\def\LTcaptype{table} % do not increment counter
 \begin{longtable}[]{@{}
@@ -16,13 +16,7 @@ RGB编辑首版选择与公开 Qwen Edit pipeline 配套的权重、VLM、VAE和
   >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
   >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
 \toprule\noalign{}
-\begin{minipage}[b]{\linewidth}\raggedright
-阶段
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-变化对象
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-通过后再做什么
-\end{minipage} \\
+阶段 & 变化对象 & 通过后再做什么 \\
 \midrule\noalign{}
 \endhead
 \bottomrule\noalign{}
@@ -36,7 +30,7 @@ T5 偏好与少步数 & 独立student或任务权重 & 在相同约束下测质�
 \end{longtable}
 }
 
-Qwen-Image-Layered 的多阶段路径提供公开参考，但论文中的步数与内部数据量不是小团队直接复制即可获得的配方。已发布分解权重也不能替代T3通用透明生成的验证。
+Qwen-Image-Layered 的多阶段路径可作为公开参考，但论文中的步数与内部数据量，并不是小团队照抄就能得到的配方。已发布的分解权重，也替代不了 T3 通用透明生成的验证。
 
 \section{损失先按有效样本定义}\label{seedream-s14-ux635fux5931ux5148ux6309ux6709ux6548ux6837ux672cux5b9aux4e49}
 
@@ -48,22 +42,22 @@ Qwen-Image-Layered 的多阶段路径提供公开参考，但论文中的步数�
 \mathcal L_{\mathrm{flow}}=\frac1{|V|}\sum_{b\in V}\ell_b,
 \]
 
-\(V\) 为分母非零的样本集合，\(i\) 遍历真正的标量元素。token mask 广播到通道后，分母也应计入相同标量；不同卡有不同有效数量时，归约全局计数并修正梯度缩放。
+\(V\) 为分母非零的样本集合，\(i\) 遍历真正的标量元素。token mask 广播到通道后，分母也要计入相同的标量；不同卡上有效数量不同时，要归约全局计数并修正梯度缩放。
 
-保持项可以在适用的对齐区域约束干净估计 \(\hat z_0=z_\sigma-\sigma u_\theta\)，但不能把``latent接近''解释成文件像素严格相同。alpha和图层重合成另有自己的损失，不与源条件的监督有效位混用。
+保持项可以在适用的对齐区域约束干净估计 \(\hat z_0=z_\sigma-\sigma u_\theta\)，但''latent 接近''不能解释成文件像素严格相同。alpha 与图层重合成有各自的损失，不与源条件的监督有效位混用。
 
 \section{少量参数也要完整反传}\label{seedream-s14-ux5c11ux91cfux53c2ux6570ux4e5fux8981ux5b8cux6574ux53cdux4f20}
 
-LoRA 用 \(\Delta W=(a/r)BA\) 表示权重增量。候选起点可取rank16、alpha16；先列出实际模块全名，再决定更新图像、文本或联合注意力中的哪些投影，不能只凭一个后缀匹配到所有新旧分支。
+LoRA 用 \(\Delta W=(a/r)BA\) 表示权重增量。候选起点可取 rank16、alpha16；先列出实际模块全名，再决定更新图像、文本或联合注意力里的哪些投影，不能只凭一个后缀就匹配到所有新旧分支。
 
-若新增门控残差为 \(\tanh(g)f_\phi(h,c)\)，令 \(g=0\)、投影正常初始化，则门控先得到梯度，支路参数在门控离开零后再学习。门控与整条输出都置零可能阻塞起始更新。
+若新增门控残差为 \(\tanh(g)f_\phi(h,c)\)，令 \(g=0\)、投影正常初始化，则门控先拿到梯度，支路参数等门控离开零之后再学。门控与整条输出同时置零，可能把起始更新堵死。
 
-冻结主干是权重不更新，损失到新增模块的梯度仍可能穿过后续冻结块。整体套入无梯度上下文会截断这条路径，不能当作一种免费的训练加速。
+冻结主干指的是权重不更新，损失到新增模块的梯度仍可能穿过后续的冻结块。整体套一层无梯度上下文会截断这条路径，那不是免费的训练加速。
 
 \section{用短pilot排接口问题}\label{seedream-s14-ux7528ux77edpilotux6392ux63a5ux53e3ux95eeux9898}
 
-RGB任务适配可从有效batch4、LoRA学习率 \(10^{-5}\)、100步预热和1000次更新开始排错；新增支路若存在，候选学习率 \(10^{-4}\)，分别观察梯度。这些是实施初值，不是已验证的收敛预算。
+RGB 任务适配可以从有效 batch 4、LoRA 学习率 \(10^{-5}\)、100步预热和1000次更新开始排错；新增支路若存在，候选学习率 \(10^{-4}\)，分别观察梯度。这些都是实施初值，不是验证过的收敛预算。
 
-先在小样本上检查条件改变是否影响正确目标，再逐步增加分辨率、参考数与链长。codec、RGBA主干和偏好阶段各自重新评估学习率与样本分布，不把同一组初值通用到全部任务。
+先在小样本上检查''条件改变是否影响到了正确的目标''，再逐步增加分辨率、参考数与链长。codec、RGBA 主干和偏好阶段各自重新评估学习率与样本分布，不把同一组初值通用到所有任务。
 
-恢复点保存基座身份、全部新增权重、LoRA、优化器、调度器、随机状态、数据游标和任务混合版本。只存一份LoRA无法保证重建同一RGBA codec或继续同一训练轨迹。
+恢复点要保存基座身份、全部新增权重、LoRA、优化器、调度器、随机状态、数据游标和任务混合版本。只存一份 LoRA，重建不了同一个 RGBA codec，也续不上同一条训练轨迹。

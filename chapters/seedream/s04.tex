@@ -2,11 +2,11 @@
 \chapter{MMDiT、位置编码与多图边界}\label{seedream-s04}
 \moduleinfo{S04}{数学机制与源码对照}{\hyperref[sd-src-sd30]{\texttt{sd30}}、\hyperref[sd-src-qwen-image]{\texttt{qwen-image}}、\hyperref[sd-src-diffusers-qwen]{\texttt{diffusers-qwen}}、\hyperref[sd-src-qwen-layered]{\texttt{qwen-layered}}}
 
-把源图、目标和文字都编码成向量以后，还需要规定谁能读取谁。MMDiT 的关键不只是``用了 Transformer''，而是图像与文字分别投影，再在注意力中共同交互。
+把源图、目标和文字都编码成向量之后，还剩一条规矩没定：谁能读取谁。MMDiT 的关键不在于''用了 Transformer''，而在于图像与文字分别投影，然后在注意力里共同交互。
 
 \section{联合注意力怎样计算}\label{seedream-s04-ux8054ux5408ux6ce8ux610fux529bux600eux6837ux8ba1ux7b97}
 
-令图像状态为 \(h_i\in\mathbb R^{B\times N\times d}\)，文字状态为 \(h_c\in\mathbb R^{B\times L\times d}\)。两条流先各自归一化、投影 Q/K/V，然后沿 token 轴拼接：
+令图像状态为 \(h_i\in\mathbb R^{B\times N\times d}\)，文字状态为 \(h_c\in\mathbb R^{B\times L\times d}\)。两条流先各自归一化、投影 Q/K/V，再沿 token 轴拼接：
 
 \[
 Q=[Q_i;Q_c],\quad K=[K_i;K_c],\quad V=[V_i;V_c],
@@ -16,7 +16,7 @@ Q=[Q_i;Q_c],\quad K=[K_i;K_c],\quad V=[V_i;V_c],
 Y=\operatorname{softmax}\left(QK^\top/\sqrt{d_h}+A\right)V.
 \]
 
-\(d_h\) 为每头维度，\(A\) 为可见性或偏置。输出按 query 行拆回两条流，分别作输出投影、残差和 FFN。文本也有 query，所以会取得依赖当前图像的更新。所谓双流指文字与图像的参数路径，并非视频模型中的音频与视频双流。
+\(d_h\) 为每头维度，\(A\) 为可见性或偏置。输出按 query 行拆回两条流，分别作输出投影、残差和 FFN。文本也有 query，因此会拿到依赖当前图像的更新。所谓双流，指文字与图像这两条参数路径，与视频模型里的音频/视频双流不是一回事。
 
 \begin{figure}[H]
 \centering
@@ -24,7 +24,7 @@ Y=\operatorname{softmax}\left(QK^\top/\sqrt{d_h}+A\right)V.
 \caption{图文联合块同时更新文本与视觉隐藏状态}
 \end{figure}
 
-Qwen 原系列公开规格为60个块、24个头、每头128维，隐藏宽度为3072。输入64维图像 token 和3584维条件先分别投影到该宽度。数字用于核对公开替代实例，不用于猜定 Seedream 5.5 的大小。
+Qwen 原系列公开规格为60个块、24个头、每头128维，隐藏宽度3072；输入64维图像 token 和3584维条件先各自投影到这个宽度。这些数字用于核对公开替代实例，不用来猜 Seedream 5.5 的大小。
 
 \section{RoPE保存坐标，不自动保存角色}\label{seedream-s04-ropeux4fddux5b58ux5750ux6807ux4e0dux81eaux52a8ux4fddux5b58ux89d2ux8272}
 
@@ -35,18 +35,18 @@ q_u'=R(u)q_u,\quad k_v'=R(v)k_v,\quad
 q_u'{}^\top k_v'=q_u^\top R(v-u)k_v.
 \]
 
-二维图像将旋转通道划给高度和宽度。Seedream 3.0 的跨模态布局与 Qwen 的 MSRoPE 是两种具体设计，不能只因都叫多模态 RoPE 就互换频率、轴顺序或位置偏移。
+二维图像把旋转通道分给高度和宽度。Seedream 3.0 的跨模态布局与 Qwen 的 MSRoPE 是两种具体设计，不能因为都叫多模态 RoPE，就互换频率、轴顺序或位置偏移。
 
-当多张图进入同一主干，还要有图像身份坐标或等价的分隔方式。它能区别同一空间位置来自哪张图，却不保证``参考A的衣服只给人物A''。主体绑定还需要 role、描述与相应训练，可靠的区域条件才可进一步约束空间读取。
+多张图进入同一主干时，还需要图像身份坐标或等价的分隔方式。它能区分同一空间位置来自哪张图，却不保证''参考A的衣服只给人物A''。主体绑定要靠 role、描述和相应训练，只有在区域条件可靠时，才能进一步约束空间读取。
 
 \section{图像集合不是时间视频}\label{seedream-s04-ux56feux50cfux96c6ux5408ux4e0dux662fux65f6ux95f4ux89c6ux9891}
 
-多张独立参考图可以各自进行 VAE 编码，再拼接 token。不能因为某个 codec 具备三维卷积，就把互不连续的参考当作视频帧先串起来；这样前一张参考会变成后一张的历史，改变编码结果。
+多张独立参考图可以各自 VAE 编码，再拼接 token。不能因为某个 codec 有三维卷积，就把互不连续的参考当视频帧先串起来——这样前一张参考会变成后一张的历史，编码结果也跟着变。
 
-层编号也不代表物理时间。多层图像可在同一次采样中相互约束，不必默认按图层从后到前作因果注意力。合成时的遮挡顺序，与去噪时的可见性，是两套关系。
+层编号同样不代表物理时间。多层图像可以在同一次采样中相互约束，不必默认按图层从后到前作因果注意力。合成时的遮挡顺序和去噪时的可见性，是两套关系。
 
 \section{位置与mask要一起保存}\label{seedream-s04-ux4f4dux7f6eux4e0emaskux8981ux4e00ux8d77ux4fddux5b58}
 
-同一个 image ID 可以配不同的可见性规则：全局融合、只读指定参考、源条件只供目标读取，或者双向上下文。位置编码没有把不允许的连接自动变成负无穷。
+同一个 image ID 可以配不同的可见性规则：全局融合、只读指定参考、源条件只供目标读取，或者双向上下文。位置编码并不会把不允许的连接自动变成负无穷。
 
-特别是希望干净源隐藏状态可精确复用时，只让源 latent 不加噪仍然不够；若源 query 或共享文本读取了目标，后续源 K/V 也会变。候选系统先每步重算联合块，把冻结 codec 缓存作为可靠收益；进一步的单向条件图需要训练和等价性检查。
+如果希望干净源的隐藏状态可以精确复用，只让源 latent 不加噪还不够：源 query 或共享文本一旦读取了目标，后续的源 K/V 也会变。因此候选系统先每步重算联合块，只把冻结 codec 缓存当作可靠收益；进一步的单向条件图需要训练和等价性检查。

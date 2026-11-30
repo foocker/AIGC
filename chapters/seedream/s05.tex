@@ -2,7 +2,7 @@
 \chapter{流匹配、条件目标与采样方向}\label{seedream-s05}
 \moduleinfo{S05}{数学推导与参数化约定}{\hyperref[sd-src-sd30]{\texttt{sd30}}、\hyperref[sd-src-qwen-image]{\texttt{qwen-image}}、\hyperref[sd-src-qwen-layered]{\texttt{qwen-layered}}、\hyperref[sd-src-diffusers-qwen]{\texttt{diffusers-qwen}}}
 
-图文主干需要输出什么，才能从噪声走到目标图？先把路径、标签和积分方向统一，许多看似实现细节的符号错误就能提前排除。
+图文主干到底该输出什么，才能从噪声走到目标图？先把路径、标签和积分方向统一起来，许多看起来像实现细节的符号错误就能提前排除。
 
 \section{一条明确的训练路径}\label{seedream-s05-ux4e00ux6761ux660eux786eux7684ux8badux7ec3ux8defux5f84}
 
@@ -29,7 +29,7 @@ w(\sigma)\|u_\theta(z_\sigma,\sigma,c)-(\epsilon-z_0)\|^2
 +\mathbb E[\|U-\mathbb E[U\mid z,\sigma,c]\|^2\mid z,\sigma,c].
 \]
 
-所以最优网络预测条件均值，而不是自动知道训练时那一对真实 \(z_0,\epsilon\)。样本插值路径为直线，不意味着边缘速度场的所有生成轨迹也为直线。
+所以最优网络预测的是条件均值，它不会自动知道训练时抽到的那一对 \(z_0,\epsilon\)。样本插值路径是直线，不代表边缘速度场的所有生成轨迹也是直线。
 
 \section{从速度走回数据}\label{seedream-s05-ux4eceux901fux5ea6ux8d70ux56deux6570ux636e}
 
@@ -41,7 +41,7 @@ z_{\sigma_{k+1}}=z_{\sigma_k}
 \quad \sigma_{k+1}<\sigma_k.
 \]
 
-当预测恰好为常量 \(\epsilon-z_0\) 时，从 \(z_1=\epsilon\) 一步积分到0会得到 \(z_0\)。这是符号检查，不是对实际网络一步无损生成的证明。
+当预测恰好为常量 \(\epsilon-z_0\) 时，从 \(z_1=\epsilon\) 一步积分到0会得到 \(z_0\)。这是用来检查符号的算术，不是对实际网络一步无损生成的证明。
 
 同一路径还给出
 
@@ -50,26 +50,26 @@ z_{\sigma_{k+1}}=z_{\sigma_k}
 \hat\epsilon=z_\sigma+(1-\sigma)u_\theta.
 \]
 
-若 pipeline 返回的是 \(\hat z_0\)，不能再把它当速度直接乘步长。源码中 Transformer 输出、guidance、scheduler 和 step 函数必须沿同一参数化核对。
+若 pipeline 返回的是 \(\hat z_0\)，就不能再把它当速度直接乘步长。源码中 Transformer 输出、guidance、scheduler 和 step 函数必须沿同一套参数化逐个核对。
 
 \section{论文的时间方向可能相反}\label{seedream-s05-ux8bbaux6587ux7684ux65f6ux95f4ux65b9ux5411ux53efux80fdux76f8ux53cd}
 
-Qwen-Image-Layered 论文使用 \(x_t=t x_0+(1-t)x_1\)，其中 \(x_1\) 为噪声。其 \(t\) 从0走向1，标签为 \(x_0-x_1\)。取 \(t=1-\sigma\) 即可对应本章，但速度也要变号：
+Qwen-Image-Layered 论文使用 \(x_t=t x_0+(1-t)x_1\)，其中 \(x_1\) 为噪声。它的 \(t\) 从0走向1，标签为 \(x_0-x_1\)。取 \(t=1-\sigma\) 就能对应本章，但速度也要变号：
 
 \[
 \frac{\mathrm dx}{\mathrm d\sigma}
 =-\frac{\mathrm dx}{\mathrm dt}.
 \]
 
-两种约定都能成立；把论文的正向标签与代码的反向步长混搭才会出错。透明与 RGB 两种 codec 也要各自遵循配套 latent 归一化。
+两种约定都成立；把论文的正向标签配上代码的反向步长才会出错。透明与 RGB 两种 codec 也要各自遵循配套的 latent 归一化。
 
 \section{条件不参加哪项损失}\label{seedream-s05-ux6761ux4ef6ux4e0dux53c2ux52a0ux54eaux9879ux635fux5931}
 
-编辑中源图是已知条件，不应因为与目标拼成一条序列，就给所有源 token 也加噪并计算生成损失。设 \(W_{bi}\) 标记样本 \(b\) 的有效目标标量，则
+编辑中源图是已知条件，不应因为与目标拼成一条序列，就给所有源 token 加噪并计算生成损失。设 \(W_{bi}\) 标记样本 \(b\) 的有效目标标量，则
 
 \[
 \ell_b=\frac{\sum_i W_{bi}(u_{\theta,bi}-u^*_{bi})^2}
 {\sum_i W_{bi}}.
 \]
 
-先按每个样本有效元素归一，再对有效样本平均。零有效目标应跳过或拒绝该样本，不能用分母加一个小数把它伪装成低损失样本。padding、源条件和真实静态区域又是不同概念，掩码应按任务分别定义。
+先按每个样本的有效元素归一，再对有效样本平均。零有效目标的样本应跳过或拒绝，不能用分母加一个小数把它伪装成低损失。padding、源条件和真实静态区域又是不同概念，掩码要按任务分别定义。
