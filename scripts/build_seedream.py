@@ -83,6 +83,24 @@ def main():
         generated = generated.replace(r'\def\LTcaptype{none}', r'\def\LTcaptype{table}')
         generated = generated.replace(r'\begin{figure}', r'\begin{figure}[H]')
         generated = generated.replace(r'\pandocbounded', r'\seedreambounded')
+        generated = '\n'.join(
+            line.replace(r'\seedreambounded', r'\seedreamexamplebounded')
+            if line.startswith(r'\seedreambounded{\includegraphics')
+            and '{assets/seedream/examples/' in line else line
+            for line in generated.split('\n'))
+        if item['id'] == 'S02':
+            # The four-row reconstruction/generation comparison belongs together.
+            generated = generated.replace(r'{\def\LTcaptype{table}',
+                                           '\\Needspace{12\\baselineskip}\n'
+                                           + r'{\def\LTcaptype{table}')
+        # Keep each chapter's takeaways together and omit repetitive TOC entries.
+        takeaway = re.search(r'\\section\{本章要点\}(\\label\{[^}]+\})\s*(.*)\Z',
+                             generated, re.S)
+        if takeaway:
+            generated = (generated[:takeaway.start()]
+                         + r'\begin{seedreamtakeaways}' + takeaway[1] + '\n'
+                         + takeaway[2].rstrip() + '\n'
+                         + r'\end{seedreamtakeaways}' + '\n')
         marker = r'\label{' + prefix + '}'
         generated = generated.replace(marker, marker + '\n' + r'\moduleinfo{' + item['id'] + '}{' + tex(item['kind']) + '}{' + links + '}', 1)
         (OUT / (item['id'].lower() + '.tex')).write_text(

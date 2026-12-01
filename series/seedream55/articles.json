@@ -112,7 +112,8 @@
         "sd55-release",
         "sd55-product",
         "qwen-image",
-        "diffusers-qwen"
+        "diffusers-qwen",
+        "imgedit-data"
       ]
     },
     {
@@ -175,7 +176,10 @@
         "sd40",
         "seededit30",
         "qwen-image",
-        "qwen-layered"
+        "qwen-layered",
+        "seed-data-edit",
+        "imgedit-data",
+        "pico-banana-data"
       ]
     },
     {
@@ -200,7 +204,8 @@
         "sd30",
         "sd40",
         "qwen-image",
-        "diffusers-qwen"
+        "diffusers-qwen",
+        "pico-banana-data"
       ]
     },
     {

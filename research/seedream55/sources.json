@@ -120,6 +120,42 @@
         "src/diffusers/pipelines/qwenimage/ and models/transformers/transformer_qwenimage.py"
       ],
       "revision": "08d5de30ed6ccde08f27ef2884e9c4c971cc3bbb"
+    },
+    {
+      "id": "seed-data-edit",
+      "title": "SEED-Data-Edit Technical Report: A Hybrid Dataset for Instructional Image Editing",
+      "version": "arXiv:2405.04007v1",
+      "url": "https://arxiv.org/abs/2405.04007v1",
+      "supports": "图1：自动编辑对、真实请求与人工多轮数据。 仅截取已保存的公开论文图片，没有下载完整数据集。",
+      "locations": [
+        "PDF p.1, Figure 1"
+      ],
+      "file": "S04_2405.04007_Seed-data-edit technical report A hybrid dataset for instructional image editing.pdf",
+      "sha256": "e034610d97ab5d1170c25f72dd6bf643c59be1f35f21bcfa926276c4f214724c"
+    },
+    {
+      "id": "imgedit-data",
+      "title": "ImgEdit: A Unified Image Editing Dataset and Benchmark",
+      "version": "arXiv:2505.20275v1",
+      "url": "https://arxiv.org/abs/2505.20275v1",
+      "supports": "图9：内容记忆、指代理解与版本回退的多轮数据样例。 仅截取已保存的公开论文图片，没有下载完整数据集。",
+      "locations": [
+        "PDF p.20, Figure 9"
+      ],
+      "file": "S05_2505.20275_Imgedit A unified image editing dataset and benchmark.pdf",
+      "sha256": "4677e1c539a909c8e4a4821d7111065aa12d3abe6e038bd4a3852ab13643e3f5"
+    },
+    {
+      "id": "pico-banana-data",
+      "title": "Pico-Banana-400K: A Large-Scale Dataset for Text-Guided Image Editing",
+      "version": "arXiv:2510.19808v1",
+      "url": "https://arxiv.org/abs/2510.19808v1",
+      "supports": "图4：同条件成功/失败偏好数据样例。 仅截取已保存的公开论文图片，没有下载完整数据集。",
+      "locations": [
+        "PDF p.6, Figure 4"
+      ],
+      "file": "S05_2510.19808_Pico-banana-400k A large-scale dataset for text-guided image editing.pdf",
+      "sha256": "1554f666c2e696dddba85e926e5607e3acfe1d54abe164523a23fe6230a3afbb"
     }
   ],
   "code_files": [

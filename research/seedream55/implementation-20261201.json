@@ -1,0 +1,332 @@
+{
+  "version": "0.3",
+  "date": "2026-12-01",
+  "chapters": {
+    "s00-evidence": {
+      "chars": 3033,
+      "python_snippets": 0
+    },
+    "s01-system": {
+      "chars": 3429,
+      "python_snippets": 0
+    },
+    "s02-vae": {
+      "chars": 5835,
+      "python_snippets": 1
+    },
+    "s03-conditions": {
+      "chars": 3080,
+      "python_snippets": 0
+    },
+    "s04-mmdit": {
+      "chars": 3368,
+      "python_snippets": 1
+    },
+    "s05-flow": {
+      "chars": 3381,
+      "python_snippets": 1
+    },
+    "s06-references": {
+      "chars": 3060,
+      "python_snippets": 0
+    },
+    "s07-local-edit": {
+      "chars": 3151,
+      "python_snippets": 0
+    },
+    "s08-multiturn": {
+      "chars": 3253,
+      "python_snippets": 0
+    },
+    "s09-rgba": {
+      "chars": 3223,
+      "python_snippets": 0
+    },
+    "s10-layers": {
+      "chars": 3122,
+      "python_snippets": 0
+    },
+    "s11-typography": {
+      "chars": 4460,
+      "python_snippets": 0
+    },
+    "s12-realism": {
+      "chars": 2788,
+      "python_snippets": 0
+    },
+    "s13-data": {
+      "chars": 4934,
+      "python_snippets": 0
+    },
+    "s14-training": {
+      "chars": 4380,
+      "python_snippets": 1
+    },
+    "s15-posttraining": {
+      "chars": 3123,
+      "python_snippets": 0
+    },
+    "s16-engineering": {
+      "chars": 6160,
+      "python_snippets": 5
+    },
+    "s17-resources": {
+      "chars": 3381,
+      "python_snippets": 0
+    },
+    "s18-evaluation": {
+      "chars": 3028,
+      "python_snippets": 0
+    },
+    "s19-plan": {
+      "chars": 3605,
+      "python_snippets": 0
+    }
+  },
+  "illustrations": {
+    "seed-edit-pairs": {
+      "type": "published_dataset_examples",
+      "page": 1,
+      "figure": "Figure 1",
+      "png_shape": [
+        1188,
+        711
+      ]
+    },
+    "qwen-text-training": {
+      "type": "published_training_data_synthesis_examples",
+      "page": 14,
+      "figure": "Figure 13",
+      "png_shape": [
+        1368,
+        771
+      ]
+    },
+    "qwen-text-reconstruction": {
+      "type": "published_reconstruction_comparison",
+      "page": 26,
+      "figure": "Figure 17",
+      "png_shape": [
+        1368,
+        513
+      ]
+    },
+    "imgedit-history": {
+      "type": "published_multiturn_dataset_examples",
+      "page": 20,
+      "figure": "Figure 9",
+      "png_shape": [
+        1182,
+        915
+      ]
+    },
+    "pico-preference": {
+      "type": "published_preference_dataset_example",
+      "page": 6,
+      "figure": "Figure 4",
+      "png_shape": [
+        1398,
+        486
+      ]
+    },
+    "layered-text-example": {
+      "type": "published_model_decomposition_result",
+      "page": 3,
+      "figure": "Figure 3, middle rows",
+      "png_shape": [
+        1485,
+        372
+      ]
+    }
+  },
+  "arrays": {
+    "checks": [
+      "pack_roundtrip",
+      "flow_direction",
+      "loss_padding_invariance",
+      "empty_supervision_rejected",
+      "attention_padding_invariance",
+      "pixel_copy"
+    ],
+    "image_data_created": false,
+    "model_weights_loaded": false
+  },
+  "tex": {
+    "reproducible": true,
+    "unique_labels": 216,
+    "source_refs": 93
+  },
+  "source_excerpts_match_pinned_code": true,
+  "pdfs": {
+    "Seedream55": {
+      "pages": 82,
+      "bytes": 7364216,
+      "sha256": "d32250adf48af381e21a34190b64952cdd35533806d644b35527c9f32d1e1191",
+      "issues": []
+    },
+    "StabelDiffusion": {
+      "pages": 307,
+      "bytes": 12212114,
+      "sha256": "777f7e1ac4e4f44c50937021f330cfc2190352d162898aa0fac53d21a7f8aac9",
+      "issues": []
+    }
+  },
+  "content_counts": {
+    "articles": 20,
+    "display_math": 50,
+    "tables": 17,
+    "code_blocks": 17
+  },
+  "pdf_layout_checks": {
+    "Seedream55": {
+      "pages": 82,
+      "bytes": 7364216,
+      "module_presence": {
+        "S00": true,
+        "S01": true,
+        "S02": true,
+        "S03": true,
+        "S04": true,
+        "S05": true,
+        "S06": true,
+        "S07": true,
+        "S08": true,
+        "S09": true,
+        "S10": true,
+        "S11": true,
+        "S12": true,
+        "S13": true,
+        "S14": true,
+        "S15": true,
+        "S16": true,
+        "S17": true,
+        "S18": true,
+        "S19": true
+      },
+      "seedream_presence": {},
+      "errors": [],
+      "undefined_references": [],
+      "missing_glyphs": [],
+      "overfull_boxes": [],
+      "broken_internal_links": [],
+      "text_outside_page": [],
+      "rendered_pages": 82,
+      "contact_sheets": [
+        "build/review/Seedream55/contact-001-020.png",
+        "build/review/Seedream55/contact-021-040.png",
+        "build/review/Seedream55/contact-041-060.png",
+        "build/review/Seedream55/contact-061-080.png",
+        "build/review/Seedream55/contact-081-082.png"
+      ]
+    },
+    "StabelDiffusion": {
+      "pages": 307,
+      "bytes": 12212114,
+      "module_presence": {
+        "M00": true,
+        "M01": true,
+        "M02": true,
+        "M03": true,
+        "M04": true,
+        "M05": true,
+        "M06": true,
+        "M07": true,
+        "M08": true,
+        "M09": true,
+        "M10": true,
+        "M11": true,
+        "M12": true,
+        "M13": true,
+        "M14": true,
+        "M15": true,
+        "M16": true,
+        "M17": true,
+        "M18": true,
+        "M19": true,
+        "M20": true,
+        "M21": true,
+        "M22": true,
+        "M23": true,
+        "M24": true,
+        "M25": true,
+        "M26": true,
+        "M27": true
+      },
+      "seedream_presence": {
+        "S00": true,
+        "S01": true,
+        "S02": true,
+        "S03": true,
+        "S04": true,
+        "S05": true,
+        "S06": true,
+        "S07": true,
+        "S08": true,
+        "S09": true,
+        "S10": true,
+        "S11": true,
+        "S12": true,
+        "S13": true,
+        "S14": true,
+        "S15": true,
+        "S16": true,
+        "S17": true,
+        "S18": true,
+        "S19": true
+      },
+      "errors": [],
+      "undefined_references": [],
+      "missing_glyphs": [],
+      "overfull_boxes": [],
+      "broken_internal_links": [],
+      "text_outside_page": [],
+      "rendered_pages": 307,
+      "contact_sheets": [
+        "build/review/StabelDiffusion/contact-001-020.png",
+        "build/review/StabelDiffusion/contact-021-040.png",
+        "build/review/StabelDiffusion/contact-041-060.png",
+        "build/review/StabelDiffusion/contact-061-080.png",
+        "build/review/StabelDiffusion/contact-081-100.png",
+        "build/review/StabelDiffusion/contact-101-120.png",
+        "build/review/StabelDiffusion/contact-121-140.png",
+        "build/review/StabelDiffusion/contact-141-160.png",
+        "build/review/StabelDiffusion/contact-161-180.png",
+        "build/review/StabelDiffusion/contact-181-200.png",
+        "build/review/StabelDiffusion/contact-201-220.png",
+        "build/review/StabelDiffusion/contact-221-240.png",
+        "build/review/StabelDiffusion/contact-241-260.png",
+        "build/review/StabelDiffusion/contact-261-280.png",
+        "build/review/StabelDiffusion/contact-281-300.png",
+        "build/review/StabelDiffusion/contact-301-307.png"
+      ]
+    }
+  },
+  "visual_review": {
+    "standalone_contact_sheets": "All 82 pages inspected after final example sizing.",
+    "focused_illustration_pages": [
+      19,
+      39,
+      46,
+      50,
+      57,
+      65
+    ],
+    "focused_code_pages": [
+      62,
+      68,
+      69,
+      70
+    ],
+    "focused_integrated_pages": [
+      282
+    ],
+    "actual_examples_embedded": 6,
+    "result": "Real illustrations, source captions, adjacent explanations and code inspected; no clipping, missing glyphs, overflow or broken links found."
+  },
+  "data_policy": {
+    "complete_datasets_downloaded": 0,
+    "self_drawn_training_examples_in_book": 0,
+    "actual_paper_illustration_groups": 6,
+    "private_training_data_claimed": false
+  }
+}

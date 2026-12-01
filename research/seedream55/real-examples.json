@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-01",
+  "collection": "Crops of existing local public papers",
+  "dataset_archives_downloaded": 0,
+  "generated_example_images": 0,
+  "examples": [
+    {
+      "id": "seed-edit-pairs",
+      "page": 1,
+      "clip": [
+        107,
+        217,
+        503,
+        454
+      ],
+      "figure": "Figure 1",
+      "url": "https://arxiv.org/abs/2405.04007v1",
+      "source_id": "seed-data-edit",
+      "type": "published_dataset_examples",
+      "description": "Three sources of editing data: automatic pairs, real requests, expert multi-turn edits.",
+      "render_mode": "vector_clip",
+      "local_source": "AI图像进展/论文/重点论文PDF/S04_2405.04007_Seed-data-edit technical report A hybrid dataset for instructional image editing.pdf",
+      "source_sha256": "e034610d97ab5d1170c25f72dd6bf643c59be1f35f21bcfa926276c4f214724c",
+      "png": "assets/seedream/examples/seed-edit-pairs.png",
+      "png_sha256": "66d68e05b019b9ee067dc738168f3c83eb17f74728b16a93404dc02ba32c936a",
+      "pdf": "assets/seedream/examples/seed-edit-pairs.pdf",
+      "pdf_sha256": "14f1426e9630f583f524b4183429698ae6ddcd08ad6657583577d5a5680e0eb3"
+    },
+    {
+      "id": "qwen-text-training",
+      "page": 14,
+      "clip": [
+        70,
+        69,
+        526,
+        326
+      ],
+      "figure": "Figure 13",
+      "url": "https://arxiv.org/abs/2508.02324v1",
+      "source_id": "qwen-image",
+      "type": "published_training_data_synthesis_examples",
+      "description": "Pure rendering, text in a natural scene, and structured text layout.",
+      "render_mode": "vector_clip",
+      "local_source": "downloads/Seedream5.5_Seedance2.5_ReadingPack/I04_Qwen_Image_2508.02324v1.pdf",
+      "source_sha256": "16538964f7c446ec1fe422d0c7293b7ff7d7f009bc3788a116b20456607779bf",
+      "png": "assets/seedream/examples/qwen-text-training.png",
+      "png_sha256": "65db4c701dd1ae0d5a71298431bb4a372cbe998bbb9a5b9fd68ca765c54ab6b5",
+      "pdf": "assets/seedream/examples/qwen-text-training.pdf",
+      "pdf_sha256": "79adbad1120c65af28f76226ee3182784642798c90b44e4e4285133254fcca3c"
+    },
+    {
+      "id": "qwen-text-reconstruction",
+      "page": 26,
+      "clip": [
+        70,
+        68,
+        526,
+        239
+      ],
+      "figure": "Figure 17",
+      "url": "https://arxiv.org/abs/2508.02324v1",
+      "source_id": "qwen-image",
+      "type": "published_reconstruction_comparison",
+      "description": "Original and reconstructed small text, not a released training dataset row.",
+      "render_mode": "vector_clip",
+      "local_source": "downloads/Seedream5.5_Seedance2.5_ReadingPack/I04_Qwen_Image_2508.02324v1.pdf",
+      "source_sha256": "16538964f7c446ec1fe422d0c7293b7ff7d7f009bc3788a116b20456607779bf",
+      "png": "assets/seedream/examples/qwen-text-reconstruction.png",
+      "png_sha256": "e5706e029c777ff9a2485c12d77c5bdb0227f905bcf98c203fb166be1db5816c",
+      "pdf": "assets/seedream/examples/qwen-text-reconstruction.pdf",
+      "pdf_sha256": "e7c62ae3cf8a2b0fce0e8d61e0a910b016706e0af6e2b977e331b3333f07a464"
+    },
+    {
+      "id": "imgedit-history",
+      "page": 20,
+      "clip": [
+        109,
+        69,
+        503,
+        374
+      ],
+      "figure": "Figure 9",
+      "url": "https://arxiv.org/abs/2505.20275v1",
+      "source_id": "imgedit-data",
+      "type": "published_multiturn_dataset_examples",
+      "description": "Content memory, pronoun resolution, and version backtracking.",
+      "render_mode": "vector_clip",
+      "local_source": "AI图像进展/论文/重点论文PDF/S05_2505.20275_Imgedit A unified image editing dataset and benchmark.pdf",
+      "source_sha256": "4677e1c539a909c8e4a4821d7111065aa12d3abe6e038bd4a3852ab13643e3f5",
+      "png": "assets/seedream/examples/imgedit-history.png",
+      "png_sha256": "ea5c8386f0ebcc2e4f71d9aee6fc42ccd0493336ab9453dd51b2c2f01c0c3612",
+      "pdf": "assets/seedream/examples/imgedit-history.pdf",
+      "pdf_sha256": "4384e2da166848f2465cb5c91e6a11be240efb65c00caeb80d507be50e09058b"
+    },
+    {
+      "id": "pico-preference",
+      "page": 6,
+      "clip": [
+        74,
+        245,
+        540,
+        407
+      ],
+      "figure": "Figure 4",
+      "url": "https://arxiv.org/abs/2510.19808v1",
+      "source_id": "pico-banana-data",
+      "type": "published_preference_dataset_example",
+      "description": "Same input and instruction paired with successful and failed straw relocation.",
+      "render_mode": "vector_clip",
+      "local_source": "AI图像进展/论文/重点论文PDF/S05_2510.19808_Pico-banana-400k A large-scale dataset for text-guided image editing.pdf",
+      "source_sha256": "1554f666c2e696dddba85e926e5607e3acfe1d54abe164523a23fe6230a3afbb",
+      "png": "assets/seedream/examples/pico-preference.png",
+      "png_sha256": "a262317455abb536de3ca8bff4a75252547aede749c41a57888441cdb3584ddc",
+      "pdf": "assets/seedream/examples/pico-preference.pdf",
+      "pdf_sha256": "9f2836dc57ee4b1eaa3dc4bf7fc3c1198939877c30b7e9f44ab209c770555207"
+    },
+    {
+      "id": "layered-text-example",
+      "page": 3,
+      "clip": [
+        58,
+        255,
+        553,
+        379
+      ],
+      "figure": "Figure 3, middle rows",
+      "url": "https://arxiv.org/abs/2512.15603v1",
+      "source_id": "qwen-layered",
+      "type": "published_model_decomposition_result",
+      "description": "Input posters and decomposed background, decorative, and text layers; not claimed as training ground truth.",
+      "render_mode": "raster_crop_216dpi",
+      "local_source": "downloads/Seedream5.5_Seedance2.5_ReadingPack/I05_Qwen_Image_Layered_2512.15603v1.pdf",
+      "source_sha256": "af8994674db763027ce9ed86262f96c1ecff253e6c583bd70167c8643070ca28",
+      "png": "assets/seedream/examples/layered-text-example.png",
+      "png_sha256": "dbfd6345c258cfa387675da2cb5b067887dba5e78ff2106f7679f1f055275d40",
+      "pdf": "assets/seedream/examples/layered-text-example.pdf",
+      "pdf_sha256": "90c911745e9376b62280120cffa21d0942efe097f77a85071e78ba9eb93d8465"
+    }
+  ]
+}

@@ -1,0 +1,384 @@
+{
+  "date": "2026-12-01",
+  "version": "0.2",
+  "chapters": {
+    "s00-evidence": {
+      "before_chars": 1621,
+      "after_chars": 2619,
+      "summary_points": 5,
+      "preserved": {
+        "source_ids": true,
+        "code_blocks": true,
+        "display_math": true
+      }
+    },
+    "s01-system": {
+      "before_chars": 1775,
+      "after_chars": 2833,
+      "summary_points": 5,
+      "preserved": {
+        "source_ids": true,
+        "code_blocks": true,
+        "display_math": true
+      }
+    },
+    "s02-vae": {
+      "before_chars": 1677,
+      "after_chars": 4957,
+      "summary_points": 5,
+      "preserved": {
+        "source_ids": true,
+        "code_blocks": true
+      }
+    },
+    "s03-conditions": {
+      "before_chars": 1467,
+      "after_chars": 2638,
+      "summary_points": 5,
+      "preserved": {
+        "source_ids": true,
+        "code_blocks": true,
+        "display_math": true
+      }
+    },
+    "s04-mmdit": {
+      "before_chars": 1544,
+      "after_chars": 2680,
+      "summary_points": 5,
+      "preserved": {
+        "source_ids": true,
+        "code_blocks": true,
+        "display_math": true
+      }
+    },
+    "s05-flow": {
+      "before_chars": 1838,
+      "after_chars": 2868,
+      "summary_points": 5,
+      "preserved": {
+        "source_ids": true,
+        "code_blocks": true,
+        "display_math": true
+      }
+    },
+    "s06-references": {
+      "before_chars": 1479,
+      "after_chars": 2461,
+      "summary_points": 5,
+      "preserved": {
+        "source_ids": true,
+        "code_blocks": true,
+        "display_math": true
+      }
+    },
+    "s07-local-edit": {
+      "before_chars": 1769,
+      "after_chars": 2754,
+      "summary_points": 5,
+      "preserved": {
+        "source_ids": true,
+        "code_blocks": true,
+        "display_math": true
+      }
+    },
+    "s08-multiturn": {
+      "before_chars": 1648,
+      "after_chars": 2625,
+      "summary_points": 5,
+      "preserved": {
+        "source_ids": true,
+        "code_blocks": true,
+        "display_math": true
+      }
+    },
+    "s09-rgba": {
+      "before_chars": 1826,
+      "after_chars": 2862,
+      "summary_points": 5,
+      "preserved": {
+        "source_ids": true,
+        "code_blocks": true,
+        "display_math": true
+      }
+    },
+    "s10-layers": {
+      "before_chars": 1580,
+      "after_chars": 2517,
+      "summary_points": 5,
+      "preserved": {
+        "source_ids": true,
+        "code_blocks": true,
+        "display_math": true
+      }
+    },
+    "s11-typography": {
+      "before_chars": 1569,
+      "after_chars": 2539,
+      "summary_points": 5,
+      "preserved": {
+        "source_ids": true,
+        "code_blocks": true,
+        "display_math": true
+      }
+    },
+    "s12-realism": {
+      "before_chars": 1366,
+      "after_chars": 2311,
+      "summary_points": 5,
+      "preserved": {
+        "source_ids": true,
+        "code_blocks": true,
+        "display_math": true
+      }
+    },
+    "s13-data": {
+      "before_chars": 1464,
+      "after_chars": 2431,
+      "summary_points": 5,
+      "preserved": {
+        "source_ids": true,
+        "code_blocks": true,
+        "display_math": true
+      }
+    },
+    "s14-training": {
+      "before_chars": 1841,
+      "after_chars": 2884,
+      "summary_points": 5,
+      "preserved": {
+        "source_ids": true,
+        "code_blocks": true,
+        "display_math": true
+      }
+    },
+    "s15-posttraining": {
+      "before_chars": 1629,
+      "after_chars": 2581,
+      "summary_points": 5,
+      "preserved": {
+        "source_ids": true,
+        "code_blocks": true,
+        "display_math": true
+      }
+    },
+    "s16-engineering": {
+      "before_chars": 3377,
+      "after_chars": 4511,
+      "summary_points": 5,
+      "preserved": {
+        "source_ids": true,
+        "code_blocks": true,
+        "display_math": true
+      }
+    },
+    "s17-resources": {
+      "before_chars": 1767,
+      "after_chars": 2828,
+      "summary_points": 5,
+      "preserved": {
+        "source_ids": true,
+        "code_blocks": true,
+        "display_math": true
+      }
+    },
+    "s18-evaluation": {
+      "before_chars": 1469,
+      "after_chars": 2442,
+      "summary_points": 5,
+      "preserved": {
+        "source_ids": true,
+        "code_blocks": true,
+        "display_math": true
+      }
+    },
+    "s19-plan": {
+      "before_chars": 2121,
+      "after_chars": 3230,
+      "summary_points": 5,
+      "preserved": {
+        "source_ids": true,
+        "code_blocks": true,
+        "display_math": true
+      }
+    }
+  },
+  "errors": [],
+  "tex": {
+    "unique_labels": 185,
+    "source_references": 88,
+    "missing_refs": []
+  },
+  "generated_tex_reproducible": true,
+  "pdfs": {
+    "Seedream55": {
+      "pages": 66,
+      "bytes": 1465125,
+      "sha256": "2f40e99d0c70a45f6335da91247c2d288cbdec57e976533259c8ecddfac86703",
+      "summary_heading_occurrences": 21,
+      "log_problems": []
+    },
+    "StabelDiffusion": {
+      "pages": 290,
+      "bytes": 6340286,
+      "sha256": "61898f8668e23e629b024a8cf5e971696be801717d0a6beb714b8e25c764db37",
+      "summary_heading_occurrences": 51,
+      "log_problems": []
+    }
+  },
+  "pdf_layout_checks": {
+    "Seedream55": {
+      "pages": 66,
+      "bytes": 1465125,
+      "module_presence": {
+        "S00": true,
+        "S01": true,
+        "S02": true,
+        "S03": true,
+        "S04": true,
+        "S05": true,
+        "S06": true,
+        "S07": true,
+        "S08": true,
+        "S09": true,
+        "S10": true,
+        "S11": true,
+        "S12": true,
+        "S13": true,
+        "S14": true,
+        "S15": true,
+        "S16": true,
+        "S17": true,
+        "S18": true,
+        "S19": true
+      },
+      "seedream_presence": {},
+      "errors": [],
+      "undefined_references": [],
+      "missing_glyphs": [],
+      "overfull_boxes": [],
+      "broken_internal_links": [],
+      "text_outside_page": [],
+      "rendered_pages": 66,
+      "contact_sheets": [
+        "build/review/Seedream55/contact-001-020.png",
+        "build/review/Seedream55/contact-021-040.png",
+        "build/review/Seedream55/contact-041-060.png",
+        "build/review/Seedream55/contact-061-066.png"
+      ]
+    },
+    "StabelDiffusion": {
+      "pages": 290,
+      "bytes": 6340286,
+      "module_presence": {
+        "M00": true,
+        "M01": true,
+        "M02": true,
+        "M03": true,
+        "M04": true,
+        "M05": true,
+        "M06": true,
+        "M07": true,
+        "M08": true,
+        "M09": true,
+        "M10": true,
+        "M11": true,
+        "M12": true,
+        "M13": true,
+        "M14": true,
+        "M15": true,
+        "M16": true,
+        "M17": true,
+        "M18": true,
+        "M19": true,
+        "M20": true,
+        "M21": true,
+        "M22": true,
+        "M23": true,
+        "M24": true,
+        "M25": true,
+        "M26": true,
+        "M27": true
+      },
+      "seedream_presence": {
+        "S00": true,
+        "S01": true,
+        "S02": true,
+        "S03": true,
+        "S04": true,
+        "S05": true,
+        "S06": true,
+        "S07": true,
+        "S08": true,
+        "S09": true,
+        "S10": true,
+        "S11": true,
+        "S12": true,
+        "S13": true,
+        "S14": true,
+        "S15": true,
+        "S16": true,
+        "S17": true,
+        "S18": true,
+        "S19": true
+      },
+      "errors": [],
+      "undefined_references": [],
+      "missing_glyphs": [],
+      "overfull_boxes": [],
+      "broken_internal_links": [],
+      "text_outside_page": [],
+      "rendered_pages": 290,
+      "contact_sheets": [
+        "build/review/StabelDiffusion/contact-001-020.png",
+        "build/review/StabelDiffusion/contact-021-040.png",
+        "build/review/StabelDiffusion/contact-041-060.png",
+        "build/review/StabelDiffusion/contact-061-080.png",
+        "build/review/StabelDiffusion/contact-081-100.png",
+        "build/review/StabelDiffusion/contact-101-120.png",
+        "build/review/StabelDiffusion/contact-121-140.png",
+        "build/review/StabelDiffusion/contact-141-160.png",
+        "build/review/StabelDiffusion/contact-161-180.png",
+        "build/review/StabelDiffusion/contact-181-200.png",
+        "build/review/StabelDiffusion/contact-201-220.png",
+        "build/review/StabelDiffusion/contact-221-240.png",
+        "build/review/StabelDiffusion/contact-241-260.png",
+        "build/review/StabelDiffusion/contact-261-280.png",
+        "build/review/StabelDiffusion/contact-281-290.png"
+      ]
+    }
+  },
+  "visual_review": {
+    "standalone_contact_sheets": "All 66 pages inspected; final chapter-three pages rechecked after table pagination change.",
+    "focused_standalone_pages": [
+      11,
+      15,
+      16,
+      17,
+      18,
+      30,
+      37,
+      39,
+      46,
+      51,
+      55,
+      60,
+      63
+    ],
+    "focused_integrated_pages": [
+      239,
+      241
+    ],
+    "takeaways": "All 20 chapter takeaways generated as unnumbered, nonbreaking compact blocks; repetitive TOC entries removed.",
+    "chapter3_table": "Four comparison rows kept on one page.",
+    "result": "No missing glyphs, overflow, undefined references, broken internal links or text outside pages found."
+  },
+  "content_totals": {
+    "before_chars": 34827,
+    "after_chars": 57571,
+    "summary_points": 100,
+    "articles": 20,
+    "display_math": 48,
+    "tables": 14,
+    "code_blocks": 6
+  }
+}

@@ -2,7 +2,7 @@
 \chapter{多参考、多主体与多图输出}\label{seedream-s06}
 \moduleinfo{S06}{候选条件协议}{\hyperref[sd-src-sd40]{\texttt{sd40}}、\hyperref[sd-src-sd55-product]{\texttt{sd55-product}}、\hyperref[sd-src-qwen-image]{\texttt{qwen-image}}、\hyperref[sd-src-diffusers-qwen]{\texttt{diffusers-qwen}}}
 
-给一张人物照、一张商品照和一张海报，要求生成三张统一风格的广告图。模型得知道哪张图提供身份、哪张提供产品结构、哪张只提供布局。文件多了，信息量增加了，冲突和计算也一起增加。''支持多图''并不等于这些关系都已经解决。
+给一张人物照、一张商品照和一张海报，要求生成三张统一风格的广告图。模型得知道哪张图提供身份、哪张提供产品结构、哪张只提供布局。文件多了，信息量增加了，冲突和计算也一起增加。``支持多图''并不等于这些关系都已经解决。
 
 \section{参考先有内容，再有归属}\label{seedream-s06-ux53c2ux8003ux5148ux6709ux5185ux5bb9ux518dux6709ux5f52ux5c5e}
 
@@ -15,7 +15,15 @@
   >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
   >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
 \toprule\noalign{}
-参考 & 主体槽 & 允许继承 & 应主动排除 \\
+\begin{minipage}[b]{\linewidth}\raggedright
+参考
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+主体槽
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+允许继承
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+应主动排除
+\end{minipage} \\
 \midrule\noalign{}
 \endhead
 \bottomrule\noalign{}
@@ -48,6 +56,22 @@ C_{\mathrm{joint}}\propto(KN)^2,
 
 独立生成总量约为 \(KN^2\)。两者不能只按输出文件数比较。联合多图还要定义各图的 image ID、目标说明和损失有效位；把同一张图复制多次，并不能算学会故事板一致性。
 
+\section{两个人物怎样避免交换衣服和身份}\label{seedream-s06-ux4e24ux4e2aux4ebaux7269ux600eux6837ux907fux514dux4ea4ux6362ux8863ux670dux548cux8eabux4efd}
+
+设参考A提供人物甲的脸，参考B提供人物乙的脸，参考C只提供甲的外套。仅把三张图和``二人合影''放进去，条件里仍缺少外套应归谁、是否保留参考姿势、背景该取哪一张等关系。候选任务应把人物槽、属性来源和排除项一起编码为一致描述，必要时再补布局条件。
+
+训练样本也要包含容易混淆的反例：两人外观相近、穿同色衣服、交换左右站位，或者一个人物拥有多张视角参考。若训练中甲永远在左边，模型可能学到位置捷径；只测同样的构图，会把捷径误认成稳定绑定。
+
+参考的负担还包括无关内容。一张服装参考里存在另一张脸，模型可能连那张脸一起继承。任务描述应说清只取衣服，数据应提供这类属性分离的监督，评估则看身份是否被污染。把衣服先裁出来能降低歧义，但裁切也会丢失穿着关系，并不是所有任务的通用替代。
+
+\section{联合输出到底增加了哪种约束}\label{seedream-s06-ux8054ux5408ux8f93ux51faux5230ux5e95ux589eux52a0ux4e86ux54eaux79cdux7ea6ux675f}
+
+独立输出可以写成条件独立的候选分解 \(\prod_{k=1}^K p_\theta(x_k\mid c)\)：每张图共享相同参考和描述，但生成时不直接看到其它输出。联合生成则学习 \(p_\theta(x_1,\ldots,x_K\mid c)\)，允许多个目标在同一次去噪中交互，这才提供了直接协调跨图内容的机会。
+
+这种机会不自动变成一致性。还需要训练数据明确每张图的角色，例如同一商品的正视、侧视与使用场景；否则模型也可能把四个目标都生成得几乎相同。应分别评价共同身份是否稳定、视角任务是否完成以及各图是否出现重复或缺失。
+
+对于三张广告图，先共享已接受的产品资产、品牌字符串和版式规则，再独立生成背景，可能已经满足业务需求。只有独立路线在跨图关系上持续失败，才有依据投入联合多目标训练，并接受更长序列、联合返工和失败耦合的成本。
+
 \section{区域绑定依赖可用证据}\label{seedream-s06-ux533aux57dfux7ed1ux5b9aux4f9dux8d56ux53efux7528ux8bc1ux636e}
 
 目标 query 的坐标天然不携带主体槽。只有用户给了布局、源图有可靠跟踪区域，或训练了定位模块，才有依据把某块空间限制为读取某个主体。缺这些信息时，先做任务级筛选，再通过共同描述与关系训练学习对应。
@@ -55,3 +79,39 @@ C_{\mathrm{joint}}\propto(KN)^2,
 参考一旦冲突，先处理规格本身：同一张广告里的商品有两种互斥盖子，不能把两个参考求平均后称作''融合成功''。应当按用户优先级选一个、拆成不同输出版本，或保留待裁决状态。
 
 验收至少覆盖：调换文件顺序、只换主体参考、只换风格样张、增加无关参考、多个相似主体同框。结果应随语义绑定改变，而不该只因为图片恰好排在第几位。
+
+\section{多参考记录要保留哪些字段}\label{seedream-s06-ux591aux53c2ux8003ux8bb0ux5f55ux8981ux4fddux7559ux54eaux4e9bux5b57ux6bb5}
+
+每个参考条目应保留路径、主体槽、属性角色和排除项。一条候选记录可以写成：
+
+\begin{verbatim}
+{
+  "references": [
+    {"path": "actor/front.png", "subject": "actor-A",
+     "role": "identity", "exclude": ["background"]},
+    {"path": "clothes/coat.png", "subject": "actor-A",
+     "role": "coat", "exclude": ["face"]}
+  ],
+  "targets": [{"view": "front"}, {"view": "side"}]
+}
+\end{verbatim}
+
+这是候选应用协议。原生模型没有这些专用字段时，角色关系可以编译成配套文字描述；若另增角色向量或读取模块，则要明确其张量入口与训练数据。参考图各自编码为\texttt{{[}B,R\_j,64{]}}，拼接后保存长度边界和图像位置，避免把多个资产误当成同一幅连续画布。
+
+批次还要处理参考数量不同。首版可按参考数与分辨率分桶，或使用原生支持的有效位；不能补零后仍让注意力和位置编码把补齐位置当成真实图像。参考资产应当在推理时可得；若把编辑后的目标整图作为参考，训练会发生目标泄漏，即使数据文件能成功读取也不代表任务成立。
+
+\begin{seedreamtakeaways}\label{seedream-s06-ux672cux7ae0ux8981ux70b9}
+\begin{itemize}
+\tightlist
+\item
+  多参考首先定义谁提供身份、谁提供材质或版式，以及哪些内容不得继承，文件列表不能代替这些关系。
+\item
+  完整参考拼接与压缩记忆是不同架构，保真能力、额外训练和计算成本要分别验证。
+\item
+  多输出可由独立调用或联合去噪实现；联合模型提供跨图交互机会，也需要目标分工与一致性监督。
+\item
+  顺序置换、属性替换和相似主体同框能检查绑定是否依赖捷径，区域约束还要有可靠的布局或定位依据。
+\item
+  主体和参考关系明确后，下一章缩小到局部编辑，分别定义读取、更新、监督和最终替换的范围。
+\end{itemize}
+\end{seedreamtakeaways}

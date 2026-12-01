@@ -1,6 +1,6 @@
 % Generated from series/seedream55/s15-posttraining.md
 \chapter{偏好优化、蒸馏与端到端加速}\label{seedream-s15}
-\moduleinfo{S15}{历史方法与候选优化顺序}{\hyperref[sd-src-sd30]{\texttt{sd30}}、\hyperref[sd-src-sd40]{\texttt{sd40}}、\hyperref[sd-src-qwen-image]{\texttt{qwen-image}}、\hyperref[sd-src-diffusers-qwen]{\texttt{diffusers-qwen}}}
+\moduleinfo{S15}{历史方法与候选优化顺序}{\hyperref[sd-src-sd30]{\texttt{sd30}}、\hyperref[sd-src-sd40]{\texttt{sd40}}、\hyperref[sd-src-qwen-image]{\texttt{qwen-image}}、\hyperref[sd-src-diffusers-qwen]{\texttt{diffusers-qwen}}、\hyperref[sd-src-pico-banana-data]{\texttt{pico-banana-data}}}
 
 图像更好看、少几步出图、提示改写更快，这三件事可能来自不同的模型和不同的训练。不先分清优化对象，很容易把整套系统的收益都记到一个名词上。
 
@@ -40,7 +40,7 @@ A_i=\frac{r_i-\bar r}{s_r+\varepsilon}.
 
 把 50 步直接减到 4 步，是增大积分误差；另训一个 4 步 student，是让网络学习新的少步映射。若 teacher 支持 RGB 参考、局部保持和 RGBA，student 只看普通文生图，新增任务就可能丢掉。
 
-蒸馏数据因此按任务、参考数、分辨率、透明类型和链式状态分层。高噪与低噪阶段的量化误差也要分开观察，小字和半透明边缘尤其如此——整体美感会掩盖局部损坏。
+蒸馏数据因此按任务、参考数、分辨率、透明类型和链式状态分层。高噪与低噪阶段的量化误差也要分开观察，小字和半透明边缘尤其如此------整体美感会掩盖局部损坏。
 
 Seedream 4.0 报告讨论了 ADP/ADM 与硬件量化。本系列据此解释优化方向，不认定 5.5 的具体步数、位宽或每项加速的贡献。
 
@@ -49,6 +49,22 @@ Seedream 4.0 报告讨论了 ADP/ADM 与硬件量化。本系列据此解释优�
 4.0 固定报告把 speculative decoding 明确放在 PE 模型的自回归推理里。它与 DiT 的去噪步数属于两条不同路径，不能写成''扩散主干像语言模型一样投机输出图像 token''。
 
 同样，冻结的 VLM 条件可以缓存，不代表 MMDiT 内被图像更新过的文本 K/V 也能跨去噪步精确复用。每一项优化都要沿着真实计算依赖去定义。
+
+\section{偏好对怎样避免比较错对象}\label{seedream-s15-ux504fux597dux5bf9ux600eux6837ux907fux514dux6bd4ux8f83ux9519ux5bf9ux8c61}
+
+偏好学习要求两张候选针对同一个条件。若一张按``保持背景''生成，另一张按``换成海边''生成，评审选出的胜者就混入任务差异；若胜者允许十次挑选、败者只生成一次，又会混入候选预算差异。条件、采样预算、人工修改和选择规则都应随偏好对保存。
+
+公式中的符号也可直观检查。较好图的误差相对较差图变小，会使 \(\Delta_\theta\) 更负；在其它项固定时，括号内的负号让 sigmoid 输入增大，对应损失降低。这个方向检查能排除胜负标签反转，但不能证明代理误差已经准确代表人类偏好。
+
+对局部编辑，评审顺序宜先看目标与保持，再看美感。若两张候选各自违反不同硬要求，应保留失败类型，而不强行把其中一张标成合格胜者。偏好数据最终塑造的是选择规则，规则缺少保护范围，优化也不会自动补上它。
+
+\section{少步与量化为什么需要联合验收}\label{seedream-s15-ux5c11ux6b65ux4e0eux91cfux5316ux4e3aux4ec0ux4e48ux9700ux8981ux8054ux5408ux9a8cux6536}
+
+少步学生和低精度推理分别改变生成轨迹与数值误差，单独测试都通过，并不保证组合后仍通过。尤其在低噪声阶段，细小的颜色、笔画或alpha偏差可能直接进入最终像素；应保留中间预测与最终切片，检查失败出现在哪一段，而不是只比较整图平均美感。
+
+候选实验可以固定任务集，依次比较原始多步模型、少步学生、原模型量化以及少步学生量化。记录同一任务预算下的延迟、显存、文字、透明边缘和保持失败。这样才能区分学生能力遗漏、量化误差和两者相互作用，而不把所有退化都归因于步数少。
+
+端到端加速还应分别报告缓存命中与未命中。若示例测量一直复用同一套参考特征，真实业务却频繁更换资产，缓存收益就不能直接推广。优化的是哪一段、那一段在请求中占多少时间，都要在实际负载下重新测量。
 
 \section{用端到端时间判断是否值得}\label{seedream-s15-ux7528ux7aefux5230ux7aefux65f6ux95f4ux5224ux65adux662fux5426ux503cux5f97}
 
@@ -59,3 +75,33 @@ S_{\mathrm{all}}=\frac1{(1-f)+f/s}.
 \]
 
 例如采样占 70\%、加速 4 倍，整体约 2.11 倍。不同模块的宣传倍数不能直接相乘。最终还要算上候选通过率、人工校字和重试成本：更快地生成一张不可用的图，不一定更便宜地完成一个设计任务。
+
+\section{实际偏好样本：同一条件为什么要保留失败图}\label{seedream-s15-ux5b9eux9645ux504fux597dux6837ux672cux540cux4e00ux6761ux4ef6ux4e3aux4ec0ux4e48ux8981ux4fddux7559ux5931ux8d25ux56fe}
+
+\begin{figure}[H]
+\centering
+\seedreamexamplebounded{\includegraphics[keepaspectratio,alt={Pico-Banana-400K论文第6页图4：原图、同一条移动吸管指令、成功编辑和失败编辑}]{assets/seedream/examples/pico-preference.pdf}}
+\caption{Pico-Banana-400K论文第6页图4：原图、同一条移动吸管指令、成功编辑和失败编辑}
+\end{figure}
+
+来源：Pico-Banana-400K: A Large-Scale Dataset for Text-Guided Image Editing，arXiv:2510.19808v1，第6页图4。图中要求把盘上的两根粉白条纹吸管移入最左侧两杯牛奶；成功图完成位置变化，失败图仍保留不符合要求的吸管位置或几何。
+
+这条数据的条件是原图与同一指令，成功和失败结果组成可比较的一对。它清楚说明胜负首先来自编辑要求与场景保持，而不只是哪个画面更漂亮。组织偏好数据时，应保留共同条件、两份结果、胜负来源及生成预算；一张成功图单独存成普通图文样本，会丢掉比较关系。
+
+用于DPO时还需配套噪声、时间和参考模型约定；用于奖励策略更新则保留相应轨迹。蒸馏样本另需教师身份和可重建的输入或中间状态，因此不能把这张成功/失败图直接当成完整蒸馏数据。这里采用的是公开实际样例，不报告本文训练取得的偏好收益。
+
+\begin{seedreamtakeaways}\label{seedream-s15-ux672cux7ae0ux8981ux70b9}
+\begin{itemize}
+\tightlist
+\item
+  高质量监督、偏好优化和少步蒸馏分别改变数据重点、选择偏好与采样映射，应按各自目标构造训练。
+\item
+  偏好对固定相同条件与候选规则，胜者须满足编辑和保持要求；代理误差的符号正确也不等于精确图像似然。
+\item
+  组内奖励优势只是策略优化的一部分，使用逐步概率更新时还要定义相应的随机策略与转移。
+\item
+  少步学生需要覆盖参考、文字、RGBA和多轮任务，量化与少步组合后还要重新检验局部细节。
+\item
+  加速最终以端到端时间和合格交付衡量；下一章沿固定源码调用链，把前述接口落实到可检查的工程位置。
+\end{itemize}
+\end{seedreamtakeaways}

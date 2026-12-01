@@ -2,3 +2,14 @@
 \usepackage{float}
 \newcommand{\seedreambounded}[1]{%
   \begin{adjustbox}{max width=\linewidth,max height=0.43\textheight}#1\end{adjustbox}}
+\newcommand{\seedreamexamplebounded}[1]{%
+  \begin{adjustbox}{width=\linewidth,max height=0.62\textheight}#1\end{adjustbox}}
+% A compact, unnumbered block keeps the five points on the same page.
+\newenvironment{seedreamtakeaways}{%
+  \par\medskip\noindent
+  \begin{minipage}{\linewidth}\small
+  \phantomsection
+  \textcolor{second}{\textbf{本章要点}}\par
+  \setlist[itemize]{topsep=3pt,partopsep=0pt,itemsep=1pt,parsep=0pt}%
+}{%
+  \end{minipage}\par\medskip}

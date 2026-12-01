@@ -11,7 +11,7 @@
  {图文联合生成主干\\带噪目标 $z_\sigma$ + 干净源 / 参考 / 文本};
 \node[box,text width=3.2cm] (state) at (2.0,6.55) {$z_\sigma,\ \sigma$\\当前目标与噪声状态};
 \node[gold,text width=3.2cm] (sam) at (16.0,6.55) {目标速度预测\\采样器更新目标};
-\node[green,text width=7cm] (decode) at (9,4.55) {匹配codec解码\\RGB路径 / 经训练适配的RGBA路径};
+\node[green,text width=7cm] (decode) at (9,4.55) {配套图像解码器还原\\RGB路径 / 经训练适配的RGBA路径};
 \node[gold,text width=14cm] (deliver) at (9,2.65)
  {工作表示合成与验收：精确文字 / 保护区域 / alpha / 色彩 / 交付尺寸};
 \node[box,text width=14cm] (version) at (9,1.05)
@@ -27,6 +27,6 @@
 \draw[wire](decode.south)--(deliver.north);
 \draw[wire](deliver.south)--(version.north);
 \node[note,text width=18cm] at (9,-.15)
- {候选连接，不是官方层级图。公开能力不唯一确定主干、codec、RGBA与保持实现；Qwen路线仅提供独立工程对照。};
+ {候选连接，不是官方层级图。公开能力不唯一确定主干、图像编解码器、RGBA与保持实现；Qwen路线仅提供独立工程对照。};
 \end{tikzpicture}
 \end{document}

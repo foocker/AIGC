@@ -1,6 +1,6 @@
 % Generated from series/seedream55/s13-data.md
 \chapter{数据生产：配对、透明图层与隔离}\label{seedream-s13}
-\moduleinfo{S13}{历史机制与候选数据协议}{\hyperref[sd-src-sd30]{\texttt{sd30}}、\hyperref[sd-src-sd40]{\texttt{sd40}}、\hyperref[sd-src-seededit30]{\texttt{seededit30}}、\hyperref[sd-src-qwen-image]{\texttt{qwen-image}}、\hyperref[sd-src-qwen-layered]{\texttt{qwen-layered}}}
+\moduleinfo{S13}{历史机制与候选数据协议}{\hyperref[sd-src-sd30]{\texttt{sd30}}、\hyperref[sd-src-sd40]{\texttt{sd40}}、\hyperref[sd-src-seededit30]{\texttt{seededit30}}、\hyperref[sd-src-qwen-image]{\texttt{qwen-image}}、\hyperref[sd-src-qwen-layered]{\texttt{qwen-layered}}、\hyperref[sd-src-seed-data-edit]{\texttt{seed-data-edit}}、\hyperref[sd-src-imgedit-data]{\texttt{imgedit-data}}、\hyperref[sd-src-pico-banana-data]{\texttt{pico-banana-data}}}
 
 统一了接口，不等于把图片全混在一起就能学会生成、编辑和透明素材。训练数据首先要回答两个问题：给定这些条件，目标应该改变什么；两个样本之间的差异，是不是真实存在的。
 
@@ -46,8 +46,124 @@ SeedEdit 3.0 的做法是先识别图像对的差异与相似，再生成编辑�
 
 未见字体与未见模板是不同的评价目标，可以分别设测试切片。这里要的不是所有测试都同时隔离每一种视觉元素，而是说清每组到底在检验什么。
 
+\section{一条编辑样本怎样从原始资产产生}\label{seedream-s13-ux4e00ux6761ux7f16ux8f91ux6837ux672cux600eux6837ux4eceux539fux59cbux8d44ux4ea7ux4ea7ux751f}
+
+以``瓶盖变红''为例，先给原始商品图确定来源组和数据划分，再生成目标图，核对实际变化，最后写指令与监督范围。若目标除了瓶盖还改了瓶身形状，就应修正目标或把额外变化如实纳入任务；不能继续保留``只改瓶盖''的强保持标签。
+
+每条派生样本保存源、目标、指令、坐标变换、最终变化区、监督有效区以及各字段的来源。变化区可以来自精确编辑算子，也可以来自估计差异；两者可靠程度不同。区域估计不确定的像素可标为未知，避免把``没有发现差异''误当成``确认完全相同''。
+
+视频帧对还应记录相机运动、对齐方法和遮挡有效范围。即使光流对齐后看起来相似，遮挡后出现的背景也没有逐像素对应真值。它可以提供变化监督，却不能在无依据区域强行施加保持损失。渲染对、人工编辑对和挖掘帧对应保留独立来源标记。
+
+\section{缺少标注时，损失应该怎样处理}\label{seedream-s13-ux7f3aux5c11ux6807ux6ce8ux65f6ux635fux5931ux5e94ux8be5ux600eux6837ux5904ux7406}
+
+一个样本没有alpha真值，不代表所有像素都不透明；没有人工确认保护区，也不代表全图可以变化。候选数据协议应为每种监督保留有效标记，让训练只在有依据的位置计算对应损失。把缺失字段填零，常会把``未知''变成强错误标签。
+
+数据规模也应按有效监督计算。十万条图像对中，若只有一部分具有可靠的局部保持标注，它们能提供的强保持监督就只是那一部分。任务混合时应同时报告样本数、有效像素或词元数、来源与置信分布，避免总条数掩盖目标之间的失衡。
+
+同一来源组划分后再派生，还能保证这些统计有解释力。同一PSD导出的原海报、改字版和裁切版若跨训练与测试，模型可能记住布局与商品，测试就没有真正检验新模板泛化。来源关系图需要覆盖原始资产和派生记录，而不是只在最终文件名上去重。
+
 \section{质量闭环与版本}\label{seedream-s13-ux8d28ux91cfux95edux73afux4e0eux7248ux672c}
 
 首轮可以每个池抽100条，其中20条双人复核，用来校准配对、alpha、OCR和保持区域的错误类型。这是候选质检数量，不构成''数据规模足够''的保证。
 
-caption、mask、codec 或尺寸规则一变，缓存就要带新版本。训练读取的不是一个文件名，而是一份确定加工链的结果。数据哈希与加工参数，应当能解释某个样本为什么在这一轮进入了损失。
+caption、mask、图像编解码器 或尺寸规则一变，缓存就要带新版本。训练读取的不是一个文件名，而是一份确定加工链的结果。数据哈希与加工参数，应当能解释某个样本为什么在这一轮进入了损失。
+
+\section{实际训练数据的图像、指令和目标怎样对应}\label{seedream-s13-ux5b9eux9645ux8badux7ec3ux6570ux636eux7684ux56feux50cfux6307ux4ee4ux548cux76eeux6807ux600eux6837ux5bf9ux5e94}
+
+\begin{figure}[H]
+\centering
+\seedreamexamplebounded{\includegraphics[keepaspectratio,alt={SEED-Data-Edit论文第1页图1：自动构造编辑对、真实请求编辑对及人工多轮编辑数据}]{assets/seedream/examples/seed-edit-pairs.pdf}}
+\caption{SEED-Data-Edit论文第1页图1：自动构造编辑对、真实请求编辑对及人工多轮编辑数据}
+\end{figure}
+
+来源：SEED-Data-Edit Technical Report: A Hybrid Dataset for Instructional Image Editing，arXiv:2405.04007v1，第1页图1。本文只保留这张公开插图，没有下载完整数据集。它属于公开编辑数据研究，不是Seedream5.5私有训练集。
+
+第一行第一对的指令是\texttt{Add\ a\ man\ hosing\ down\ the\ street.}：左图是雨夜街道，右图增加了冲洗路面的男子。源图与指令是推理条件，右图是希望得到的监督目标。相邻一对把格子衬衫改成花纹衬衫，说明同样的三元组也可表达属性替换；风景改水墨则涉及更大范围的风格变化，不能都用同一个局部保持标准。
+
+第二行来自真实需求，指令更长，可能同时包含裁切、放大与主体替换。第三行是人工多轮编辑：换海边日落背景、改衣服颜色、移除右侧人物、增加瓶子、转绘画风格。每一步对应自己的输入与目标，链中全部状态共享同一来源关系。
+
+{\def\LTcaptype{table} % do not increment counter
+\begin{longtable}[]{@{}lll@{}}
+\toprule\noalign{}
+图中观察 & 记录里需要什么 & 哪项不能擅自补全 \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+源图与目标成对出现 & 源、目标、指令与来源 & 原始训练样本ID \\
+指令定义改动内容 & 准确原文和任务类型 & 未标明的变化范围真值 \\
+前后图主体大致保持 & 身份或结构检查依据 & 外区逐像素完全相等 \\
+多轮状态按顺序变化 & 父版本、指令和目标序列 & 未公开的接受/拒绝标注 \\
+\end{longtable}
+}
+
+\section{从实际图示转写一条可阅读记录}\label{seedream-s13-ux4eceux5b9eux9645ux56feux793aux8f6cux5199ux4e00ux6761ux53efux9605ux8bfbux8bb0ux5f55}
+
+下面只转写公开可见信息，用图中位置代替并未取得的原始文件路径。字段名是本文为了讲解定义的统一协议，不是数据集仓库原始schema，缺失监督明确保留为空。
+
+\begin{verbatim}
+{
+  "record_kind": "paper_example_transcription",
+  "dataset": "SEED-Data-Edit",
+  "source_ref": "arXiv:2405.04007v1/Fig1/row1/panel1",
+  "target_ref": "arXiv:2405.04007v1/Fig1/row1/panel2",
+  "instruction": "Add a man hosing down the street.",
+  "task": "object_addition",
+  "raw_sample_id": null,
+  "replace_mask": null,
+  "pixel_keep_verified": null
+}
+\end{verbatim}
+
+模型训练真正需要原始源与目标图像，再分别执行规范化、条件编码和目标编码；论文合并排版的图不是可直接送入训练的完整样本。这里选少量真实图是为了说明三元组，而不是另造一套训练数据或给样例编出掩码。
+
+\section{文字、图层和偏好数据为什么需要不同组织}\label{seedream-s13-ux6587ux5b57ux56feux5c42ux548cux504fux597dux6570ux636eux4e3aux4ec0ux4e48ux9700ux8981ux4e0dux540cux7ec4ux7ec7}
+
+文字章的Qwen图13还包含精确原文、模板与生成描述，文字内容和场景描述不可相互覆盖；图层章的海报示例显示有序RGBA目标与完整输入的关系；偏好章的Pico-Banana图4展示同一条件下成功与失败两种结果，需要保留胜负依据。多轮章的ImgEdit图9则说明上一轮状态、持续约束和回退依赖为什么也是数据的一部分。
+
+{\def\LTcaptype{table} % do not increment counter
+\begin{longtable}[]{@{}lll@{}}
+\toprule\noalign{}
+任务 & 推理时已有 & 训练时增加的监督 \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+普通图文 & 描述、精确内容与尺寸 & 目标RGB图及可用文字标注 \\
+局部编辑 & 源图、指令、可用区域 & 编辑目标、对齐与保持依据 \\
+RGBA生成 & 描述或参考 & 颜色、alpha和可选多背景合成 \\
+输入图分层 & 合成图、可选层数 & 有序层栈及重合成关系 \\
+多轮编辑 & 当前状态、本轮指令、历史关系 & 本轮目标与已确认的依赖 \\
+偏好学习 & 同一输入与同一指令 & 成功、失败或胜负候选对 \\
+\end{longtable}
+}
+
+任务不同，批次形式也不同。RGB源与目标可分别组成\texttt{{[}B,3,H,W{]}}；RGBA增加alpha；多层目标还有层轴与层有效位；参考数和文字长度变化时需要分桶或有效位。不能只因为所有记录都写成JSON，就未经处理地堆进同一个模型入口。
+
+\section{从真实样本到训练批次，应先检查什么}\label{seedream-s13-ux4eceux771fux5b9eux6837ux672cux5230ux8badux7ec3ux6279ux6b21ux5e94ux5148ux68c0ux67e5ux4ec0ux4e48}
+
+加载器先读源图与目标，固定坐标、尺寸、颜色规范，再按配套处理器得到语义条件和VAE潜变量。数据变换同步作用于有依据的掩码与文字框；没有字段的地方不伪造标签。以1024方图的Qwen形状算例，像素为\texttt{{[}B,3,1024,1024{]}}，编码、分块后目标为\texttt{{[}B,4096,64{]}}，源词元作为干净条件另存。
+
+训练读取源图、指令和允许参考作为条件，读取目标图作为监督。目标图的OCR转录或版式若只在训练时存在，不能悄悄送进推理条件；若希望作为控制输入，需要对应的用户来源或布局预测过程。替换区、目标有效位、文字有效位与层有效位分别定义，避免``未知''被解释成零值真值。
+
+\section{少量插图的保存与来源}\label{seedream-s13-ux5c11ux91cfux63d2ux56feux7684ux4fddux5b58ux4e0eux6765ux6e90}
+
+实际图片保存在\texttt{assets/seedream/examples/}，每张同时提供PNG与供书稿嵌入的PDF裁片。研究目录中的\texttt{real-examples.json}记录论文版本、PDF物理页码、图号、裁切区域与文件哈希。只截取必要的公开图示，不拉取数据集压缩包、权重或批量图片。
+
+重建对照、数据样例和模型分层结果各自标明用途。真实数据集的训练划分、原始ID、掩码和alpha若未获得，就不宣称已经核对；读者仍可通过这些实际图像理解记录单位、条件与目标的对应，再用真实数据接口实施加载。
+
+\begin{seedreamtakeaways}\label{seedream-s13-ux672cux7ae0ux8981ux70b9}
+\begin{itemize}
+\tightlist
+\item
+  数据先保存来源、资产关系和加工链，再派生图文、编辑、透明度与多轮任务，不能把不同确定程度的监督混成一类。
+\item
+  编辑说明要服从实际差异，视频变化对通常是弱监督，渲染与人工编辑对也应分别记录来源和有效范围。
+\item
+  缺少alpha、保护区或对应关系时标为未知，只在有依据的位置计算损失，零值不能同时承担``未知''和真值。
+\item
+  身份、原片、PSD与模板等共享来源应先分组隔离，再裁切、改字和扩展任务，避免派生样本泄漏。
+\item
+  监督有效性确定后，下一章再安排参数更新和训练课程，使每个阶段只解决能够被数据支持的变化。
+\end{itemize}
+\end{seedreamtakeaways}

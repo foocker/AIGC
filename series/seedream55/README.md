@@ -2,9 +2,11 @@
 
 20篇独立文章，从公开能力与历史机制出发，建立覆盖生成、编辑、RGBA、数据训练、推理成本与交付的候选方案。
 
+2026-12-01修订：重写第三章（S02）的图像压缩与重建解释，各章补充模型结构、输入输出、张量、关键代码和数据组织，均以五条“本章要点”收束。新增六组公开实际插图，分别说明文字训练数据、重建、编辑对、多轮链、偏好对和图层；独立读本现为82页。
+
 **[阅读独立PDF](../../Seedream55.pdf) · [完整AIGC书稿](../../StabelDiffusion.pdf) · [研究来源](../../research/seedream55/sources.json)**
 
-本文中的 Seedream 内部连接均按证据区分；Qwen 的层数与 codec 规格只属于公开替代实例。没有运行模型或训练，也没有把候选设计写成官方架构。
+本文中的 Seedream 内部连接均按证据区分；Qwen 的层数与图像编解码器规格只属于公开替代实例。没有运行模型或训练，也没有把候选设计写成官方架构。
 
 ## 按问题阅读
 
@@ -46,4 +48,4 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build_books.ps1 -Tar
 
 ## 本版核查
 
-2026-11-30重新读取Seedream5.5官方发布与产品页，阅读五份固定论文，并固定Qwen官方仓库与Diffusers源码revision。第三方全文和源码快照只放忽略的build目录，仓库保留定位、哈希与链接。新增图均为自行绘制的机制图，没有将类比结构冒充官方网络。
+2026-11-30重新读取Seedream5.5官方发布与产品页，阅读固定论文，并固定Qwen官方仓库与Diffusers源码revision。2026-12-01增加SEED-Data-Edit、ImgEdit和Pico-Banana的数据论文出处。四张机制图由本文绘制，另有六组实际论文插图，分别注明数据样例、重建对照或模型分层结果。出处与裁切记录见research/seedream55/real-examples.json，未下载完整数据集。
