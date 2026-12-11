@@ -12,7 +12,7 @@ const groups = [
 <Layout>
   <main id="main-content" class="home" data-pagefind-ignore="all">
     <section class="home-hero">
-      <div class="hero-copy"><p class="eyebrow"><span></span> QWEN-IMAGE / 技术与产品研究</p><h1>理解图像模型，<br /><em>从建模读到应用。</em></h1><p class="hero-description">原始建模、源码复现、训练与部署。<br />再到专项训练，以及产品中的真实任务。</p><div class="hero-actions"><a class="button primary" href={url('modeling/')}>开始阅读 <Icon name="arrow" size={18} /></a><a class="text-link" href="#reading">浏览五条主线 ↓</a></div><p class="hero-note">Qwen-Image 2.1 / 3.0 · 原文资料持续整理</p></div>
+      <div class="hero-copy"><p class="eyebrow"><span></span> QWEN-IMAGE / 技术与产品研究</p><h1>理解图像模型，<br /><em>从建模读到应用。</em></h1><p class="hero-description">原始建模、源码复现、训练与部署。<br />再到专项训练，以及产品中的真实任务。</p><div class="hero-actions"><a class="button primary" href={url('modeling/')}>开始阅读 <Icon name="arrow" size={18} /></a><a class="text-link" href="#reading">浏览五条主线 ↓</a></div><p class="hero-note">Qwen-Image 2.1 / 3.0 · 原始建模解析待人工填写</p></div>
       <aside class="reading-route" aria-label="五条阅读主线"><div class="route-heading"><span>研究结构</span><span class="route-pill">五条主线</span></div><h2>找到你的研究入口</h2><p>原理、工程和产品，分别展开。</p><ol>{route.map(([number, label, href]) => <li><a href={url(href)}><span class="route-number">{number}</span><span>{label}</span><Icon name="arrow" size={16} /></a></li>)}</ol><a class="route-bottom" href={url('start/')}>阅读方法与资料边界 <span aria-hidden="true">↗</span></a></aside>
     </section>
     <div class="book-facts"><span><strong>5</strong> 条研究主线</span><span><strong>27</strong> 项技术问题</span><span><strong>{cases.length}</strong> 个专项案例</span><span><strong>22</strong> 个数据入口</span><span class="facts-description">从原理到工程，再到用户任务</span></div>

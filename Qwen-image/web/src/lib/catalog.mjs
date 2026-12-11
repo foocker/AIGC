@@ -8,7 +8,7 @@ export const contentRoot = [fileURLToPath(new URL('../../../', import.meta.url))
   .find((candidate) => existsSync(join(candidate, '专项优化案例/README.md')));
 if (!contentRoot) throw new Error('Cannot locate Qwen-Image content. Run the package scripts from web/.');
 export const sections = [
-  { id: 'modeling', number: '01', title: '原始建模与技术解析', description: '模型面对什么问题，结构、表示与训练目标如何对应。', topics: '能力边界 · 架构 · 原理 · 证据' },
+  { id: 'modeling', number: '01', title: '原始建模与技术解析', description: '先整理技术问题、信息源与数据入口，原理和解法待人工逐项填写。', topics: '问题清单 · 信息源 · 待填写' },
   { id: 'reproduction', number: '02', title: '源码复现', description: '从论文概念走到真实代码，建立可核对的复现基线。', topics: '版本锁定 · 代码映射 · 复现记录' },
   { id: 'training', number: '03', title: '训练与部署', description: '组织环境、数据、训练、评测与推理服务的通用链路。', topics: '数据制作 · 训练 · 推理 · 部署' },
   { id: 'specialization', number: '04', title: '专项训练', description: '针对一个具体弱项，研究数据、训练方法和有效性。', topics: '16 个案例 · LoRA · 蒸馏 · 控制' },
@@ -48,8 +48,7 @@ const caseDefinitions = caseFiles.map((file) => {
 export const definitions = [
   entry('start', '阅读指南.md', '阅读指南', '沿着五条主线组织问题、代码、训练与产品研究。', 'meta'),
   entry('modeling', '主线/01_原始建模与技术解析.md', '原始建模与技术解析', sections[0].description, 'modeling'),
-  entry('theory/overview', 'Qwen-Image_技术拆解与六项能力落地.md', '模型技术拆解', '原版机制、2.1 的效率与编辑、3.0 的复杂内容能力及原有综合案例。', 'modeling'),
-  entry('theory/problems', 'Qwen-Image-2.1与3.0_技术问题与数据资料索引.md', '技术问题与资料索引', '27 项能力问题、20 项训练主题、22 个数据入口。', 'modeling'),
+  entry('theory/problems', 'Qwen-Image-2.1与3.0_技术问题与数据资料索引.md', '技术问题与资料索引（待填写）', '27 项能力问题、20 项训练主题、22 个数据入口；人工解析尚未填写。', 'modeling'),
   entry('reproduction', '主线/02_源码复现.md', '源码复现', sections[1].description, 'reproduction'),
   entry('code/integration', 'code/README.md', 'LightX2V 接入', '完整主仓库、浅历史、版本锁定与外层配置。', 'reproduction'),
   entry('code/map', 'code/READING_MAP.md', '从问题定位到代码', '训练、推理、数据预处理与模型适配的阅读入口。', 'reproduction'),
@@ -62,6 +61,7 @@ export const definitions = [
   entry('product', '主线/05_产品侧.md', '产品侧', sections[4].description, 'product'),
   entry('research/candidates', '专项优化案例/候选与排除记录.md', '候选与版本边界', '哪些项目能用来研究 2.1，哪些还缺证据。', 'meta'),
   entry('research/sources', '专项优化案例/sources/README.md', '来源与版本快照', '模型卡、固定提交、资料出处与许可边界。', 'meta'),
+  entry('theory/overview', 'Qwen-Image_技术拆解与六项能力落地.md', '早期综合草稿（未人工审校）', '此前生成的技术与产品综合草稿，仅作备查；正式技术解析以待填写的问题索引为准。', 'archive'),
 ];
 
 const routeByFile = new Map(definitions.map((doc) => [doc.file, doc.id]));

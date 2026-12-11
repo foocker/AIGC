@@ -6,7 +6,7 @@
 
 **[直接读完整书稿](StabelDiffusion.pdf) · [只读数学原理](AIGCTheory.pdf) · [Seedance 2.5 专题](Seedance25.pdf) · [Seedream 5.5 专题](Seedream55.pdf) · [《扩散模型原理》中译本](the-principles-of-diffusion-models-zh/principles-diffusion-models-zh.pdf)**
 
-**Qwen-Image 专题**：[网页阅读](https://foocker.github.io/AIGC/)（Pages 部署后可访问）· [源码与部署说明](Qwen-image/web/README.md)。包含建模与技术解析、源码复现、训练与部署、专项训练和产品侧五条主线。
+**Qwen-Image 专题**：[网页阅读](https://foocker.github.io/AIGC/) · [源码与部署说明](Qwen-image/web/README.md)。按建模与技术解析、源码复现、训练与部署、专项训练和产品侧五条主线组织，原始技术解析待人工填写。
 
 如果这些推导和资料对你有帮助，欢迎点个 **⭐ Star**，方便以后回来查阅。发现公式问题、译文问题，或有想看的主题，欢迎[提交 Issue](https://github.com/foocker/AIGC/issues)。
 
