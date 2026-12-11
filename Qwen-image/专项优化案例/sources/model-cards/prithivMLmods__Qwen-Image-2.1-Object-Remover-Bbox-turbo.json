@@ -1,0 +1,98 @@
+{
+  "_id": "6ab2c874bcecb4d2c61cf362",
+  "id": "prithivMLmods/Qwen-Image-2.1-Object-Remover-Bbox-turbo",
+  "private": false,
+  "pipeline_tag": "image-to-image",
+  "library_name": "diffusers",
+  "tags": [
+    "diffusers",
+    "lora",
+    "object-remover",
+    "image-editing",
+    "I2I",
+    "bbox",
+    "rgba",
+    "qwen",
+    "turbo",
+    "image-to-image",
+    "en",
+    "zh",
+    "base_model:Qwen/Qwen-Image-2.1",
+    "base_model:adapter:Qwen/Qwen-Image-2.1",
+    "license:other",
+    "region:us"
+  ],
+  "downloads": 643,
+  "likes": 29,
+  "modelId": "prithivMLmods/Qwen-Image-2.1-Object-Remover-Bbox-turbo",
+  "author": "prithivMLmods",
+  "sha": "90f708f53feb896a2873378629ffe414e0e584c0",
+  "lastModified": "2026-09-24T06:08:14.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "base_model": [
+      "Qwen/Qwen-Image-2.1"
+    ],
+    "pipeline_tag": "image-to-image",
+    "library_name": "diffusers",
+    "tags": [
+      "lora",
+      "object-remover",
+      "image-editing",
+      "I2I",
+      "bbox",
+      "rgba",
+      "qwen",
+      "turbo"
+    ],
+    "language": [
+      "en",
+      "zh"
+    ],
+    "license": "other",
+    "license_name": "qwen-research",
+    "license_link": "https://huggingface.co/Qwen/Qwen-Image-2.1-PE-I2I/blob/main/LICENSE"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "Qwen-Image-2.1-Object-Remover-Bbox-turbo-4000.safetensors"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "ckpts/Qwen-Image-2.1-Object-Remover-Bbox-turbo-1000.safetensors"
+    },
+    {
+      "rfilename": "ckpts/Qwen-Image-2.1-Object-Remover-Bbox-turbo-2000.safetensors"
+    },
+    {
+      "rfilename": "ckpts/Qwen-Image-2.1-Object-Remover-Bbox-turbo-3000.safetensors"
+    },
+    {
+      "rfilename": "ckpts/Qwen-Image-2.1-Object-Remover-Bbox-turbo-4000.safetensors"
+    }
+  ],
+  "spaces": [
+    "prithivMLmods/Qwen-Image-2.1-LoRAs-PnP",
+    "M3st3rJ4k3l/qwen-image-2.1-multi-Loras",
+    "prithivMLmods/qwen-image-object-remover-bbox-turbo",
+    "Maximofn/Qwen-Image-2.1-studio",
+    "sefulretelei/Qwen-Image-2.1-studio",
+    "MariucaFuckingGood/Qwen-Image-2.1-studio",
+    "PaulVodafone/Qwen-Image-2.1-studio",
+    "SudoRmRfMe/Qwen-Image-2.1-LoRAs-PnP",
+    "Ahmedweer/qwen-image-2.1-multi-Loras",
+    "Rastafar/qwen-image-2.1-multi-Loras",
+    "tteq/Qwen-Image-2.1-LoRAs-PnP",
+    "ctb6970/Private-media-editing-qwen"
+  ],
+  "createdAt": "2026-09-22T18:27:00.000Z",
+  "usedStorage": 335775808
+}

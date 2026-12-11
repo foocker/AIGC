@@ -1,0 +1,218 @@
+Rosebud AI Pricing: Free Plan, Credits & Plans
+Rosebud AI
+CREATE
+PLAY
+PRICING
+SIGN IN
+Rosebud AI Pricing
+Start free. Upgrade for more credits, private projects, commercial rights and code export.
+What credits get you
+Every plan runs on the same credits. These are rough costs; the exact amount depends on the model and the size of the task, and the editor shows what each turn used.
+~2,000
+credits
+Edit your game with Rosie, the default AI
+~20,000
+credits
+Edit your game with a premium model
+200–2,000
+credits
+Generate an image or sprite animation
+~1,000
+credits
+Generate a sound
+~2,000
+credits
+Generate a 360° skybox
+~1,000
+credits
+Generate a 3D model
+Pricing questions
+Is Rosebud AI free?
+Yes. The Free plan starts you with 10,000 credits and no credit card, and in eligible regions those credits refill every week. You can create, play, remix and share games, and upgrade whenever you need more credits or features.
+Which plan should I choose?
+We recommend starting with Pro. It has the best value per credit, includes code download and Windows export, and covers most projects. Choose Indie Dev or 10x Dev for a smaller budget, or Scale for heavy AI use.
+What is a credit?
+Credits pay for AI work. Each build or edit turn, generated image, sound, music track or skybox uses credits. The cost depends on the model and how much work the task needs, and the editor shows what each turn used.
+What happens when I run out of credits?
+On the Free plan, credits refill every week in eligible regions. Paid plans also get daily refresh credits: they reset at midnight PT and are used first, up to a limit for each billing period. If you still run out, buy a credit top-up from My Plan or upgrade to a plan with more monthly credits.
+Do credits expire or roll over?
+Unused monthly credits on paid plans roll over once to the next month and then expire, as long as your subscription is active. Daily refresh credits on paid plans and weekly Free plan credits are grants: unused ones expire at the next reset and do not stack.
+Can I sell the games I make?
+Yes. 10x Dev and higher plans include full commercial rights, so you can sell your games and assets and publish them on any platform. Rosebud takes no commission on your earnings.
+Can I download my code or export to Windows and Steam?
+Pro and higher plans let you download your project code and export a Windows build you can publish on Steam. Indie Dev and higher plans can view and edit code in the browser.
+Can I keep my projects private?
+Yes. Indie Dev and higher plans let you make projects private and turn off remixing.
+Can I remove the Rosebud branding?
+Yes. 10x Dev and higher plans host your games without Rosebud branding.
+Can I cancel or change my plan?
+Yes, at any time from My Plan. If you cancel, your plan stays active until the end of the billing period, and you keep your games and links on the Free plan.
+How do I use a promo code?
+Enter your promo code on the checkout page before you complete your purchase.
+Is there a referral program?
+Yes, for subscribers. With an active paid plan you can refer friends: they get $10 off and you earn $10 for each friend who subscribes, for up to five friends. Open My Plan to get your referral code and see the details.
+Who do I contact about billing or a problem with my plan?
+Email support@rosebud.ai and we will help. Billing terms are in our Terms of Service.
+Questions about billing or credits? Contact us at
+support@rosebud.ai
+.
+PRODUCTS
+Rosebud Game Creator
+Chat with AI Characters
+AI Character Creator
+Interactive Story Maker
+Rosebud for Educators
+AI 3D Website Builder
+Free Game Hosting
+X Playables
+Playable Ads
+AI ASSETS
+All AI Game Assets
+2D Asset Generator
+Sprite Sheet Generator
+3D Model Generator
+Skybox Generator
+AI Video Generator
+Assets for Coding Agents
+GAME DEV FEATURES
+3D Game Maker
+Vibe Coding Tool
+Visual Novel Maker
+RPG Maker
+Free Online Game Maker
+BLOG
+Rosebud AI Tutorial
+All Blog Posts
+Engineering
+COMPANY
+About Rosebud
+Pricing
+Jobs
+Terms of Service
+Privacy Policy
+Code of Ethics
+Report Abuse
+SOCIAL MEDIA
+X/Twitter
+Discord
+Reddit
+YouTube
+Email
+PRODUCTS
+▼
+Rosebud Game Creator
+Chat with AI Characters
+AI Character Creator
+Interactive Story Maker
+Rosebud for Educators
+AI 3D Website Builder
+Free Game Hosting
+X Playables
+Playable Ads
+AI ASSETS
+▼
+All AI Game Assets
+2D Asset Generator
+Sprite Sheet Generator
+3D Model Generator
+Skybox Generator
+AI Video Generator
+Assets for Coding Agents
+GAME DEV FEATURES
+▼
+3D Game Maker
+Vibe Coding Tool
+Visual Novel Maker
+RPG Maker
+Free Online Game Maker
+BLOG
+▼
+Rosebud AI Tutorial
+All Blog Posts
+Engineering
+COMPANY
+▼
+About Rosebud
+Pricing
+Jobs
+Terms of Service
+Privacy Policy
+Code of Ethics
+Report Abuse
+SOCIAL MEDIA
+▼
+X/Twitter
+Discord
+Reddit
+YouTube
+Email
+COPYRIGHT ©
+2026
+ROSEBUD AI, INC.
+ALL RIGHTS RESERVED
+Newbie (free)
+Free
+Start free
+10000⚡️ credits per week
+Fully hosted and managed site — Rosebud handles servers, uptime, updates
+Remix Rosebud AI games for quick fun and experimentation
+Basic asset generation, AI-powered character chat, and project limits
+Indie Dev
+$
+15
+/month
+Get started
+Daily credits
+10,000
+refresh credits daily
+100,000⚡️ credits per month
+🌿 Built for aspiring game developers ready to go to the next level
+Everything in Free, plus:
+Fully hosted & maintained site — build while we handle infrastructure
+Private projects — disable remixing and keep your games to yourself
+Higher-quality asset generation & AI chat, more projects
+Code tab in browser (desktop only) — access and edit code on Rosebud
+Unused credits roll over once to the next month, then expire (active sub only)
+10x Dev
+$
+30
+/month
+Get started
+Daily credits
+10,000
+refresh credits daily
+300,000⚡ credits per month
+🌹 For game devs that want complete commercial control
+Everything in Indie Dev, plus:
+Commercial rights — complete commercial rights to your games
+No Rosebud branding on your hosted pages
+Empowerment to build games that could go to Steam or the App Store
+Pro
+Best value
+$
+50
+/month
+Get started
+Daily credits
+10,000
+refresh credits daily
+1,000,000⚡ credits per month
+💐 Built to support serious development workflows
+Everything in 10× Dev, plus:
+Downloadable project code (desktop only) — take your game code off-platform
+Infrastructure managed for scale — performance, uptime, and updates handled
+Scale
+$
+100
+/month
+Get started
+2,000,000 credits
+Daily credits
+10,000
+refresh credits daily
+2,000,000⚡ credits per month
+⭐ For those who need the very best features we offer to power their vision.
+Everything in Pro, plus:
+Enterprise-grade hosting with auto-scaling—handle surges, no limits
+Top-tier asset generation, advanced AI chat, and project limits
+Ready for professional game development pipelines

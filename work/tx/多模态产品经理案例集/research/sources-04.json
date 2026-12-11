@@ -1,0 +1,15 @@
+[
+  {"id":"workbuddy-tencent-product","url":"https://cloud.tencent.com/product/workbuddy"},
+  {"id":"workbuddy-cn","url":"https://www.workbuddy.cn/"},
+  {"id":"workbuddy-cn-docs","url":"https://www.workbuddy.cn/docs"},
+  {"id":"workbuddy-cn-download","url":"https://www.workbuddy.cn/download"},
+  {"id":"workbuddy-global","url":"https://www.workbuddy.ai/"},
+  {"id":"workbuddy-global-pricing","url":"https://www.workbuddy.ai/pricing"},
+  {"id":"rosebud-ai-storyteller","url":"https://rosebud.ai/interactive-story-maker"},
+  {"id":"rosebud-characters","url":"https://rosebud.ai/ai-character-creator"},
+  {"id":"luma-brand-kit","url":"https://lumalabs.ai/create/brand-character-kit"},
+  {"id":"luma-ray-news","url":"https://lumalabs.ai/news/luma-introduces-ray3-2"},
+  {"id":"runway-agent","url":"https://runway.com/product/agent"},
+  {"id":"runway-app-studio","url":"https://runway.com/news/company-news/introducing-runway-app-studio"},
+  {"id":"runway-model-router","url":"https://docs.dev.runwayml.com/"}
+]

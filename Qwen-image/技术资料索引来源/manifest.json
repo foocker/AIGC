@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "scope": "Metadata, dataset cards, official article snapshots and source checks only. No model weights or bulk training datasets downloaded.",
+  "official_articles": [
+    {
+      "url": "https://qwen.ai/blog?id=qwen-image-2.1",
+      "data_url": "https://qwen.ai/api/v2/article/?path=qwen-image-2.1&language=zh-CN&type=qwen_ai"
+    },
+    {
+      "url": "https://qwen.ai/blog?id=qwen-image-3.0",
+      "data_url": "https://qwen.ai/api/v2/article/?path=qwen-image-3.0&language=zh-CN&type=qwen_ai"
+    }
+  ],
+  "longtext_check": {
+    "text_prompts.jsonl": 160,
+    "text_prompts_zh.jsonl": 160,
+    "revision": "429e30e9c1e0dea535038ae4238ea6ec42823098"
+  },
+  "files": [
+    {
+      "path": "qwen-image-2.1-article.json",
+      "sha256": "19b7abb7dc9072b350e5e9c1c17a97b0699911faf9796327940aea3d7c3b1fc5"
+    },
+    {
+      "path": "qwen-image-2.1-article.txt",
+      "sha256": "f0df0ab594bdb33a8ec7da4983c482df2b0ec02466ec495b73af1616f19caa90"
+    },
+    {
+      "path": "qwen-image-3.0-article.json",
+      "sha256": "af476bc8ace7d608e099fb767b8a3ef50205a3320cf809d839d53381bff0b3f9"
+    },
+    {
+      "path": "qwen-image-3.0-article.txt",
+      "sha256": "1c2b8d37472e6b7c9ddb3f2401c3d215f2fb866150fb85a83dfe60cb7a6fcc45"
+    },
+    {
+      "path": "dataset_search.json",
+      "sha256": "9de0c6eabaa7782a768e3a1348cd52f203090333c76d26c50de223e024cb2fb1"
+    },
+    {
+      "path": "datasets_metadata.json",
+      "sha256": "a2353c7468a7b569ed89a5c2a3394f05148ca790360c8f3e38d552b1d2c959ad"
+    },
+    {
+      "path": "url_status.json",
+      "sha256": "729f3d1a48bfb89d81e46611d61f635e85986e34d90953790560b4b67938b700"
+    },
+    {
+      "path": "anyword-source.txt",
+      "sha256": "0e16f06b93a65325d509b39a930d0524515585db0692b61f562df31812bcb159"
+    },
+    {
+      "path": "anytextbench-source.txt",
+      "sha256": "793ae7086939c9907b4450837fd45f8620c6a50dc1ee88474eeec6955210bd0f"
+    },
+    {
+      "path": "anytext.txt",
+      "sha256": "f43784c6465db78d485ac896cd25a86fc1fc3d7da3d148ff7da7e653069c255e"
+    },
+    {
+      "path": "dis.txt",
+      "sha256": "a727efc574bca31115d140558a82417bb1ea1c6d52b0d0572cf61e1eee0ee4e9"
+    },
+    {
+      "path": "qwen_original.txt",
+      "sha256": "7fc9e7d7bc36b2de705a0046d9d031df87ab9e9adba28b6c74f9eb42d03c425c"
+    },
+    {
+      "path": "pickapic.txt",
+      "sha256": "a015bb6e4edbb61cf25e6196b24524f0592737aa9a172171c7ceb0b5e9c2e5ba"
+    },
+    {
+      "path": "pickapic-card.md",
+      "sha256": "6923674876e28c2030d396cd7bdf8f0af89101bdbccaac0e22af7de02d516bb4"
+    },
+    {
+      "path": "qwen30_repo-source.txt",
+      "sha256": "4f50e254a719a6b1b06b529bdaa08980e4acf0878aad0090cba7771f6ebdf0b9"
+    },
+    {
+      "path": "datasets/akhaliq__qwen21-multiple-angles-train-v2.json",
+      "sha256": "532fd282f34f03f9a37771652ef07bc66e17f87292b5416eae8a11590e9172ae"
+    },
+    {
+      "path": "datasets/akhaliq__qwen21-multiple-angles-train-v2.md",
+      "sha256": "11ade71ec8c01a2cdecebf6380e99c294b9687b1b0a5af3b4000bf9ed8b4f8e5"
+    },
+    {
+      "path": "datasets/akhaliq__qwen21-next-scene-train.json",
+      "sha256": "c47abc1ac3ff386cf6bd276caca18d581f3cdcb7ddd456e7b8c25ddac95bfb7a"
+    },
+    {
+      "path": "datasets/akhaliq__qwen21-next-scene-train.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "datasets/docling-project__DocLayNet.json",
+      "sha256": "bc49fb3b242a9a8119425193897eabc15d04a04beb06e71ac58bb08fc2636503"
+    },
+    {
+      "path": "datasets/docling-project__DocLayNet.md",
+      "sha256": "2a751aa887fdbf95d049faded523c019b8b63f30f380afa9421ab76b3741960c"
+    },
+    {
+      "path": "datasets/HuggingFaceM4__TextCaps.json",
+      "sha256": "67f35ff94fa1bfb07e9bd573be58c45ed6748189251ab7396cdee2a40a336bc5"
+    },
+    {
+      "path": "datasets/HuggingFaceM4__TextCaps.md",
+      "sha256": "8f0c7e5b67cd5f155f6570a713fd5f75ed8202614734e37df3566efa045460d2"
+    },
+    {
+      "path": "datasets/HuggingFaceM4__WebSight.json",
+      "sha256": "4a5c74377b302f2738ce1868132acc2cc05dda9bf64262061a1ec70603ccb220"
+    },
+    {
+      "path": "datasets/HuggingFaceM4__WebSight.md",
+      "sha256": "0ad2ba81aa1d77dd299adfc03103d08d61f043e3ede972d079464d330aea37f8"
+    },
+    {
+      "path": "datasets/ML-Intern-lab__doodle-in-pairs.json",
+      "sha256": "4bb5dc3f8c1af0ec0cad73e4d7838905c89f0bf01684c4ced2e53205705b8477"
+    },
+    {
+      "path": "datasets/ML-Intern-lab__doodle-in-pairs.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "datasets/osunlp__MagicBrush.json",
+      "sha256": "033a9c1802ea19c4c468d7f2cb8c45c188ec2032f00afa6550ff422cfe3da910"
+    },
+    {
+      "path": "datasets/osunlp__MagicBrush.md",
+      "sha256": "34aac48e610c47b0a75c85e67cdb880805e25fce39a8e7eda4e131569c0b2835"
+    },
+    {
+      "path": "datasets/Qwen__Qwen-Image-Bench.json",
+      "sha256": "6c86c1924548a0247972a17ef93a34fb9b9a4614009608d13984a37270148f90"
+    },
+    {
+      "path": "datasets/Qwen__Qwen-Image-Bench.md",
+      "sha256": "f1ac450fa8fa9a70d9c117fbb2f5136e68dc6ba87ea7cb2fa4aacc5d1a3ffd18"
+    },
+    {
+      "path": "datasets/stepfun-ai__GEdit-Bench.json",
+      "sha256": "0f5b9f1376793a8b869be40fe924e4e33d8d300e7eaef361b9914c9ef090466c"
+    },
+    {
+      "path": "datasets/stepfun-ai__GEdit-Bench.md",
+      "sha256": "447af4176d7492e21249ca817331dab6c5b5a29e6a62c9e178c799abf72cfe5b"
+    },
+    {
+      "path": "datasets/TIGER-Lab__OmniEdit-Filtered-1.2M.json",
+      "sha256": "e205f00f2c63a186de825e6d893e152e65a1c64ab8c58d00c7e3cd2c798baad4"
+    },
+    {
+      "path": "datasets/TIGER-Lab__OmniEdit-Filtered-1.2M.md",
+      "sha256": "b1281f7d313a3a11772e69160949b34613259890dcb75f2ae1ec8513a9ac9eb2"
+    },
+    {
+      "path": "datasets/timbrooks__instructpix2pix-clip-filtered.json",
+      "sha256": "6b38914ffc606909f3d0c43c6aef08f5015bc541ac85e8e5ae23197d392d69c5"
+    },
+    {
+      "path": "datasets/timbrooks__instructpix2pix-clip-filtered.md",
+      "sha256": "ebecf63e2ebf49036f24c86d795b5c0bebcf07b9505d35fca3056eeac3d74fff"
+    },
+    {
+      "path": "datasets/WINDop__OpenGPT-4o-Image.json",
+      "sha256": "02cc3c240aa26421394b2764ba45b8793c5d4a2aab91be75c1e6b77927e7b6a9"
+    },
+    {
+      "path": "datasets/WINDop__OpenGPT-4o-Image.md",
+      "sha256": "ef080cc9daf9d97695361a77dd56254eaa6059ca11df722cc213a824972a7adf"
+    },
+    {
+      "path": "datasets/X-Omni__LongText-Bench.json",
+      "sha256": "d8b4d740e7c1a89ccdb44ea7812c1e7b63a5820f13d4643a484917c38cf25c54"
+    },
+    {
+      "path": "datasets/X-Omni__LongText-Bench.md",
+      "sha256": "639bdbe42a6f1e2744deaf9e0da5afe083554dc0b900ef851c880b564e9c5af8"
+    },
+    {
+      "path": "datasets/zai-org__ImageRewardDB.json",
+      "sha256": "f705aebbc953cb734fe93ded6de7d81ec0e14ee0c514b6eedffc2e966c70d121"
+    },
+    {
+      "path": "datasets/zai-org__ImageRewardDB.md",
+      "sha256": "41a54ea7474ca5e72d560560ecc9d7d83f5ec67eaedb0a9930db2227b4a339f1"
+    },
+    {
+      "path": "datasets/zeyuanyin__Dome-Objaverse.json",
+      "sha256": "97ced3adaa80ef88d81215c5368f033b41d08d2cfb188b95c9885c46383fa645"
+    },
+    {
+      "path": "datasets/zeyuanyin__Dome-Objaverse.md",
+      "sha256": "15cfe54a618038e87d426811945dd7b886dd26d4701e8af6810753f1d8d83ec1"
+    }
+  ]
+}

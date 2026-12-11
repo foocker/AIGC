@@ -1,0 +1,393 @@
+{
+  "_id": "6ac6ae9caa9820c344191147",
+  "id": "akhaliq/Qwen-Image-2.1-Next-Scene-LoRA",
+  "private": false,
+  "pipeline_tag": "image-to-image",
+  "library_name": "diffusers",
+  "tags": [
+    "diffusers",
+    "qwen-image-2.1",
+    "lora",
+    "next-scene",
+    "storyboard",
+    "cinematic",
+    "image-editing",
+    "scene-continuation",
+    "ai-video",
+    "image-to-image",
+    "base_model:Qwen/Qwen-Image-2.1",
+    "base_model:adapter:Qwen/Qwen-Image-2.1",
+    "license:apache-2.0",
+    "region:us"
+  ],
+  "downloads": 4601,
+  "likes": 76,
+  "modelId": "akhaliq/Qwen-Image-2.1-Next-Scene-LoRA",
+  "author": "akhaliq",
+  "sha": "67ce88cd413fe177758af5d91e25eb3a334aa06f",
+  "lastModified": "2026-10-13T16:30:16.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "apache-2.0",
+    "base_model": "Qwen/Qwen-Image-2.1",
+    "pipeline_tag": "image-to-image",
+    "library_name": "diffusers",
+    "tags": [
+      "qwen-image-2.1",
+      "lora",
+      "next-scene",
+      "storyboard",
+      "cinematic",
+      "image-editing",
+      "scene-continuation",
+      "ai-video"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "chain/hop_1.jpg"
+    },
+    {
+      "rfilename": "chain/hop_2.jpg"
+    },
+    {
+      "rfilename": "chain/hop_3.jpg"
+    },
+    {
+      "rfilename": "chain/hop_4.jpg"
+    },
+    {
+      "rfilename": "chain/next_scene_grid.jpg"
+    },
+    {
+      "rfilename": "checkpoints/config.yaml"
+    },
+    {
+      "rfilename": "checkpoints/optimizer.pt"
+    },
+    {
+      "rfilename": "checkpoints/qwen21_next_scene_v1.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/qwen21_next_scene_v1_000000250.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/qwen21_next_scene_v1_000000500.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/qwen21_next_scene_v1_000000750.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/qwen21_next_scene_v1_000001000.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/qwen21_next_scene_v1_000001250.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/qwen21_next_scene_v1_000001500.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/qwen21_next_scene_v1_000001750.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/qwen21_next_scene_v1_000002000.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/qwen21_next_scene_v1_000002250.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/samples/.thumbs/1791419300504__000000000_0.jpg.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/.thumbs/1791419364011__000000000_1.jpg.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/.thumbs/1791419804659__000000100_0.jpg.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/.thumbs/1791419868128__000000100_1.jpg.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/.thumbs/1791420916230__000000000_0.jpg.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/.thumbs/1791420967271__000000000_1.jpg.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/.thumbs/1791421848998__000000250_0.jpg.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/.thumbs/1791421900044__000000250_1.jpg.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/.thumbs/1791422767013__000000500_0.jpg.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/.thumbs/1791422818075__000000500_1.jpg.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/.thumbs/1791423695176__000000750_0.jpg.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/.thumbs/1791423746239__000000750_1.jpg.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/.thumbs/1791424614825__000001000_0.jpg.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/.thumbs/1791424665914__000001000_1.jpg.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/.thumbs/1791425518578__000001250_0.jpg.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/.thumbs/1791425569648__000001250_1.jpg.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/.thumbs/1791426438214__000001500_0.jpg.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/.thumbs/1791426489283__000001500_1.jpg.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/.thumbs/1791427361171__000001750_0.jpg.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/.thumbs/1791427412234__000001750_1.jpg.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/.thumbs/1791428283616__000002000_0.jpg.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/.thumbs/1791428334670__000002000_1.jpg.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/.thumbs/1791429208351__000002250_0.jpg.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/.thumbs/1791429259435__000002250_1.jpg.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/.thumbs/1791430125430__000002500_0.jpg.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/.thumbs/1791430176507__000002500_1.jpg.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/1791419300504__000000000_0.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/1791419364011__000000000_1.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/1791419804659__000000100_0.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/1791419868128__000000100_1.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/1791420916230__000000000_0.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/1791420967271__000000000_1.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/1791421848998__000000250_0.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/1791421900044__000000250_1.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/1791422767013__000000500_0.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/1791422818075__000000500_1.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/1791423695176__000000750_0.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/1791423746239__000000750_1.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/1791424614825__000001000_0.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/1791424665914__000001000_1.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/1791425518578__000001250_0.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/1791425569648__000001250_1.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/1791426438214__000001500_0.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/1791426489283__000001500_1.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/1791427361171__000001750_0.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/1791427412234__000001750_1.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/1791428283616__000002000_0.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/1791428334670__000002000_1.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/1791429208351__000002250_0.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/1791429259435__000002250_1.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/1791430125430__000002500_0.jpg"
+    },
+    {
+      "rfilename": "checkpoints/samples/1791430176507__000002500_1.jpg"
+    },
+    {
+      "rfilename": "examples/chain_cat.gif"
+    },
+    {
+      "rfilename": "examples/chain_cat_1.jpg"
+    },
+    {
+      "rfilename": "examples/chain_cat_2.jpg"
+    },
+    {
+      "rfilename": "examples/chain_cat_3.jpg"
+    },
+    {
+      "rfilename": "examples/chain_dog.gif"
+    },
+    {
+      "rfilename": "examples/chain_dog_1.jpg"
+    },
+    {
+      "rfilename": "examples/chain_dog_2.jpg"
+    },
+    {
+      "rfilename": "examples/chain_dog_3.jpg"
+    },
+    {
+      "rfilename": "examples/input_cat.jpg"
+    },
+    {
+      "rfilename": "examples/input_dog.jpg"
+    },
+    {
+      "rfilename": "examples/real_cat_0.jpg"
+    },
+    {
+      "rfilename": "examples/real_dog_0.jpg"
+    },
+    {
+      "rfilename": "mitigations/B_step2500_str07_blur_grid.jpg"
+    },
+    {
+      "rfilename": "mitigations/B_step2500_str07_blur_hop1.jpg"
+    },
+    {
+      "rfilename": "mitigations/B_step2500_str07_blur_hop2.jpg"
+    },
+    {
+      "rfilename": "mitigations/B_step2500_str07_blur_hop3.jpg"
+    },
+    {
+      "rfilename": "mitigations/B_step2500_str07_blur_hop4.jpg"
+    },
+    {
+      "rfilename": "mitigations/C_step1000_str08_blur_grid.jpg"
+    },
+    {
+      "rfilename": "mitigations/C_step1000_str08_blur_hop1.jpg"
+    },
+    {
+      "rfilename": "mitigations/C_step1000_str08_blur_hop2.jpg"
+    },
+    {
+      "rfilename": "mitigations/C_step1000_str08_blur_hop3.jpg"
+    },
+    {
+      "rfilename": "mitigations/C_step1000_str08_blur_hop4.jpg"
+    },
+    {
+      "rfilename": "mitigations/starter.jpg"
+    },
+    {
+      "rfilename": "next_scene_step1000.safetensors"
+    },
+    {
+      "rfilename": "next_scene_step1500.safetensors"
+    },
+    {
+      "rfilename": "next_scene_step2500.safetensors"
+    },
+    {
+      "rfilename": "showcase/hop_1.jpg"
+    },
+    {
+      "rfilename": "showcase/hop_2.jpg"
+    },
+    {
+      "rfilename": "showcase/hop_3.jpg"
+    },
+    {
+      "rfilename": "showcase/starter.jpg"
+    },
+    {
+      "rfilename": "showcase/storm_chain.gif"
+    },
+    {
+      "rfilename": "sweep/control_nolora.jpg"
+    },
+    {
+      "rfilename": "sweep/grid.jpg"
+    },
+    {
+      "rfilename": "sweep/starter.jpg"
+    },
+    {
+      "rfilename": "sweep/sweep_step1000_cfg1.0.jpg"
+    },
+    {
+      "rfilename": "sweep/sweep_step1000_cfg3.5.jpg"
+    },
+    {
+      "rfilename": "sweep/sweep_step1500_cfg1.0.jpg"
+    },
+    {
+      "rfilename": "sweep/sweep_step1500_cfg3.5.jpg"
+    },
+    {
+      "rfilename": "sweep/sweep_step2500_cfg1.0.jpg"
+    },
+    {
+      "rfilename": "sweep/sweep_step2500_cfg3.5.jpg"
+    }
+  ],
+  "spaces": [
+    "M3st3rJ4k3l/qwen-image-2.1-multi-Loras",
+    "akhaliq/qwen21-next-scene",
+    "Ahmedweer/qwen-image-2.1-multi-Loras",
+    "Rastafar/qwen-image-2.1-multi-Loras",
+    "ctb6970/Private-media-editing-qwen"
+  ],
+  "createdAt": "2026-10-07T20:42:04.000Z",
+  "usedStorage": 5186818452
+}

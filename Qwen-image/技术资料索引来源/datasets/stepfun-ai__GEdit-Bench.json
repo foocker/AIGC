@@ -1,0 +1,74 @@
+{
+  "_id": "680a2f2273a233a03913a327",
+  "id": "stepfun-ai/GEdit-Bench",
+  "author": "stepfun-ai",
+  "sha": "50766778e2a737474c7e9bdf84cdce82c3ea3f4f",
+  "lastModified": "2025-04-29T11:28:04.000Z",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "tags": [
+    "task_categories:image-to-image",
+    "license:mit",
+    "size_categories:1K<n<10K",
+    "format:arrow",
+    "modality:image",
+    "modality:text",
+    "library:datasets",
+    "library:mlcroissant",
+    "arxiv:2504.17761",
+    "region:us"
+  ],
+  "description": "Dataset for Step1X-Edit: A Practical Framework for General Image Editing.\nThis dataset is a new benchmark, grounded in real-world usages is developed to support more authentic and comprehensive evaluation of image editing models.\nCode\n",
+  "downloads": 3083,
+  "likes": 33,
+  "cardData": {
+    "license": "mit",
+    "task_categories": [
+      "image-to-image"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "data-00000-of-00009.arrow"
+    },
+    {
+      "rfilename": "data-00001-of-00009.arrow"
+    },
+    {
+      "rfilename": "data-00002-of-00009.arrow"
+    },
+    {
+      "rfilename": "data-00003-of-00009.arrow"
+    },
+    {
+      "rfilename": "data-00004-of-00009.arrow"
+    },
+    {
+      "rfilename": "data-00005-of-00009.arrow"
+    },
+    {
+      "rfilename": "data-00006-of-00009.arrow"
+    },
+    {
+      "rfilename": "data-00007-of-00009.arrow"
+    },
+    {
+      "rfilename": "data-00008-of-00009.arrow"
+    },
+    {
+      "rfilename": "dataset_info.json"
+    },
+    {
+      "rfilename": "state.json"
+    }
+  ],
+  "createdAt": "2025-04-24T12:31:30.000Z",
+  "usedStorage": 9203177316
+}

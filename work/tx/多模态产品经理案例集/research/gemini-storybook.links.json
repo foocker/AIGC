@@ -1,0 +1,918 @@
+[
+  {
+    "text": "Skip to main content",
+    "href": "#main"
+  },
+  {
+    "text": "",
+    "href": "/about/"
+  },
+  {
+    "text": "For Students",
+    "href": "/students/"
+  },
+  {
+    "text": "For Business",
+    "href": "/business/"
+  },
+  {
+    "text": "Gemini Live",
+    "href": "/overview/gemini-live/"
+  },
+  {
+    "text": "Image Generation",
+    "href": "/overview/image-generation/"
+  },
+  {
+    "text": "Video Generation",
+    "href": "/overview/video-generation/"
+  },
+  {
+    "text": "Music Generation",
+    "href": "/overview/music-generation/"
+  },
+  {
+    "text": "Deep Research",
+    "href": "/overview/deep-research/"
+  },
+  {
+    "text": "Personal Intelligence",
+    "href": "/overview/personal-intelligence/"
+  },
+  {
+    "text": "Daily Brief",
+    "href": "/overview/daily-brief/"
+  },
+  {
+    "text": "Canvas",
+    "href": "/overview/canvas/"
+  },
+  {
+    "text": "Gemini in Chrome",
+    "href": "/overview/gemini-in-chrome/"
+  },
+  {
+    "text": "Productivity",
+    "href": "/overview/productivity/"
+  },
+  {
+    "text": "Subscriptions",
+    "href": "/subscriptions/"
+  },
+  {
+    "text": "Gemini for desktop",
+    "href": "/desktop/"
+  },
+  {
+    "text": "Latest News",
+    "href": "/latest-news/"
+  },
+  {
+    "text": "",
+    "href": "https://goo.gle/42kJPU9"
+  },
+  {
+    "text": "",
+    "href": "https://www.tiktok.com/@googlegemini"
+  },
+  {
+    "text": "",
+    "href": "https://discord.gg/gemini"
+  },
+  {
+    "text": "",
+    "href": "https://goo.gle/4nuJRBb"
+  },
+  {
+    "text": "Try Gemini",
+    "href": "https://gemini.google.com/app/download/mobile?android-min-version=301356232&ios-min-version=322.0&is_sa=1&campaign_id=gemini_overview_page&utm_source=gemini&utm_medium=web&utm_campaign=gemini_overview_page&pt=9008&mt=8&ct=gemini_overview_page"
+  },
+  {
+    "text": "Start your story",
+    "href": "https://gemini.google.com/storybook"
+  },
+  {
+    "text": "Gemini Live",
+    "href": "/overview/gemini-live/"
+  },
+  {
+    "text": "Image Generation",
+    "href": "/overview/image-generation/"
+  },
+  {
+    "text": "Video Generation",
+    "href": "/overview/video-generation/"
+  },
+  {
+    "text": "Music Generation",
+    "href": "/overview/music-generation/"
+  },
+  {
+    "text": "Deep Research",
+    "href": "/overview/deep-research/"
+  },
+  {
+    "text": "Personal Intelligence",
+    "href": "/overview/personal-intelligence/"
+  },
+  {
+    "text": "Daily Brief",
+    "href": "/overview/daily-brief/"
+  },
+  {
+    "text": "Canvas",
+    "href": "/overview/canvas/"
+  },
+  {
+    "text": "Gemini in Chrome",
+    "href": "/overview/gemini-in-chrome/"
+  },
+  {
+    "text": "Storybook",
+    "href": "/overview/storybook/"
+  },
+  {
+    "text": "Apps",
+    "href": "/overview/apps/"
+  },
+  {
+    "text": "Productivity",
+    "href": "/overview/productivity/"
+  },
+  {
+    "text": "Long Context",
+    "href": "/overview/long-context/"
+  },
+  {
+    "text": "Students",
+    "href": "/students/"
+  },
+  {
+    "text": "Import your memory",
+    "href": "/import-memory/"
+  },
+  {
+    "text": "Overview",
+    "href": "/overview/"
+  },
+  {
+    "text": "Our Approach",
+    "href": "/our-approach/"
+  },
+  {
+    "text": "Policy Guidelines",
+    "href": "/policy-guidelines/"
+  },
+  {
+    "text": "Latest News",
+    "href": "/latest-news/"
+  },
+  {
+    "text": "Subscriptions",
+    "href": "/subscriptions/"
+  },
+  {
+    "text": "Release Notes",
+    "href": "/release-notes/"
+  },
+  {
+    "text": "Gemini for desktop",
+    "href": "/desktop/"
+  },
+  {
+    "text": "YouTube",
+    "href": "https://www.youtube.com/@googledeepmind"
+  },
+  {
+    "text": "X",
+    "href": "https://goo.gle/4nuJRBb"
+  },
+  {
+    "text": "Instagram",
+    "href": "https://goo.gle/42kJPU9"
+  },
+  {
+    "text": "GitHub",
+    "href": "https://github.com/google-deepmind"
+  },
+  {
+    "text": "Discord",
+    "href": "https://discord.gg/gemini"
+  },
+  {
+    "text": "",
+    "href": "https://www.google.com"
+  },
+  {
+    "text": "Privacy",
+    "href": "https://policies.google.com/privacy"
+  },
+  {
+    "text": "Gemini Apps Privacy Hub",
+    "href": "https://support.google.com/gemini/answer/13594961"
+  },
+  {
+    "text": "Terms",
+    "href": "https://policies.google.com/terms"
+  },
+  {
+    "text": "United States English",
+    "href": "/us/overview/storybook/?hl=en"
+  },
+  {
+    "text": "Antigua & Barbuda English",
+    "href": "/ag/overview/storybook/?hl=en"
+  },
+  {
+    "text": "Argentina español",
+    "href": "/ar/overview/storybook/?hl=es-419"
+  },
+  {
+    "text": "Aruba English",
+    "href": "/aw/overview/storybook/?hl=en"
+  },
+  {
+    "text": "Bermuda English",
+    "href": "/bm/overview/storybook/?hl=en"
+  },
+  {
+    "text": "Bolivia español",
+    "href": "/bo/overview/storybook/?hl=es-419"
+  },
+  {
+    "text": "Brasil português",
+    "href": "/br/overview/storybook/?hl=pt-BR"
+  },
+  {
+    "text": "Bahamas English",
+    "href": "/bs/overview/storybook/?hl=en"
+  },
+  {
+    "text": "Belize English",
+    "href": "/bz/overview/storybook/?hl=en"
+  },
+  {
+    "text": "Canada English",
+    "href": "/ca/overview/storybook/?hl=en-CA"
+  },
+  {
+    "text": "Canada français",
+    "href": "/ca/overview/storybook/?hl=fr-CA"
+  },
+  {
+    "text": "Chile español",
+    "href": "/cl/overview/storybook/?hl=es-419"
+  },
+  {
+    "text": "Colombia español",
+    "href": "/co/overview/storybook/?hl=es-419"
+  },
+  {
+    "text": "Costa Rica español",
+    "href": "/cr/overview/storybook/?hl=es-419"
+  },
+  {
+    "text": "República Dominicana español",
+    "href": "/do/overview/storybook/?hl=es-419"
+  },
+  {
+    "text": "Ecuador español",
+    "href": "/ec/overview/storybook/?hl=es-419"
+  },
+  {
+    "text": "Greenland English",
+    "href": "/gl/overview/storybook/?hl=en"
+  },
+  {
+    "text": "Guadeloupe English",
+    "href": "/gp/overview/storybook/?hl=en"
+  },
+  {
+    "text": "Guatemala español",
+    "href": "/gt/overview/storybook/?hl=es-419"
+  },
+  {
+    "text": "Honduras español",
+    "href": "/hn/overview/storybook/?hl=es-419"
+  },
+  {
+    "text": "Haiti English",
+    "href": "/ht/overview/storybook/?hl=en"
+  },
+  {
+    "text": "Jamaica English",
+    "href": "/jm/overview/storybook/?hl=en"
+  },
+  {
+    "text": "Cayman Islands English",
+    "href": "/ky/overview/storybook/?hl=en"
+  },
+  {
+    "text": "Martinique English",
+    "href": "/mq/overview/storybook/?hl=en"
+  },
+  {
+    "text": "México español",
+    "href": "/mx/overview/storybook/?hl=es-419"
+  },
+  {
+    "text": "Nicaragua español",
+    "href": "/ni/overview/storybook/?hl=es-419"
+  },
+  {
+    "text": "Panamá español",
+    "href": "/pa/overview/storybook/?hl=es-419"
+  },
+  {
+    "text": "Perú español",
+    "href": "/pe/overview/storybook/?hl=es-419"
+  },
+  {
+    "text": "Puerto Rico español",
+    "href": "/pr/overview/storybook/?hl=es-419"
+  },
+  {
+    "text": "Paraguay español",
+    "href": "/py/overview/storybook/?hl=es-419"
+  },
+  {
+    "text": "El Salvador español",
+    "href": "/sv/overview/storybook/?hl=es-419"
+  },
+  {
+    "text": "Trinidad & Tobago English",
+    "href": "/tt/overview/storybook/?hl=en"
+  },
+  {
+    "text": "Uruguay español",
+    "href": "/uy/overview/storybook/?hl=es-419"
+  },
+  {
+    "text": "Venezuela español",
+    "href": "/ve/overview/storybook/?hl=es-419"
+  },
+  {
+    "text": "British Virgin Islands English",
+    "href": "/vg/overview/storybook/?hl=en"
+  },
+  {
+    "text": "U.S. Virgin Islands English",
+    "href": "/vi/overview/storybook/?hl=en"
+  },
+  {
+    "text": "الإمارات العربية المتحدة العربية",
+    "href": "/ae/overview/storybook/?hl=ar"
+  },
+  {
+    "text": "Armenia English",
+    "href": "/am/overview/storybook/?hl=en"
+  },
+  {
+    "text": "American Samoa English",
+    "href": "/as/overview/storybook/?hl=en"
+  },
+  {
+    "text": "Australia English",
+    "href": "/au/overview/storybook/?hl=en-AU"
+  },
+  {
+    "text": "Azerbaijan English",
+    "href": "/az/overview/storybook/?hl=en"
+  },
+  {
+    "text": "বাংলাদেশ বাংলা",
+    "href": "/bd/overview/storybook/?hl=bn"
+  },
+  {
+    "text": "البحرين العربية",
+    "href": "/bh/overview/storybook/?hl=ar"
+  },
+  {
+    "text": "Fiji English",
+    "href": "/fj/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Micronesia English",
+    "href": "/fm/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Georgia English",
+    "href": "/ge/overview/storybook/?hl=en"
+  },
+  {
+    "text": "Guam English",
+    "href": "/gu/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Indonesia Indonesia",
+    "href": "/id/overview/storybook/?hl=id"
+  },
+  {
+    "text": "ישראל עברית",
+    "href": "/il/overview/storybook/?hl=he"
+  },
+  {
+    "text": "India English",
+    "href": "/in/overview/storybook/?hl=en-IN"
+  },
+  {
+    "text": "ભારત ગુજરાતી",
+    "href": "/in/overview/storybook/?hl=gu"
+  },
+  {
+    "text": "भारत हिन्दी",
+    "href": "/in/overview/storybook/?hl=hi"
+  },
+  {
+    "text": "ಭಾರತ ಕನ್ನಡ",
+    "href": "/in/overview/storybook/?hl=kn"
+  },
+  {
+    "text": "ഇന്ത്യ മലയാളം",
+    "href": "/in/overview/storybook/?hl=ml"
+  },
+  {
+    "text": "भारत मराठी",
+    "href": "/in/overview/storybook/?hl=mr"
+  },
+  {
+    "text": "இந்தியா தமிழ்",
+    "href": "/in/overview/storybook/?hl=ta"
+  },
+  {
+    "text": "భారతదేశం తెలుగు",
+    "href": "/in/overview/storybook/?hl=te"
+  },
+  {
+    "text": "العراق العربية",
+    "href": "/iq/overview/storybook/?hl=ar"
+  },
+  {
+    "text": "الأردن العربية",
+    "href": "/jo/overview/storybook/?hl=ar"
+  },
+  {
+    "text": "日本 日本語",
+    "href": "/jp/overview/storybook/?hl=ja"
+  },
+  {
+    "text": "Kyrgyzstan English",
+    "href": "/kg/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Cambodia English",
+    "href": "/kh/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "대한민국 한국어",
+    "href": "/kr/overview/storybook/?hl=ko"
+  },
+  {
+    "text": "الكويت العربية",
+    "href": "/kw/overview/storybook/?hl=ar"
+  },
+  {
+    "text": "Kazakhstan English",
+    "href": "/kz/overview/storybook/?hl=en"
+  },
+  {
+    "text": "Laos English",
+    "href": "/la/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "لبنان العربية",
+    "href": "/lb/overview/storybook/?hl=ar"
+  },
+  {
+    "text": "Sri Lanka English",
+    "href": "/lk/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Marshall Islands English",
+    "href": "/mh/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Myanmar (Burma) English",
+    "href": "/mm/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Northern Mariana Islands English",
+    "href": "/mp/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Maldives English",
+    "href": "/mv/overview/storybook/?hl=en"
+  },
+  {
+    "text": "Malaysia English",
+    "href": "/my/overview/storybook/?hl=en"
+  },
+  {
+    "text": "Nepal English",
+    "href": "/np/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "New Zealand English",
+    "href": "/nz/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "عُمان العربية",
+    "href": "/om/overview/storybook/?hl=ar"
+  },
+  {
+    "text": "French Polynesia English",
+    "href": "/pf/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Papua New Guinea English",
+    "href": "/pg/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Philippines English",
+    "href": "/ph/overview/storybook/?hl=en"
+  },
+  {
+    "text": "پاکستان اردو",
+    "href": "/pk/overview/storybook/?hl=ur"
+  },
+  {
+    "text": "Palau English",
+    "href": "/pw/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "قطر العربية",
+    "href": "/qa/overview/storybook/?hl=ar"
+  },
+  {
+    "text": "المملكة العربية السعودية العربية",
+    "href": "/sa/overview/storybook/?hl=ar"
+  },
+  {
+    "text": "Singapore English",
+    "href": "/sg/overview/storybook/?hl=en"
+  },
+  {
+    "text": "ไทย ไทย",
+    "href": "/th/overview/storybook/?hl=th"
+  },
+  {
+    "text": "Tajikistan English",
+    "href": "/tj/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Turkmenistan English",
+    "href": "/tm/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Tonga English",
+    "href": "/to/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Türkiye Türkçe",
+    "href": "/tr/overview/storybook/?hl=tr"
+  },
+  {
+    "text": "台灣 中文",
+    "href": "/tw/overview/storybook/?hl=zh-TW"
+  },
+  {
+    "text": "Uzbekistan English",
+    "href": "/uz/overview/storybook/?hl=en"
+  },
+  {
+    "text": "Việt Nam Tiếng Việt",
+    "href": "/vn/overview/storybook/?hl=vi"
+  },
+  {
+    "text": "اليمن العربية",
+    "href": "/ye/overview/storybook/?hl=ar"
+  },
+  {
+    "text": "Albania English",
+    "href": "/al/overview/storybook/?hl=en"
+  },
+  {
+    "text": "Angola English",
+    "href": "/ao/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Österreich Deutsch",
+    "href": "/at/overview/storybook/?hl=de"
+  },
+  {
+    "text": "Bosnia & Herzegovina English",
+    "href": "/ba/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "België Nederlands",
+    "href": "/be/overview/storybook/?hl=nl"
+  },
+  {
+    "text": "Belgique français",
+    "href": "/be/overview/storybook/?hl=fr"
+  },
+  {
+    "text": "Burkina Faso English",
+    "href": "/bf/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "България български",
+    "href": "/bg/overview/storybook/?hl=bg"
+  },
+  {
+    "text": "Benin English",
+    "href": "/bj/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Botswana English",
+    "href": "/bw/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Schweiz Deutsch",
+    "href": "/ch/overview/storybook/?hl=de"
+  },
+  {
+    "text": "Suisse français",
+    "href": "/ch/overview/storybook/?hl=fr"
+  },
+  {
+    "text": "Svizzera italiano",
+    "href": "/ch/overview/storybook/?hl=it"
+  },
+  {
+    "text": "Switzerland English",
+    "href": "/ch/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Côte d’Ivoire English",
+    "href": "/ci/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Cameroon English",
+    "href": "/cm/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Cape Verde English",
+    "href": "/cv/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Cyprus English",
+    "href": "/cy/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Česko čeština",
+    "href": "/cz/overview/storybook/?hl=cs"
+  },
+  {
+    "text": "Deutschland Deutsch",
+    "href": "/de/overview/storybook/?hl=de"
+  },
+  {
+    "text": "Danmark dansk",
+    "href": "/dk/overview/storybook/?hl=da"
+  },
+  {
+    "text": "الجزائر العربية",
+    "href": "/dz/overview/storybook/?hl=ar"
+  },
+  {
+    "text": "Eesti eesti",
+    "href": "/ee/overview/storybook/?hl=et"
+  },
+  {
+    "text": "مصر العربية",
+    "href": "/eg/overview/storybook/?hl=ar"
+  },
+  {
+    "text": "España español",
+    "href": "/es/overview/storybook/?hl=es"
+  },
+  {
+    "text": "Suomi suomi",
+    "href": "/fi/overview/storybook/?hl=fi"
+  },
+  {
+    "text": "Finland svenska",
+    "href": "/fi/overview/storybook/?hl=sv"
+  },
+  {
+    "text": "Faroe Islands English",
+    "href": "/fo/overview/storybook/?hl=en"
+  },
+  {
+    "text": "France français",
+    "href": "/fr/overview/storybook/?hl=fr"
+  },
+  {
+    "text": "Gabon English",
+    "href": "/ga/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "United Kingdom English",
+    "href": "/gb/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Ghana English",
+    "href": "/gh/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Gibraltar English",
+    "href": "/gi/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Ελλάδα Ελληνικά",
+    "href": "/gr/overview/storybook/?hl=el"
+  },
+  {
+    "text": "Guinea-Bissau English",
+    "href": "/gw/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Hrvatska hrvatski",
+    "href": "/hr/overview/storybook/?hl=hr"
+  },
+  {
+    "text": "Magyarország magyar",
+    "href": "/hu/overview/storybook/?hl=hu"
+  },
+  {
+    "text": "Ireland English",
+    "href": "/ie/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Iceland English",
+    "href": "/is/overview/storybook/?hl=en"
+  },
+  {
+    "text": "Italia italiano",
+    "href": "/it/overview/storybook/?hl=it"
+  },
+  {
+    "text": "Kenya English",
+    "href": "/ke/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Kenya Kiswahili",
+    "href": "/ke/overview/storybook/?hl=sw"
+  },
+  {
+    "text": "Liechtenstein Deutsch",
+    "href": "/li/overview/storybook/?hl=de"
+  },
+  {
+    "text": "Lietuva lietuvių",
+    "href": "/lt/overview/storybook/?hl=lt"
+  },
+  {
+    "text": "Luxembourg français",
+    "href": "/lu/overview/storybook/?hl=fr"
+  },
+  {
+    "text": "Luxemburg Deutsch",
+    "href": "/lu/overview/storybook/?hl=de"
+  },
+  {
+    "text": "Latvija latviešu",
+    "href": "/lv/overview/storybook/?hl=lv"
+  },
+  {
+    "text": "المغرب العربية",
+    "href": "/ma/overview/storybook/?hl=ar"
+  },
+  {
+    "text": "Monaco français",
+    "href": "/mc/overview/storybook/?hl=fr"
+  },
+  {
+    "text": "Moldova English",
+    "href": "/md/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "North Macedonia English",
+    "href": "/mk/overview/storybook/?hl=en"
+  },
+  {
+    "text": "Mali français",
+    "href": "/ml/overview/storybook/?hl=fr"
+  },
+  {
+    "text": "Malta English",
+    "href": "/mt/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Mauritius English",
+    "href": "/mu/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Mozambique English",
+    "href": "/mz/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Namibia English",
+    "href": "/na/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Niger English",
+    "href": "/ne/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Nigeria English",
+    "href": "/ng/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Nederland Nederlands",
+    "href": "/nl/overview/storybook/?hl=nl"
+  },
+  {
+    "text": "Norge norsk",
+    "href": "/no/overview/storybook/?hl=no"
+  },
+  {
+    "text": "Polska polski",
+    "href": "/pl/overview/storybook/?hl=pl"
+  },
+  {
+    "text": "Portugal português",
+    "href": "/pt/overview/storybook/?hl=pt-PT"
+  },
+  {
+    "text": "Réunion English",
+    "href": "/re/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "România română",
+    "href": "/ro/overview/storybook/?hl=ro"
+  },
+  {
+    "text": "Србија српски",
+    "href": "/rs/overview/storybook/?hl=sr"
+  },
+  {
+    "text": "Rwanda English",
+    "href": "/rw/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Seychelles English",
+    "href": "/sc/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Sverige svenska",
+    "href": "/se/overview/storybook/?hl=sv"
+  },
+  {
+    "text": "Slovenija slovenščina",
+    "href": "/si/overview/storybook/?hl=sl"
+  },
+  {
+    "text": "Slovensko slovenčina",
+    "href": "/sk/overview/storybook/?hl=sk"
+  },
+  {
+    "text": "Sierra Leone English",
+    "href": "/sl/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "San Marino English",
+    "href": "/sm/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Senegal English",
+    "href": "/sn/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Togo English",
+    "href": "/tg/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "تونس العربية",
+    "href": "/tn/overview/storybook/?hl=ar"
+  },
+  {
+    "text": "Tanzania English",
+    "href": "/tz/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Україна українська",
+    "href": "/ua/overview/storybook/?hl=uk"
+  },
+  {
+    "text": "Uganda English",
+    "href": "/ug/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Mayotte English",
+    "href": "/yt/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "South Africa English",
+    "href": "/za/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Zambia English",
+    "href": "/zm/overview/storybook/?hl=en-GB"
+  },
+  {
+    "text": "Zimbabwe English",
+    "href": "/zw/overview/storybook/?hl=en-GB"
+  }
+]

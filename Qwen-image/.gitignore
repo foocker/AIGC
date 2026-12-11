@@ -1,0 +1,50 @@
+# Upstream checkouts are restored with code/sync_upstream.py.
+# Do not commit them as embedded repositories or duplicate their Git history.
+/Qwen-Image-2.1/
+/code/upstream/
+
+# JavaScript dependencies, build output and generated source/PDF mirrors.
+node_modules/
+/web/dist/
+/web/.astro/
+/web/.vite/
+/web/public/files/
+/web/public/source-files.json
+/web/test-results/
+/web/playwright-report/
+/web/blob-report/
+
+# Local runtimes, caches and experiment output.
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+/models/
+/weights/
+/datasets/
+/runs/
+/outputs/
+*.safetensors
+*.gguf
+*.ckpt
+*.pt
+*.pth
+*.onnx
+
+# Local credentials and settings; example files stay versioned.
+.env
+.env.*
+!.env.example
+!.env.sample
+*.local
+*.log
+.DS_Store
+Thumbs.db
+
+# Deliberately keep original research Markdown, PDFs, source manifests,
+# public/favicon.svg, package-lock.json and upstream.lock.json.

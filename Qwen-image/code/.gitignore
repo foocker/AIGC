@@ -1,0 +1,6 @@
+/upstream/
+/.venv*/
+/runs/
+/weights/
+/datasets/
+__pycache__/

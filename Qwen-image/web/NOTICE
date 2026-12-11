@@ -1,0 +1,6 @@
+This reader adapts UI styles, reader interactions, icons and layout concepts from
+tools/ai-agent-book-readable/web in this workspace (Apache-2.0), whose Markdown
+adapter credits bojieli/ai-agent-book. See LICENSE for the Apache-2.0 license.
+
+Qwen, third-party model cards and upstream source snapshots retain their own
+copyrights and licenses. The reader's license does not relicense those materials.

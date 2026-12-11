@@ -1,0 +1,734 @@
+[
+  {
+    "text": "Try app",
+    "href": "https://apps.apple.com/app/runway-ai-video-photo-maker/id1665024375"
+  },
+  {
+    "text": "Try app",
+    "href": "https://play.google.com/store/apps/details?id=com.runwayml.prod"
+  },
+  {
+    "text": "",
+    "href": "/"
+  },
+  {
+    "text": "Creative",
+    "href": "/product"
+  },
+  {
+    "text": "Dev",
+    "href": "https://dev.runwayml.com/"
+  },
+  {
+    "text": "Robotics",
+    "href": "/product/robotics"
+  },
+  {
+    "text": "Research",
+    "href": "/research"
+  },
+  {
+    "text": "Resources",
+    "href": "/resources"
+  },
+  {
+    "text": "Enterprise",
+    "href": "/enterprise"
+  },
+  {
+    "text": "Pricing",
+    "href": "/pricing"
+  },
+  {
+    "text": "Overview One creative workspace",
+    "href": "/product"
+  },
+  {
+    "text": "Agent Your 24/7 creative agent",
+    "href": "/product/agent"
+  },
+  {
+    "text": "Runway Ads New Performance marketing engine",
+    "href": "/product/ads"
+  },
+  {
+    "text": "App Studio New ↗ Build your own creative apps",
+    "href": "https://runway.com/app-studio"
+  },
+  {
+    "text": "Pricing Try today, cancel anytime",
+    "href": "/pricing"
+  },
+  {
+    "text": "iOS app ↗",
+    "href": "https://apps.apple.com/us/app/runwayml/id1665024375"
+  },
+  {
+    "text": "Android app ↗",
+    "href": "https://play.google.com/store/apps/details?id=com.runwayml.prod"
+  },
+  {
+    "text": "ChatGPT plugin Create from ChatGPT",
+    "href": "/mcp/chatgpt"
+  },
+  {
+    "text": "MCP Connect Runway to your agents",
+    "href": "/mcp"
+  },
+  {
+    "text": "Plugins Runway in your creative tools",
+    "href": "/plugins"
+  },
+  {
+    "text": "Text to video Generate video from a prompt",
+    "href": "/product/ai-video-generator"
+  },
+  {
+    "text": "Text to image Generate any image from a prompt",
+    "href": "/product/ai-image-generator"
+  },
+  {
+    "text": "Image to video Bring any image to life",
+    "href": "/product/ai-video-generator"
+  },
+  {
+    "text": "Expand images Extend beyond the frame",
+    "href": "/product/ai-photo-editor"
+  },
+  {
+    "text": "Edit with natural language Change any shot by describing it",
+    "href": "/product/aleph-2"
+  },
+  {
+    "text": "Product reshoot Restage any product photo",
+    "href": "/apps/reshoot-product"
+  },
+  {
+    "text": "Convert to HDR Grade SDR video into true HDR",
+    "href": "/product/ruby"
+  },
+  {
+    "text": "Localize content Adapt content for any language",
+    "href": "/product/use-cases"
+  },
+  {
+    "text": "Upscale video Sharpen and enhance footage",
+    "href": "/apps/upscale-video"
+  },
+  {
+    "text": "Create slides Turn ideas into finished decks",
+    "href": "/product"
+  },
+  {
+    "text": "Explore ↗ Models, Model Router, Recipes and Workflows",
+    "href": "https://dev.runwayml.com/"
+  },
+  {
+    "text": "Models ↗ Runway's frontier models plus the best from other labs",
+    "href": "https://dev.runwayml.com/models"
+  },
+  {
+    "text": "Model licensing License our model weights to fine-tune and self-host",
+    "href": "/model-licensing"
+  },
+  {
+    "text": "Pricing Usage-based",
+    "href": "/pricing?tab=dev"
+  },
+  {
+    "text": "Model Router ↗ The right model for each request, by rules you set",
+    "href": "https://docs.dev.runwayml.com/model-routers/"
+  },
+  {
+    "text": "Workflows Chain models and tasks into your own endpoint",
+    "href": "/workflows"
+  },
+  {
+    "text": "Recipes ↗ Pre-built endpoints for production-ready assets",
+    "href": "https://dev.runwayml.com/recipes/product_ad"
+  },
+  {
+    "text": "Characters Custom-voiced characters, ready for live interaction",
+    "href": "/product/characters"
+  },
+  {
+    "text": "Documentation ↗",
+    "href": "https://docs.dev.runwayml.com/"
+  },
+  {
+    "text": "Praxis-1 Open-weight frontier world action model",
+    "href": "/product/praxis"
+  },
+  {
+    "text": "Overview",
+    "href": "/product/praxis"
+  },
+  {
+    "text": "Announcement",
+    "href": "/news/company-news/praxis-1-is-now-available"
+  },
+  {
+    "text": "Technical blog",
+    "href": "/research/praxis-1-video-pretraining-to-robot-control"
+  },
+  {
+    "text": "Research News",
+    "href": "/news/research"
+  },
+  {
+    "text": "Publications",
+    "href": "/research/publications"
+  },
+  {
+    "text": "RNA Sessions",
+    "href": "/research/rna-sessions"
+  },
+  {
+    "text": "Optimization",
+    "href": "/optimization"
+  },
+  {
+    "text": "Gen-4.5 Video generation",
+    "href": "/research/introducing-runway-gen-4.5"
+  },
+  {
+    "text": "Aleph 2.0 Video modification",
+    "href": "/product/aleph-2"
+  },
+  {
+    "text": "Ruby SDR-to-HDR color grading",
+    "href": "/product/ruby"
+  },
+  {
+    "text": "Act-Two Motion capture",
+    "href": "/research/introducing-act-one"
+  },
+  {
+    "text": "Solaris Realtime interactive interfaces",
+    "href": "/news/research/introducing-solaris"
+  },
+  {
+    "text": "Characters Realtime video agents",
+    "href": "/product/characters"
+  },
+  {
+    "text": "Robotics Toolkit for robot learning",
+    "href": "/product/robotics"
+  },
+  {
+    "text": "World Simulation Interactive worlds",
+    "href": "/research/introducing-gwm-worlds-2"
+  },
+  {
+    "text": "Academy ↗",
+    "href": "https://academy.runwayml.com/"
+  },
+  {
+    "text": "Help Center ↗",
+    "href": "https://help.runwayml.com/hc/en-us"
+  },
+  {
+    "text": "Ways to Use Runway ↗",
+    "href": "https://academy.runwayml.com/ways-to-use-runway"
+  },
+  {
+    "text": "News",
+    "href": "/news"
+  },
+  {
+    "text": "Changelog",
+    "href": "/changelog"
+  },
+  {
+    "text": "AI Festival ↗",
+    "href": "https://aif.runwayml.com/"
+  },
+  {
+    "text": "AI Summit ↗",
+    "href": "https://summit.runwayml.com/"
+  },
+  {
+    "text": "About Us",
+    "href": "/about"
+  },
+  {
+    "text": "Careers",
+    "href": "/careers"
+  },
+  {
+    "text": "Safety",
+    "href": "/safety"
+  },
+  {
+    "text": "Verify Content Credentials",
+    "href": "/safety/verify"
+  },
+  {
+    "text": "Runway Creative",
+    "href": "/product"
+  },
+  {
+    "text": "Runway Ads",
+    "href": "/product/ads"
+  },
+  {
+    "text": "App Studio",
+    "href": "/product/app-studio"
+  },
+  {
+    "text": "Runway Dev ↗",
+    "href": "https://dev.runwayml.com/"
+  },
+  {
+    "text": "Runway MCP",
+    "href": "/mcp"
+  },
+  {
+    "text": "Media and entertainment",
+    "href": "/solutions/industry/media-entertainment"
+  },
+  {
+    "text": "Marketing and advertising",
+    "href": "/solutions/industry/marketing-advertising"
+  },
+  {
+    "text": "Product and design",
+    "href": "/solutions/industry/product-design"
+  },
+  {
+    "text": "Gaming and interactive",
+    "href": "/solutions/industry/gaming-interactive"
+  },
+  {
+    "text": "Professional services",
+    "href": "/solutions/industry/professional-services"
+  },
+  {
+    "text": "Ideation and concepting",
+    "href": "/solutions/use-cases/ideation-concepting"
+  },
+  {
+    "text": "Content creation",
+    "href": "/solutions/use-cases/content-creation"
+  },
+  {
+    "text": "Enhancement and editing",
+    "href": "/solutions/use-cases/enhancement-editing"
+  },
+  {
+    "text": "Marketing and distribution",
+    "href": "/solutions/use-cases/marketing-distribution"
+  },
+  {
+    "text": "Security and Admin",
+    "href": "/data-security"
+  },
+  {
+    "text": "Model licensing",
+    "href": "/model-licensing"
+  },
+  {
+    "text": "Services and support ↗",
+    "href": "https://academy.runwayml.com/"
+  },
+  {
+    "text": "Customer stories",
+    "href": "/news/customers"
+  },
+  {
+    "text": "News and partnerships",
+    "href": "/news"
+  },
+  {
+    "text": "Enterprise Sales",
+    "href": "/enterprise-contact"
+  },
+  {
+    "text": "Login",
+    "href": "https://app.runwayml.com/login"
+  },
+  {
+    "text": "Try Runway",
+    "href": "https://app.runwayml.com"
+  },
+  {
+    "text": "See terms",
+    "href": "/code-terms/enterprise-bonus-terms"
+  },
+  {
+    "text": "See terms",
+    "href": "/code-terms/enterprise-bonus-terms"
+  },
+  {
+    "text": "Contact sales",
+    "href": "/enterprise-contact?utm_source=runway&utm_medium=homepagebanner&utm_campaign=twomonthsentfree"
+  },
+  {
+    "text": "News",
+    "href": "/news"
+  },
+  {
+    "text": "Company News",
+    "href": "/news/company-news"
+  },
+  {
+    "text": "What You Can Build",
+    "href": "#what-you-can-build"
+  },
+  {
+    "text": "What Early Access Customers Are Building",
+    "href": "#what-early-access-customers-are-building"
+  },
+  {
+    "text": "Turn Your Best Workflow Into an App",
+    "href": "#turn-your-best-workflow-into-an-app"
+  },
+  {
+    "text": "Build Without Writing Code",
+    "href": "#build-without-writing-code"
+  },
+  {
+    "text": "Built on Your Brand Kits, Workflows and Assets",
+    "href": "#built-on-your-brand-kits-workflows-and-assets"
+  },
+  {
+    "text": "Share With Your Team or Anyone on Runway",
+    "href": "#share-with-your-team-or-anyone-on-runway"
+  },
+  {
+    "text": "Controls for Enterprise",
+    "href": "#controls-for-enterprise"
+  },
+  {
+    "text": "Try it Today",
+    "href": "#try-it-today"
+  },
+  {
+    "text": "What You Can Build",
+    "href": "#what-you-can-build"
+  },
+  {
+    "text": "What Early Access Customers Are Building",
+    "href": "#what-early-access-customers-are-building"
+  },
+  {
+    "text": "Turn Your Best Workflow Into an App",
+    "href": "#turn-your-best-workflow-into-an-app"
+  },
+  {
+    "text": "Build Without Writing Code",
+    "href": "#build-without-writing-code"
+  },
+  {
+    "text": "Built on Your Brand Kits, Workflows and Assets",
+    "href": "#built-on-your-brand-kits-workflows-and-assets"
+  },
+  {
+    "text": "Share With Your Team or Anyone on Runway",
+    "href": "#share-with-your-team-or-anyone-on-runway"
+  },
+  {
+    "text": "Controls for Enterprise",
+    "href": "#controls-for-enterprise"
+  },
+  {
+    "text": "Try it Today",
+    "href": "#try-it-today"
+  },
+  {
+    "text": "Build your first app today",
+    "href": "https://app.runwayml.com/app-studio"
+  },
+  {
+    "text": "Company News Introducing Runway Ads",
+    "href": "/news/company-news/introducing-runway-ads"
+  },
+  {
+    "text": "Company News Runway Joins Claude Marketplace",
+    "href": "/news/company-news/runway-claude-marketplace"
+  },
+  {
+    "text": "Company News Runway Joins the OpenAI Marketplace",
+    "href": "/news/company-news/runway-openai-marketplace"
+  },
+  {
+    "text": "Overview",
+    "href": "/product"
+  },
+  {
+    "text": "Agent",
+    "href": "/product/agent"
+  },
+  {
+    "text": "Android app ↗",
+    "href": "https://play.google.com/store/apps/details?id=com.runwayml.prod"
+  },
+  {
+    "text": "iOS app ↗",
+    "href": "https://apps.apple.com/us/app/runwayml/id1665024375"
+  },
+  {
+    "text": "ChatGPT Plugin",
+    "href": "/mcp/chatgpt"
+  },
+  {
+    "text": "MCP",
+    "href": "/mcp"
+  },
+  {
+    "text": "Use Cases",
+    "href": "/use-cases"
+  },
+  {
+    "text": "Pricing",
+    "href": "/pricing"
+  },
+  {
+    "text": "Team Plan",
+    "href": "/team-plan"
+  },
+  {
+    "text": "Login",
+    "href": "https://app.runwayml.com/login"
+  },
+  {
+    "text": "Platform ↗",
+    "href": "https://dev.runwayml.com/"
+  },
+  {
+    "text": "Models ↗",
+    "href": "https://dev.runwayml.com/models"
+  },
+  {
+    "text": "Model Router ↗",
+    "href": "https://docs.dev.runwayml.com/model-routers/"
+  },
+  {
+    "text": "Workflows",
+    "href": "/workflows"
+  },
+  {
+    "text": "Recipes ↗",
+    "href": "https://dev.runwayml.com/recipes/product_ad"
+  },
+  {
+    "text": "Characters",
+    "href": "/product/characters"
+  },
+  {
+    "text": "Documentation ↗",
+    "href": "https://docs.dev.runwayml.com/"
+  },
+  {
+    "text": "Pricing",
+    "href": "/pricing?tab=dev"
+  },
+  {
+    "text": "Overview",
+    "href": "/product/robotics"
+  },
+  {
+    "text": "Get Access",
+    "href": "/product/robotics/contact"
+  },
+  {
+    "text": "Praxis-1",
+    "href": "/product/praxis"
+  },
+  {
+    "text": "Overview",
+    "href": "/enterprise"
+  },
+  {
+    "text": "Data Security",
+    "href": "/data-security"
+  },
+  {
+    "text": "Customer Stories",
+    "href": "/news/customers"
+  },
+  {
+    "text": "For Education",
+    "href": "/educators"
+  },
+  {
+    "text": "Contact Sales",
+    "href": "/enterprise-contact"
+  },
+  {
+    "text": "Research Hub",
+    "href": "/research"
+  },
+  {
+    "text": "Research News",
+    "href": "/news/research"
+  },
+  {
+    "text": "Publications",
+    "href": "/research/publications"
+  },
+  {
+    "text": "Gen-4.5",
+    "href": "/research/introducing-runway-gen-4.5"
+  },
+  {
+    "text": "Aleph 2.0",
+    "href": "/product/aleph-2"
+  },
+  {
+    "text": "Ruby",
+    "href": "/product/ruby"
+  },
+  {
+    "text": "Act-Two",
+    "href": "/research/introducing-act-one"
+  },
+  {
+    "text": "Solaris",
+    "href": "/news/research/introducing-solaris"
+  },
+  {
+    "text": "Robotics",
+    "href": "/product/robotics"
+  },
+  {
+    "text": "World Simulation",
+    "href": "/research/introducing-gwm-worlds-2"
+  },
+  {
+    "text": "Academy ↗",
+    "href": "https://academy.runwayml.com/"
+  },
+  {
+    "text": "Help Center ↗",
+    "href": "https://help.runwayml.com/hc/en-us"
+  },
+  {
+    "text": "Articles",
+    "href": "/articles"
+  },
+  {
+    "text": "News",
+    "href": "/news"
+  },
+  {
+    "text": "Changelog",
+    "href": "/changelog"
+  },
+  {
+    "text": "Meetups ↗",
+    "href": "https://academy.runwayml.com/meetups"
+  },
+  {
+    "text": "AI Video Generator",
+    "href": "https://runway.com/product/ai-video-generator"
+  },
+  {
+    "text": "AI Video Editor",
+    "href": "https://runway.com/product/ai-video-editor"
+  },
+  {
+    "text": "AI Image Generator",
+    "href": "https://runway.com/product/ai-image-generator"
+  },
+  {
+    "text": "Compare",
+    "href": "https://runway.com/compare"
+  },
+  {
+    "text": "AI Festival ↗",
+    "href": "https://aif.runwayml.com/"
+  },
+  {
+    "text": "AI Summit 2026 ↗",
+    "href": "https://summit.runwayml.com/"
+  },
+  {
+    "text": "Gen:48",
+    "href": "https://gen48.runwayml.com/"
+  },
+  {
+    "text": "Studios",
+    "href": "/studios"
+  },
+  {
+    "text": "Creative Partners Program",
+    "href": "/creative-partners-program"
+  },
+  {
+    "text": "Runway Builders",
+    "href": "/product/builders"
+  },
+  {
+    "text": "Runway Rewards",
+    "href": "/rewards"
+  },
+  {
+    "text": "Talent Network ↗",
+    "href": "https://talent.runwayml.com/"
+  },
+  {
+    "text": "About Us",
+    "href": "/about"
+  },
+  {
+    "text": "Careers",
+    "href": "/careers"
+  },
+  {
+    "text": "Safety",
+    "href": "/safety"
+  },
+  {
+    "text": "Verify Content Credentials",
+    "href": "/safety/verify"
+  },
+  {
+    "text": "Brand Guidelines",
+    "href": "/brand-guidelines"
+  },
+  {
+    "text": "Press",
+    "href": "mailto:press@runwayml.com"
+  },
+  {
+    "text": "Partnerships",
+    "href": "mailto:partnerships@runwayml.com"
+  },
+  {
+    "text": "Terms of Use",
+    "href": "/terms-of-use"
+  },
+  {
+    "text": "Privacy Policy",
+    "href": "/privacy-policy"
+  },
+  {
+    "text": "California Notices",
+    "href": "/privacy-policy#residents-of-california"
+  },
+  {
+    "text": "Code of Conduct",
+    "href": "/coc"
+  },
+  {
+    "text": "System Status",
+    "href": "https://status.runwayml.com/"
+  },
+  {
+    "text": "",
+    "href": "https://twitter.com/runwayml"
+  },
+  {
+    "text": "",
+    "href": "https://instagram.com/runwayapp"
+  },
+  {
+    "text": "",
+    "href": "https://youtube.com/runwayml"
+  },
+  {
+    "text": "",
+    "href": "http://discord.gg/invite/runwayml"
+  }
+]

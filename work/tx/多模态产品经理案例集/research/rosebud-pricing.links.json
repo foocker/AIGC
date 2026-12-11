@@ -1,0 +1,310 @@
+[
+  {
+    "text": "Rosebud AI",
+    "href": "/"
+  },
+  {
+    "text": "CREATE",
+    "href": "/"
+  },
+  {
+    "text": "PLAY",
+    "href": "/play"
+  },
+  {
+    "text": "PRICING",
+    "href": "/pricing"
+  },
+  {
+    "text": "Rosebud Game Creator",
+    "href": "/ai-game-creator"
+  },
+  {
+    "text": "Chat with AI Characters",
+    "href": "/chat-with-ai-characters"
+  },
+  {
+    "text": "AI Character Creator",
+    "href": "/ai-character-creator"
+  },
+  {
+    "text": "Interactive Story Maker",
+    "href": "https://lab.rosebud.ai/create-interactive-story-ai"
+  },
+  {
+    "text": "Rosebud for Educators",
+    "href": "/education"
+  },
+  {
+    "text": "AI 3D Website Builder",
+    "href": "/ai-website-builder-three-js-editor"
+  },
+  {
+    "text": "Free Game Hosting",
+    "href": "/developers/agent-publishing"
+  },
+  {
+    "text": "X Playables",
+    "href": "/x-playables"
+  },
+  {
+    "text": "Playable Ads",
+    "href": "/playable-ads"
+  },
+  {
+    "text": "All AI Game Assets",
+    "href": "/ai-game-assets"
+  },
+  {
+    "text": "2D Asset Generator",
+    "href": "/2d-assets"
+  },
+  {
+    "text": "Sprite Sheet Generator",
+    "href": "/sprite-animations"
+  },
+  {
+    "text": "3D Model Generator",
+    "href": "/3d-models"
+  },
+  {
+    "text": "Skybox Generator",
+    "href": "/skyboxes"
+  },
+  {
+    "text": "AI Video Generator",
+    "href": "/ai-video-generator"
+  },
+  {
+    "text": "Assets for Coding Agents",
+    "href": "/docs/guides/make-assets"
+  },
+  {
+    "text": "3D Game Maker",
+    "href": "/3d-game-maker"
+  },
+  {
+    "text": "Vibe Coding Tool",
+    "href": "/vibe-coding-tool"
+  },
+  {
+    "text": "Visual Novel Maker",
+    "href": "https://lab.rosebud.ai/ai-visual-novel-maker"
+  },
+  {
+    "text": "RPG Maker",
+    "href": "/rpg-maker-games"
+  },
+  {
+    "text": "Free Online Game Maker",
+    "href": "/online-game-maker"
+  },
+  {
+    "text": "Rosebud AI Tutorial",
+    "href": "/tutorial"
+  },
+  {
+    "text": "All Blog Posts",
+    "href": "https://lab.rosebud.ai/blog"
+  },
+  {
+    "text": "Engineering",
+    "href": "/engineering"
+  },
+  {
+    "text": "About Rosebud",
+    "href": "/company"
+  },
+  {
+    "text": "Pricing",
+    "href": "/pricing"
+  },
+  {
+    "text": "Jobs",
+    "href": "/jobs"
+  },
+  {
+    "text": "Terms of Service",
+    "href": "/terms-of-service"
+  },
+  {
+    "text": "Privacy Policy",
+    "href": "/privacy-policy"
+  },
+  {
+    "text": "Code of Ethics",
+    "href": "/code-of-ethics"
+  },
+  {
+    "text": "Report Abuse",
+    "href": "/report-abuse"
+  },
+  {
+    "text": "X/Twitter",
+    "href": "https://x.com/Rosebud_AI"
+  },
+  {
+    "text": "Discord",
+    "href": "https://discord.com/invite/rosebud-ai"
+  },
+  {
+    "text": "Reddit",
+    "href": "https://www.reddit.com/r/RosebudAI/"
+  },
+  {
+    "text": "YouTube",
+    "href": "https://www.youtube.com/@rosebud-ai"
+  },
+  {
+    "text": "Email",
+    "href": "mailto:support@rosebud.ai"
+  },
+  {
+    "text": "Rosebud Game Creator",
+    "href": "/ai-game-creator"
+  },
+  {
+    "text": "Chat with AI Characters",
+    "href": "/chat-with-ai-characters"
+  },
+  {
+    "text": "AI Character Creator",
+    "href": "/ai-character-creator"
+  },
+  {
+    "text": "Interactive Story Maker",
+    "href": "https://lab.rosebud.ai/create-interactive-story-ai"
+  },
+  {
+    "text": "Rosebud for Educators",
+    "href": "/education"
+  },
+  {
+    "text": "AI 3D Website Builder",
+    "href": "/ai-website-builder-three-js-editor"
+  },
+  {
+    "text": "Free Game Hosting",
+    "href": "/developers/agent-publishing"
+  },
+  {
+    "text": "X Playables",
+    "href": "/x-playables"
+  },
+  {
+    "text": "Playable Ads",
+    "href": "/playable-ads"
+  },
+  {
+    "text": "All AI Game Assets",
+    "href": "/ai-game-assets"
+  },
+  {
+    "text": "2D Asset Generator",
+    "href": "/2d-assets"
+  },
+  {
+    "text": "Sprite Sheet Generator",
+    "href": "/sprite-animations"
+  },
+  {
+    "text": "3D Model Generator",
+    "href": "/3d-models"
+  },
+  {
+    "text": "Skybox Generator",
+    "href": "/skyboxes"
+  },
+  {
+    "text": "AI Video Generator",
+    "href": "/ai-video-generator"
+  },
+  {
+    "text": "Assets for Coding Agents",
+    "href": "/docs/guides/make-assets"
+  },
+  {
+    "text": "3D Game Maker",
+    "href": "/3d-game-maker"
+  },
+  {
+    "text": "Vibe Coding Tool",
+    "href": "/vibe-coding-tool"
+  },
+  {
+    "text": "Visual Novel Maker",
+    "href": "https://lab.rosebud.ai/ai-visual-novel-maker"
+  },
+  {
+    "text": "RPG Maker",
+    "href": "/rpg-maker-games"
+  },
+  {
+    "text": "Free Online Game Maker",
+    "href": "/online-game-maker"
+  },
+  {
+    "text": "Rosebud AI Tutorial",
+    "href": "/tutorial"
+  },
+  {
+    "text": "All Blog Posts",
+    "href": "https://lab.rosebud.ai/blog"
+  },
+  {
+    "text": "Engineering",
+    "href": "/engineering"
+  },
+  {
+    "text": "About Rosebud",
+    "href": "/company"
+  },
+  {
+    "text": "Pricing",
+    "href": "/pricing"
+  },
+  {
+    "text": "Jobs",
+    "href": "/jobs"
+  },
+  {
+    "text": "Terms of Service",
+    "href": "/terms-of-service"
+  },
+  {
+    "text": "Privacy Policy",
+    "href": "/privacy-policy"
+  },
+  {
+    "text": "Code of Ethics",
+    "href": "/code-of-ethics"
+  },
+  {
+    "text": "Report Abuse",
+    "href": "/report-abuse"
+  },
+  {
+    "text": "X/Twitter",
+    "href": "https://x.com/Rosebud_AI"
+  },
+  {
+    "text": "Discord",
+    "href": "https://discord.com/invite/rosebud-ai"
+  },
+  {
+    "text": "Reddit",
+    "href": "https://www.reddit.com/r/RosebudAI/"
+  },
+  {
+    "text": "YouTube",
+    "href": "https://www.youtube.com/@rosebud-ai"
+  },
+  {
+    "text": "Email",
+    "href": "mailto:support@rosebud.ai"
+  },
+  {
+    "text": "Start free",
+    "href": "/"
+  }
+]

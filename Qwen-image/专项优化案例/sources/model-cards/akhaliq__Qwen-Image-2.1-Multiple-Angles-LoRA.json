@@ -1,0 +1,1104 @@
+{
+  "_id": "6ac570fb3e5371d47f865bab",
+  "id": "akhaliq/Qwen-Image-2.1-Multiple-Angles-LoRA",
+  "private": false,
+  "pipeline_tag": "image-to-image",
+  "library_name": "diffusers",
+  "tags": [
+    "diffusers",
+    "qwen-image-2.1",
+    "lora",
+    "camera-control",
+    "multiple-angles",
+    "image-editing",
+    "multi-view",
+    "dome-objaverse",
+    "image-to-image",
+    "base_model:Qwen/Qwen-Image-2.1",
+    "base_model:adapter:Qwen/Qwen-Image-2.1",
+    "license:apache-2.0",
+    "region:us"
+  ],
+  "downloads": 4609,
+  "likes": 120,
+  "modelId": "akhaliq/Qwen-Image-2.1-Multiple-Angles-LoRA",
+  "author": "akhaliq",
+  "sha": "175b29b6eb41307473eebc363fca8fc198216b60",
+  "lastModified": "2026-10-13T16:29:45.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "apache-2.0",
+    "base_model": "Qwen/Qwen-Image-2.1",
+    "tags": [
+      "qwen-image-2.1",
+      "lora",
+      "camera-control",
+      "multiple-angles",
+      "image-editing",
+      "multi-view",
+      "dome-objaverse"
+    ],
+    "library_name": "diffusers",
+    "pipeline_tag": "image-to-image"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "benchmarks/bench_montage.jpg"
+    },
+    {
+      "rfilename": "benchmarks/bench_results.json"
+    },
+    {
+      "rfilename": "benchmarks/checkpoint_curve/manifest.json"
+    },
+    {
+      "rfilename": "benchmarks/checkpoint_curve/sheet_cat.jpg"
+    },
+    {
+      "rfilename": "benchmarks/checkpoint_curve/sheet_strip0.jpg"
+    },
+    {
+      "rfilename": "benchmarks/checkpoint_curve/sheet_strip1.jpg"
+    },
+    {
+      "rfilename": "benchmarks/orbit_candidates_seedA.jpg"
+    },
+    {
+      "rfilename": "benchmarks/orbit_candidates_seedB.jpg"
+    },
+    {
+      "rfilename": "benchmarks/orbit_dog_candidates_seedA.jpg"
+    },
+    {
+      "rfilename": "benchmarks/orbit_dog_candidates_seedB.jpg"
+    },
+    {
+      "rfilename": "benchmarks/v2_curve/sheet_cat.jpg"
+    },
+    {
+      "rfilename": "benchmarks/v2_curve/sheet_strip0.jpg"
+    },
+    {
+      "rfilename": "benchmarks/v2_curve/sheet_strip1.jpg"
+    },
+    {
+      "rfilename": "benchmarks/v2_verify/character_sheet.jpg"
+    },
+    {
+      "rfilename": "checkpoints/ab_qwen21_angles_ab_base_qwen21_angles_ab_base.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/angles_full_qwen21_multiple_angles_v1_qwen21_multiple_angles_v1.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/angles_full_qwen21_multiple_angles_v1_qwen21_multiple_angles_v1_000000250.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/angles_full_qwen21_multiple_angles_v1_qwen21_multiple_angles_v1_000000500.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/angles_full_qwen21_multiple_angles_v1_qwen21_multiple_angles_v1_000000750.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/angles_full_qwen21_multiple_angles_v1_qwen21_multiple_angles_v1_000001000.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/angles_full_qwen21_multiple_angles_v1_qwen21_multiple_angles_v1_000001250.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/angles_full_qwen21_multiple_angles_v1_qwen21_multiple_angles_v1_000001500.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/angles_full_qwen21_multiple_angles_v1_qwen21_multiple_angles_v1_000001750.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/angles_full_qwen21_multiple_angles_v1_qwen21_multiple_angles_v1_000002000.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/angles_full_qwen21_multiple_angles_v1_qwen21_multiple_angles_v1_000002250.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/angles_smoke_qwen21_multiple_angles_smoke_qwen21_multiple_angles_smoke.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/base_real_qwen21_angles_base_real_qwen21_angles_base_real.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/bench_base_qwen21_angles_bench_base_qwen21_angles_bench_base.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/bench_base_qwen21_multiple_angles_v1_qwen21_multiple_angles_v1.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/bench_base_qwen21_multiple_angles_v1_qwen21_multiple_angles_v1_000001000.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/bench_lora_qwen21_multiple_angles_v1_qwen21_multiple_angles_v1.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/bench_lora_qwen21_multiple_angles_v1_qwen21_multiple_angles_v1_000001000.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/orbit_cat_qwen21_multiple_angles_v1_qwen21_multiple_angles_v1.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/orbit_cat_qwen21_multiple_angles_v1_qwen21_multiple_angles_v1_000001000.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/orbit_dog_qwen21_multiple_angles_v1_qwen21_multiple_angles_v1.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/orbit_dog_qwen21_multiple_angles_v1_qwen21_multiple_angles_v1_000001000.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/realphotos2_qwen21_multiple_angles_v1_qwen21_multiple_angles_v1.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/realphotos2_qwen21_multiple_angles_v1_qwen21_multiple_angles_v1_000001000.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/realphotos_qwen21_multiple_angles_v1_qwen21_multiple_angles_v1.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/realphotos_qwen21_multiple_angles_v1_qwen21_multiple_angles_v1_000001000.safetensors"
+    },
+    {
+      "rfilename": "checkpoints_v2/angles_v2_full_qwen21_multiple_angles_v2_qwen21_multiple_angles_v2.safetensors"
+    },
+    {
+      "rfilename": "checkpoints_v2/angles_v2_full_qwen21_multiple_angles_v2_qwen21_multiple_angles_v2_000000250.safetensors"
+    },
+    {
+      "rfilename": "checkpoints_v2/angles_v2_full_qwen21_multiple_angles_v2_qwen21_multiple_angles_v2_000000500.safetensors"
+    },
+    {
+      "rfilename": "checkpoints_v2/angles_v2_full_qwen21_multiple_angles_v2_qwen21_multiple_angles_v2_000000750.safetensors"
+    },
+    {
+      "rfilename": "checkpoints_v2/angles_v2_full_qwen21_multiple_angles_v2_qwen21_multiple_angles_v2_000001000.safetensors"
+    },
+    {
+      "rfilename": "checkpoints_v2/angles_v2_full_qwen21_multiple_angles_v2_qwen21_multiple_angles_v2_000001250.safetensors"
+    },
+    {
+      "rfilename": "checkpoints_v2/angles_v2_full_qwen21_multiple_angles_v2_qwen21_multiple_angles_v2_000001500.safetensors"
+    },
+    {
+      "rfilename": "checkpoints_v2/angles_v2_full_qwen21_multiple_angles_v2_qwen21_multiple_angles_v2_000001750.safetensors"
+    },
+    {
+      "rfilename": "checkpoints_v2/angles_v2_full_qwen21_multiple_angles_v2_qwen21_multiple_angles_v2_000002000.safetensors"
+    },
+    {
+      "rfilename": "checkpoints_v2/angles_v2_full_qwen21_multiple_angles_v2_qwen21_multiple_angles_v2_000002250.safetensors"
+    },
+    {
+      "rfilename": "checkpoints_v2/angles_v2_smoke_qwen21_multiple_angles_v2_smoke_qwen21_multiple_angles_v2_smoke.safetensors"
+    },
+    {
+      "rfilename": "examples/cat_compare.gif"
+    },
+    {
+      "rfilename": "examples/cat_input.jpg"
+    },
+    {
+      "rfilename": "examples/dog_compare.gif"
+    },
+    {
+      "rfilename": "examples/example_1.jpg"
+    },
+    {
+      "rfilename": "examples/example_2.jpg"
+    },
+    {
+      "rfilename": "examples/example_3.jpg"
+    },
+    {
+      "rfilename": "examples/example_4.jpg"
+    },
+    {
+      "rfilename": "examples/orbit_cat.gif"
+    },
+    {
+      "rfilename": "examples/orbit_cat_v2.gif"
+    },
+    {
+      "rfilename": "examples/orbit_dog.gif"
+    },
+    {
+      "rfilename": "examples/orbit_dog_v2.gif"
+    },
+    {
+      "rfilename": "examples/orbit_strip_v2.jpg"
+    },
+    {
+      "rfilename": "examples/real_0.jpg"
+    },
+    {
+      "rfilename": "examples/real_1.jpg"
+    },
+    {
+      "rfilename": "examples/real_2.jpg"
+    },
+    {
+      "rfilename": "examples/real_3.jpg"
+    },
+    {
+      "rfilename": "examples/real_4.jpg"
+    },
+    {
+      "rfilename": "examples/real_5.jpg"
+    },
+    {
+      "rfilename": "multiple_angles_step1000.safetensors"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_ab_base/samples/1791340248385__000000000_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_ab_base/samples/1791340259715__000000000_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_ab_base/samples/1791340271091__000000000_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_ab_base/samples/1791340282455__000000000_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_ab_base/samples/1791340293876__000000000_4.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_ab_base/samples/1791340305238__000000000_5.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_ab_base/samples/1791340316611__000000000_6.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_ab_base/samples/1791340327965__000000000_7.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_ab_base/samples/1791340349931__000000001_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_ab_base/samples/1791340361285__000000001_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_ab_base/samples/1791340372730__000000001_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_ab_base/samples/1791340384128__000000001_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_ab_base/samples/1791340395544__000000001_4.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_ab_base/samples/1791340406978__000000001_5.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_ab_base/samples/1791340418393__000000001_6.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_ab_base/samples/1791340429763__000000001_7.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_base_real/samples/1791349202509__000000000_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_base_real/samples/1791349213957__000000000_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_base_real/samples/1791349225390__000000000_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_base_real/samples/1791349236730__000000000_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_base_real/samples/1791349258564__000000001_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_base_real/samples/1791349270059__000000001_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_base_real/samples/1791349281717__000000001_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_base_real/samples/1791349293191__000000001_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791352744276__000000001_104.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791352755738__000000001_105.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791352767188__000000001_106.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791352778623__000000001_107.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791352790082__000000001_108.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791352801518__000000001_109.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791352812978__000000001_110.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791352824436__000000001_111.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791352835882__000000001_112.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791352847339__000000001_113.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791352858795__000000001_114.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791352870242__000000001_115.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791352881693__000000001_116.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791352893153__000000001_117.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791352904600__000000001_118.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791352916040__000000001_119.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791352927493__000000001_120.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791352938968__000000001_121.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791352950455__000000001_122.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791352961931__000000001_123.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791352973386__000000001_124.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791352984833__000000001_125.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791352996284__000000001_126.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791353007725__000000001_127.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791353019183__000000001_128.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791353030658__000000001_129.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791353042147__000000001_130.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791353053776__000000001_131.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791353065272__000000001_132.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791353076735__000000001_133.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791353088192__000000001_134.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791353099665__000000001_135.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791353111151__000000001_136.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791353122672__000000001_137.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791353134143__000000001_138.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791353145568__000000001_139.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791353157000__000000001_140.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791353168416__000000001_141.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791353179887__000000001_142.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_angles_bench_base/samples/1791353191368__000000001_143.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_smoke/samples/1791330024617__000000000_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_smoke/samples/1791330037913__000000000_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_smoke/samples/1791330051188__000000000_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_smoke/samples/1791330245278__000000250_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_smoke/samples/1791330258607__000000250_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_smoke/samples/1791330272015__000000250_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791333622275__000000250_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791333633761__000000250_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791333645231__000000250_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791333656689__000000250_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791334037603__000000500_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791334049044__000000500_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791334060500__000000500_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791334071966__000000500_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791334452739__000000750_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791334464161__000000750_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791334475609__000000750_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791334487034__000000750_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791334868434__000001000_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791334879881__000001000_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791334891339__000001000_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791334902778__000001000_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791335284935__000001250_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791335296364__000001250_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791335307797__000001250_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791335319230__000001250_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791335699829__000001500_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791335711353__000001500_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791335722890__000001500_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791335734362__000001500_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791336119628__000001750_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791336131024__000001750_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791336142431__000001750_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791336153892__000001750_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791336534709__000002000_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791336546092__000002000_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791336557514__000002000_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791336568901__000002000_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791336952044__000002250_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791336963506__000002250_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791336974964__000002250_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791336986428__000002250_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791337368131__000002500_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791337379579__000002500_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791337391071__000002500_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791337402522__000002500_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791340663707__000001000_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791340675206__000001000_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791340686675__000001000_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791340698031__000001000_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791340709455__000001000_4.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791340720784__000001000_5.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349376250__000001000_104.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349387731__000001000_105.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349399181__000001000_106.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349410647__000001000_107.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349422097__000001000_108.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349433553__000001000_109.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349445056__000001000_110.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349456538__000001000_111.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349468024__000001000_112.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349479495__000001000_113.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349490970__000001000_114.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349502397__000001000_115.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349513838__000001000_116.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349525309__000001000_117.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349536818__000001000_118.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349548285__000001000_119.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349559752__000001000_120.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349571251__000001000_121.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349582717__000001000_122.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349594203__000001000_123.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349605667__000001000_124.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349617147__000001000_125.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349628605__000001000_126.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349640075__000001000_127.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349651563__000001000_128.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349663039__000001000_129.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349674489__000001000_130.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349685942__000001000_131.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349697404__000001000_132.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349708868__000001000_133.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349720337__000001000_134.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349731871__000001000_135.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349743445__000001000_136.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349755026__000001000_137.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349766512__000001000_138.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349777984__000001000_139.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349789455__000001000_140.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349800940__000001000_141.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349812395__000001000_142.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791349823865__000001000_143.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791350527357__000001000_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791350538881__000001000_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791350550354__000001000_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791350561769__000001000_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791350573223__000001000_4.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791350584656__000001000_5.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791350596027__000001000_6.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791350607455__000001000_7.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791350619284__000001000_8.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791350630659__000001000_9.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791350642020__000001000_10.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791350653411__000001000_11.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791351634628__000001000_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791351646087__000001000_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791351657546__000001000_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791351669025__000001000_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791351680500__000001000_4.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791351691948__000001000_5.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791351703398__000001000_6.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791351714829__000001000_7.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791351726223__000001000_8.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791351737618__000001000_9.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791351749070__000001000_10.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791351760454__000001000_11.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791351771849__000001000_12.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791351783337__000001000_13.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791351794837__000001000_14.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791351806224__000001000_15.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791351817613__000001000_16.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791351829020__000001000_17.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791351840463__000001000_18.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791351851946__000001000_19.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791351863454__000001000_20.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791351874875__000001000_21.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791351886288__000001000_22.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791351897723__000001000_23.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791352367294__000001000_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791352378961__000001000_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791352390565__000001000_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791352402177__000001000_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791352413787__000001000_4.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791352425357__000001000_5.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791352436967__000001000_6.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791352448581__000001000_7.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791352460250__000001000_8.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791352471806__000001000_9.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791352483451__000001000_10.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791352495043__000001000_11.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791352506628__000001000_12.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791352518184__000001000_13.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791352529771__000001000_14.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791352541420__000001000_15.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791352552996__000001000_16.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791352564559__000001000_17.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791352576140__000001000_18.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791352587736__000001000_19.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791352599333__000001000_20.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791352610917__000001000_21.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791352622510__000001000_22.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v1/samples/1791352634147__000001000_23.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791362399897__000000250_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791362412010__000000250_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791362424135__000000250_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791362436262__000000250_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791362603411__000000500_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791362615544__000000500_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791362627655__000000500_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791362639778__000000500_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791362805126__000000750_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791362817243__000000750_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791362829363__000000750_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791362841468__000000750_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791363007075__000001000_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791363019235__000001000_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791363031365__000001000_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791363043490__000001000_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791363209041__000001250_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791363221209__000001250_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791363233348__000001250_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791363245486__000001250_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791363410618__000001500_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791363422748__000001500_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791363434872__000001500_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791363446965__000001500_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791363611746__000001750_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791363623853__000001750_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791363635964__000001750_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791363648080__000001750_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791363813037__000002000_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791363825154__000002000_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791363837270__000002000_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791363849398__000002000_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791364014430__000002250_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791364026511__000002250_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791364038598__000002250_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791364050681__000002250_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791364214536__000002500_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791364226630__000002500_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791364238744__000002500_2.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2/samples/1791364250868__000002500_3.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2_smoke/samples/1791357659547__000000000_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2_smoke/samples/1791357671519__000000000_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2_smoke/samples/1791357849535__000000250_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2_smoke/samples/1791357861533__000000250_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2_smoke/samples/1791357946154__000000000_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2_smoke/samples/1791357958162__000000000_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2_smoke/samples/1791358135814__000000250_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2_smoke/samples/1791358147839__000000250_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2_smoke/samples/1791358642140__000000000_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2_smoke/samples/1791358654234__000000000_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2_smoke/samples/1791358836407__000000250_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2_smoke/samples/1791358848475__000000250_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2_smoke/samples/1791359292303__000000000_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2_smoke/samples/1791359304380__000000000_1.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2_smoke/samples/1791359483186__000000250_0.jpg"
+    },
+    {
+      "rfilename": "samples/qwen21_multiple_angles_v2_smoke/samples/1791359495264__000000250_1.jpg"
+    }
+  ],
+  "spaces": [
+    "amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "Yarl23/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "hugging-apps/qwen-image-2-1-multiple-angles-lora",
+    "DirtMud/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "M3st3rJ4k3l/qwen-image-2.1-multi-Loras",
+    "akhaliq/qwen21-multiple-angles-workflow",
+    "Ahmedweer/qwen-image-2.1-multi-Loras",
+    "Rastafar/qwen-image-2.1-multi-Loras",
+    "sherwin217/Face-Swap-MOSS-Image-Edit-Outpaint-Detail-Enhancer",
+    "ctb6970/Private-media-editing-qwen",
+    "Bruxaa/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "userdemox/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "Whitechopper/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "userkyw/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "Bndcilds/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "rabbit1000/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "miguelitohuevofrito/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "BaldurRobofreund/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "vinan0001/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer"
+  ],
+  "createdAt": "2026-10-06T22:06:51.000Z",
+  "usedStorage": 7515269946
+}

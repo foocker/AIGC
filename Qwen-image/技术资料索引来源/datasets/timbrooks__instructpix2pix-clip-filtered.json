@@ -1,0 +1,863 @@
+{
+  "_id": "63f8cff90dff883328e1482d",
+  "id": "timbrooks/instructpix2pix-clip-filtered",
+  "author": "timbrooks",
+  "sha": "aa665b890915f7a42f8615bee868a9f3447e178f",
+  "lastModified": "2023-03-02T11:19:16.000Z",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "tags": [
+    "language:en",
+    "size_categories:100K<n<1M",
+    "format:parquet",
+    "modality:image",
+    "modality:text",
+    "library:datasets",
+    "library:dask",
+    "library:polars",
+    "library:mlcroissant",
+    "arxiv:2211.09800",
+    "region:us"
+  ],
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for InstructPix2Pix CLIP-filtered\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Summary\n\t\n\nThe dataset can be used to train models to follow edit instructions. Edit instructions\nare available in the edit_prompt. original_image can be used with the edit_prompt and\nedited_image denotes the image after applying the edit_prompt on the original_image. \nRefer to the GitHub repository to know more about\nhow this dataset can be used to train a model that can follow instructions.… See the full description on the dataset page: https://huggingface.co/datasets/timbrooks/instructpix2pix-clip-filtered.",
+  "downloads": 3835,
+  "likes": 48,
+  "cardData": {
+    "dataset_info": {
+      "features": [
+        {
+          "name": "original_prompt",
+          "dtype": "string"
+        },
+        {
+          "name": "original_image",
+          "dtype": "image"
+        },
+        {
+          "name": "edit_prompt",
+          "dtype": "string"
+        },
+        {
+          "name": "edited_prompt",
+          "dtype": "string"
+        },
+        {
+          "name": "edited_image",
+          "dtype": "image"
+        }
+      ],
+      "splits": [
+        {
+          "name": "train",
+          "num_bytes": 130930966429.88,
+          "num_examples": 313010
+        }
+      ],
+      "download_size": 63067247926,
+      "dataset_size": 130930966429.88
+    },
+    "language": [
+      "en"
+    ],
+    "size_categories": [
+      "100K<n<1M"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "data/train-00000-of-00262-57cebf95b4a9170c.parquet"
+    },
+    {
+      "rfilename": "data/train-00001-of-00262-b4c37264e7cef478.parquet"
+    },
+    {
+      "rfilename": "data/train-00002-of-00262-b42012f7e4ae416f.parquet"
+    },
+    {
+      "rfilename": "data/train-00003-of-00262-beec1ad73590fbca.parquet"
+    },
+    {
+      "rfilename": "data/train-00004-of-00262-2feebdb2fb92f493.parquet"
+    },
+    {
+      "rfilename": "data/train-00005-of-00262-5ef1a4f4039851b9.parquet"
+    },
+    {
+      "rfilename": "data/train-00006-of-00262-481bca8919ed76bd.parquet"
+    },
+    {
+      "rfilename": "data/train-00007-of-00262-a80af7df1922fce6.parquet"
+    },
+    {
+      "rfilename": "data/train-00008-of-00262-4e5e78b39e2746ac.parquet"
+    },
+    {
+      "rfilename": "data/train-00009-of-00262-5ddcb95d9ecfa62c.parquet"
+    },
+    {
+      "rfilename": "data/train-00010-of-00262-a5462a0d85a736af.parquet"
+    },
+    {
+      "rfilename": "data/train-00011-of-00262-5afa1d2c91146e8e.parquet"
+    },
+    {
+      "rfilename": "data/train-00012-of-00262-7120cebf9eabe5ba.parquet"
+    },
+    {
+      "rfilename": "data/train-00013-of-00262-c1292895a6a9f18c.parquet"
+    },
+    {
+      "rfilename": "data/train-00014-of-00262-54441bd3e6d6dbc2.parquet"
+    },
+    {
+      "rfilename": "data/train-00015-of-00262-a684016a96a3855e.parquet"
+    },
+    {
+      "rfilename": "data/train-00016-of-00262-2658ed9e0c2bd371.parquet"
+    },
+    {
+      "rfilename": "data/train-00017-of-00262-cc48e4e0b504ea02.parquet"
+    },
+    {
+      "rfilename": "data/train-00018-of-00262-2af0784791f45910.parquet"
+    },
+    {
+      "rfilename": "data/train-00019-of-00262-dbb9c716f5acb3d6.parquet"
+    },
+    {
+      "rfilename": "data/train-00020-of-00262-63abfe7a2ae7d5b6.parquet"
+    },
+    {
+      "rfilename": "data/train-00021-of-00262-29125cbd3c68e59a.parquet"
+    },
+    {
+      "rfilename": "data/train-00022-of-00262-289e4b8339867f52.parquet"
+    },
+    {
+      "rfilename": "data/train-00023-of-00262-b2c6052c1df8a498.parquet"
+    },
+    {
+      "rfilename": "data/train-00024-of-00262-5173c68fd5f8727e.parquet"
+    },
+    {
+      "rfilename": "data/train-00025-of-00262-04f952fcf7dc96a0.parquet"
+    },
+    {
+      "rfilename": "data/train-00026-of-00262-99aa228747108104.parquet"
+    },
+    {
+      "rfilename": "data/train-00027-of-00262-8020c546052a37f0.parquet"
+    },
+    {
+      "rfilename": "data/train-00028-of-00262-922f2660b218a52d.parquet"
+    },
+    {
+      "rfilename": "data/train-00029-of-00262-fb7b69b4eeb0946c.parquet"
+    },
+    {
+      "rfilename": "data/train-00030-of-00262-322a8e6bf63efc7d.parquet"
+    },
+    {
+      "rfilename": "data/train-00031-of-00262-65cf24eb98cbd131.parquet"
+    },
+    {
+      "rfilename": "data/train-00032-of-00262-54be58d15b0e5ca3.parquet"
+    },
+    {
+      "rfilename": "data/train-00033-of-00262-af2bd45d3f5e3232.parquet"
+    },
+    {
+      "rfilename": "data/train-00034-of-00262-139140ef8c54fef0.parquet"
+    },
+    {
+      "rfilename": "data/train-00035-of-00262-c63a94d613dd783d.parquet"
+    },
+    {
+      "rfilename": "data/train-00036-of-00262-a85573beb0b32828.parquet"
+    },
+    {
+      "rfilename": "data/train-00037-of-00262-d51c69c526c6a12a.parquet"
+    },
+    {
+      "rfilename": "data/train-00038-of-00262-09a2a53c8c379e95.parquet"
+    },
+    {
+      "rfilename": "data/train-00039-of-00262-1ab13c699cfa80ec.parquet"
+    },
+    {
+      "rfilename": "data/train-00040-of-00262-db14e996844567f9.parquet"
+    },
+    {
+      "rfilename": "data/train-00041-of-00262-e11c1916b111f1a7.parquet"
+    },
+    {
+      "rfilename": "data/train-00042-of-00262-2370efa4174bcce5.parquet"
+    },
+    {
+      "rfilename": "data/train-00043-of-00262-17db3335b8d0f1e4.parquet"
+    },
+    {
+      "rfilename": "data/train-00044-of-00262-52fbca195c014c01.parquet"
+    },
+    {
+      "rfilename": "data/train-00045-of-00262-eb78e0f9c64823c9.parquet"
+    },
+    {
+      "rfilename": "data/train-00046-of-00262-ebc8c806934ff482.parquet"
+    },
+    {
+      "rfilename": "data/train-00047-of-00262-419148cef11ede85.parquet"
+    },
+    {
+      "rfilename": "data/train-00048-of-00262-14a9983aa71d1bf0.parquet"
+    },
+    {
+      "rfilename": "data/train-00049-of-00262-3fa5532f81b17aff.parquet"
+    },
+    {
+      "rfilename": "data/train-00050-of-00262-21e0e8c5aac99b25.parquet"
+    },
+    {
+      "rfilename": "data/train-00051-of-00262-acb6b8130bed7c69.parquet"
+    },
+    {
+      "rfilename": "data/train-00052-of-00262-923da9afed97e755.parquet"
+    },
+    {
+      "rfilename": "data/train-00053-of-00262-bb493048cb8ef0e9.parquet"
+    },
+    {
+      "rfilename": "data/train-00054-of-00262-de6b1c31d0fe9042.parquet"
+    },
+    {
+      "rfilename": "data/train-00055-of-00262-4e5fedfc81c02bbe.parquet"
+    },
+    {
+      "rfilename": "data/train-00056-of-00262-d26c52baed82e477.parquet"
+    },
+    {
+      "rfilename": "data/train-00057-of-00262-ecc3dad101a8dbfe.parquet"
+    },
+    {
+      "rfilename": "data/train-00058-of-00262-84dfab45c6182254.parquet"
+    },
+    {
+      "rfilename": "data/train-00059-of-00262-5417562d367f13b5.parquet"
+    },
+    {
+      "rfilename": "data/train-00060-of-00262-e54c1afe5edf0c0b.parquet"
+    },
+    {
+      "rfilename": "data/train-00061-of-00262-2f5700e4814ab2f5.parquet"
+    },
+    {
+      "rfilename": "data/train-00062-of-00262-041677af8dc49450.parquet"
+    },
+    {
+      "rfilename": "data/train-00063-of-00262-b0096e651466517b.parquet"
+    },
+    {
+      "rfilename": "data/train-00064-of-00262-47c64db75e7eb50c.parquet"
+    },
+    {
+      "rfilename": "data/train-00065-of-00262-9c61dafe68b72d2f.parquet"
+    },
+    {
+      "rfilename": "data/train-00066-of-00262-fa397471aaa053f1.parquet"
+    },
+    {
+      "rfilename": "data/train-00067-of-00262-e39928fa3bf0d1ed.parquet"
+    },
+    {
+      "rfilename": "data/train-00068-of-00262-05d46e9483f20aba.parquet"
+    },
+    {
+      "rfilename": "data/train-00069-of-00262-dd6c226669bad6c4.parquet"
+    },
+    {
+      "rfilename": "data/train-00070-of-00262-fae9ce3edabe5aeb.parquet"
+    },
+    {
+      "rfilename": "data/train-00071-of-00262-4167e57af458aa55.parquet"
+    },
+    {
+      "rfilename": "data/train-00072-of-00262-e523c7df7a4e85e3.parquet"
+    },
+    {
+      "rfilename": "data/train-00073-of-00262-b42a0a511bf0aeab.parquet"
+    },
+    {
+      "rfilename": "data/train-00074-of-00262-453ada1439c975ba.parquet"
+    },
+    {
+      "rfilename": "data/train-00075-of-00262-905553099f896ee0.parquet"
+    },
+    {
+      "rfilename": "data/train-00076-of-00262-616f4b1896ddef13.parquet"
+    },
+    {
+      "rfilename": "data/train-00077-of-00262-c27ce9a50b6abbd1.parquet"
+    },
+    {
+      "rfilename": "data/train-00078-of-00262-0a1aa15b3375cf5e.parquet"
+    },
+    {
+      "rfilename": "data/train-00079-of-00262-6d22b471f705cb5d.parquet"
+    },
+    {
+      "rfilename": "data/train-00080-of-00262-697ac76012c162d2.parquet"
+    },
+    {
+      "rfilename": "data/train-00081-of-00262-99e69627e07cad28.parquet"
+    },
+    {
+      "rfilename": "data/train-00082-of-00262-f3436b27274c694b.parquet"
+    },
+    {
+      "rfilename": "data/train-00083-of-00262-18d5f0d6a0c3f161.parquet"
+    },
+    {
+      "rfilename": "data/train-00084-of-00262-88cf7ea4a50b07cf.parquet"
+    },
+    {
+      "rfilename": "data/train-00085-of-00262-f89019e9eb744ede.parquet"
+    },
+    {
+      "rfilename": "data/train-00086-of-00262-1426141d5ea1a680.parquet"
+    },
+    {
+      "rfilename": "data/train-00087-of-00262-9390f2a4a33ee122.parquet"
+    },
+    {
+      "rfilename": "data/train-00088-of-00262-76540558ae4ab8f8.parquet"
+    },
+    {
+      "rfilename": "data/train-00089-of-00262-bec3764f50b554c1.parquet"
+    },
+    {
+      "rfilename": "data/train-00090-of-00262-95f1c03800b5bfaf.parquet"
+    },
+    {
+      "rfilename": "data/train-00091-of-00262-066ef5f5767407ee.parquet"
+    },
+    {
+      "rfilename": "data/train-00092-of-00262-fd2a7ce971dbefd0.parquet"
+    },
+    {
+      "rfilename": "data/train-00093-of-00262-cc6de4b7735f6548.parquet"
+    },
+    {
+      "rfilename": "data/train-00094-of-00262-cd0ff0b062c4eb73.parquet"
+    },
+    {
+      "rfilename": "data/train-00095-of-00262-e55ccba5211ab4be.parquet"
+    },
+    {
+      "rfilename": "data/train-00096-of-00262-1da96e6bb971da9d.parquet"
+    },
+    {
+      "rfilename": "data/train-00097-of-00262-e74bc5acd30efa90.parquet"
+    },
+    {
+      "rfilename": "data/train-00098-of-00262-b4b3e571e99745ba.parquet"
+    },
+    {
+      "rfilename": "data/train-00099-of-00262-7f0ae1e8109ff885.parquet"
+    },
+    {
+      "rfilename": "data/train-00100-of-00262-7850e27a2bb683b6.parquet"
+    },
+    {
+      "rfilename": "data/train-00101-of-00262-c5ea17564a0614d7.parquet"
+    },
+    {
+      "rfilename": "data/train-00102-of-00262-71ffc1592af07ffa.parquet"
+    },
+    {
+      "rfilename": "data/train-00103-of-00262-9e2e195bc5516d3e.parquet"
+    },
+    {
+      "rfilename": "data/train-00104-of-00262-925281be9dea2b6d.parquet"
+    },
+    {
+      "rfilename": "data/train-00105-of-00262-f99977e09acff81e.parquet"
+    },
+    {
+      "rfilename": "data/train-00106-of-00262-b9e0500a6fe83373.parquet"
+    },
+    {
+      "rfilename": "data/train-00107-of-00262-2b4c99237515019b.parquet"
+    },
+    {
+      "rfilename": "data/train-00108-of-00262-da59c6b3d702f86c.parquet"
+    },
+    {
+      "rfilename": "data/train-00109-of-00262-61e2ff9a99cfb6ea.parquet"
+    },
+    {
+      "rfilename": "data/train-00110-of-00262-86f3a61a14cd9b6a.parquet"
+    },
+    {
+      "rfilename": "data/train-00111-of-00262-5c63c4fb8e9cb45f.parquet"
+    },
+    {
+      "rfilename": "data/train-00112-of-00262-593c63720c7553ee.parquet"
+    },
+    {
+      "rfilename": "data/train-00113-of-00262-26393d3a54311aac.parquet"
+    },
+    {
+      "rfilename": "data/train-00114-of-00262-c35ef6cddc45b1e2.parquet"
+    },
+    {
+      "rfilename": "data/train-00115-of-00262-fc04aa9f4d9f321f.parquet"
+    },
+    {
+      "rfilename": "data/train-00116-of-00262-510e0b79dd92d290.parquet"
+    },
+    {
+      "rfilename": "data/train-00117-of-00262-f3089a3627f75c11.parquet"
+    },
+    {
+      "rfilename": "data/train-00118-of-00262-60759b38137df2d4.parquet"
+    },
+    {
+      "rfilename": "data/train-00119-of-00262-ecb2527d7e1df10f.parquet"
+    },
+    {
+      "rfilename": "data/train-00120-of-00262-98e0b41ad292d2b0.parquet"
+    },
+    {
+      "rfilename": "data/train-00121-of-00262-373f1d3388111d8a.parquet"
+    },
+    {
+      "rfilename": "data/train-00122-of-00262-22694e8fce21a03e.parquet"
+    },
+    {
+      "rfilename": "data/train-00123-of-00262-53ee0d860c9bafa4.parquet"
+    },
+    {
+      "rfilename": "data/train-00124-of-00262-033970ad46e012c3.parquet"
+    },
+    {
+      "rfilename": "data/train-00125-of-00262-ec0f28ec57efb0b6.parquet"
+    },
+    {
+      "rfilename": "data/train-00126-of-00262-090a876d0b8fc4bc.parquet"
+    },
+    {
+      "rfilename": "data/train-00127-of-00262-f3ad59f743e161cc.parquet"
+    },
+    {
+      "rfilename": "data/train-00128-of-00262-b5eae431370d14f0.parquet"
+    },
+    {
+      "rfilename": "data/train-00129-of-00262-6ed2039b675fc976.parquet"
+    },
+    {
+      "rfilename": "data/train-00130-of-00262-53190bcf27f6670c.parquet"
+    },
+    {
+      "rfilename": "data/train-00131-of-00262-b08b5e1d1c6cedd7.parquet"
+    },
+    {
+      "rfilename": "data/train-00132-of-00262-9b570fe2b949e3db.parquet"
+    },
+    {
+      "rfilename": "data/train-00133-of-00262-d492410592df7070.parquet"
+    },
+    {
+      "rfilename": "data/train-00134-of-00262-689a69924a6d1906.parquet"
+    },
+    {
+      "rfilename": "data/train-00135-of-00262-ecf7b1e687f41889.parquet"
+    },
+    {
+      "rfilename": "data/train-00136-of-00262-fee5835f7ea0ca69.parquet"
+    },
+    {
+      "rfilename": "data/train-00137-of-00262-e3a98c1840017871.parquet"
+    },
+    {
+      "rfilename": "data/train-00138-of-00262-9f2568b2453d5e50.parquet"
+    },
+    {
+      "rfilename": "data/train-00139-of-00262-ad2993802157effa.parquet"
+    },
+    {
+      "rfilename": "data/train-00140-of-00262-517ba5933ad9fde7.parquet"
+    },
+    {
+      "rfilename": "data/train-00141-of-00262-1233a7a8578a88a1.parquet"
+    },
+    {
+      "rfilename": "data/train-00142-of-00262-8182f768d8f03914.parquet"
+    },
+    {
+      "rfilename": "data/train-00143-of-00262-7c1e1cb62a1d77ef.parquet"
+    },
+    {
+      "rfilename": "data/train-00144-of-00262-e5d69659fcab553e.parquet"
+    },
+    {
+      "rfilename": "data/train-00145-of-00262-69b046fcf58d8710.parquet"
+    },
+    {
+      "rfilename": "data/train-00146-of-00262-b86b18ea92c16b8a.parquet"
+    },
+    {
+      "rfilename": "data/train-00147-of-00262-062460f89576b606.parquet"
+    },
+    {
+      "rfilename": "data/train-00148-of-00262-c5277513edfb45d8.parquet"
+    },
+    {
+      "rfilename": "data/train-00149-of-00262-458d644a52374b05.parquet"
+    },
+    {
+      "rfilename": "data/train-00150-of-00262-62d8bc02e72e1368.parquet"
+    },
+    {
+      "rfilename": "data/train-00151-of-00262-373dab6ca3592815.parquet"
+    },
+    {
+      "rfilename": "data/train-00152-of-00262-286fd8756bf554d1.parquet"
+    },
+    {
+      "rfilename": "data/train-00153-of-00262-1e5574f54c0413da.parquet"
+    },
+    {
+      "rfilename": "data/train-00154-of-00262-80e0debbbcbf97d9.parquet"
+    },
+    {
+      "rfilename": "data/train-00155-of-00262-e1b5a992f6ba4942.parquet"
+    },
+    {
+      "rfilename": "data/train-00156-of-00262-9eef19d797aeb288.parquet"
+    },
+    {
+      "rfilename": "data/train-00157-of-00262-74a34d29a2be980b.parquet"
+    },
+    {
+      "rfilename": "data/train-00158-of-00262-bfa6da375cbfa839.parquet"
+    },
+    {
+      "rfilename": "data/train-00159-of-00262-ef8632932852a4f4.parquet"
+    },
+    {
+      "rfilename": "data/train-00160-of-00262-7a0fc7f92cace438.parquet"
+    },
+    {
+      "rfilename": "data/train-00161-of-00262-6ae736d6974cc218.parquet"
+    },
+    {
+      "rfilename": "data/train-00162-of-00262-ecef0b42617e12f4.parquet"
+    },
+    {
+      "rfilename": "data/train-00163-of-00262-261c4e74ed3140b5.parquet"
+    },
+    {
+      "rfilename": "data/train-00164-of-00262-2bad338d48aad2b9.parquet"
+    },
+    {
+      "rfilename": "data/train-00165-of-00262-0326fb32426f4723.parquet"
+    },
+    {
+      "rfilename": "data/train-00166-of-00262-3ee0ed202ceed14d.parquet"
+    },
+    {
+      "rfilename": "data/train-00167-of-00262-73802d96ee4f23f5.parquet"
+    },
+    {
+      "rfilename": "data/train-00168-of-00262-1a6b5bf217fa6484.parquet"
+    },
+    {
+      "rfilename": "data/train-00169-of-00262-b335f3ff228621c1.parquet"
+    },
+    {
+      "rfilename": "data/train-00170-of-00262-78b5ed114f755c5b.parquet"
+    },
+    {
+      "rfilename": "data/train-00171-of-00262-472745303bc21dcd.parquet"
+    },
+    {
+      "rfilename": "data/train-00172-of-00262-8b2b8fe783335322.parquet"
+    },
+    {
+      "rfilename": "data/train-00173-of-00262-b6505b00342b8d11.parquet"
+    },
+    {
+      "rfilename": "data/train-00174-of-00262-b2163864f319e84e.parquet"
+    },
+    {
+      "rfilename": "data/train-00175-of-00262-b5958b148282132f.parquet"
+    },
+    {
+      "rfilename": "data/train-00176-of-00262-82f083cc2f5c2e15.parquet"
+    },
+    {
+      "rfilename": "data/train-00177-of-00262-9c3b0952b110f6d5.parquet"
+    },
+    {
+      "rfilename": "data/train-00178-of-00262-5ce4adf17dc4594e.parquet"
+    },
+    {
+      "rfilename": "data/train-00179-of-00262-e666e99a5307e7e8.parquet"
+    },
+    {
+      "rfilename": "data/train-00180-of-00262-b3ffdfdcc578290d.parquet"
+    },
+    {
+      "rfilename": "data/train-00181-of-00262-dfe285f291d6b565.parquet"
+    },
+    {
+      "rfilename": "data/train-00182-of-00262-3e99b15dc7d28cea.parquet"
+    },
+    {
+      "rfilename": "data/train-00183-of-00262-930b19126975870e.parquet"
+    },
+    {
+      "rfilename": "data/train-00184-of-00262-4e01ec2c064fb1d4.parquet"
+    },
+    {
+      "rfilename": "data/train-00185-of-00262-2647e3b59eed9706.parquet"
+    },
+    {
+      "rfilename": "data/train-00186-of-00262-24eb73f37b750061.parquet"
+    },
+    {
+      "rfilename": "data/train-00187-of-00262-0603a79fa928dc3c.parquet"
+    },
+    {
+      "rfilename": "data/train-00188-of-00262-76b170e27a01ccfa.parquet"
+    },
+    {
+      "rfilename": "data/train-00189-of-00262-06805f1a262294bd.parquet"
+    },
+    {
+      "rfilename": "data/train-00190-of-00262-8cdaa41f3d897425.parquet"
+    },
+    {
+      "rfilename": "data/train-00191-of-00262-b5002be0742df4ba.parquet"
+    },
+    {
+      "rfilename": "data/train-00192-of-00262-a2de89ad89dd9f38.parquet"
+    },
+    {
+      "rfilename": "data/train-00193-of-00262-b6ef4f1641602cc5.parquet"
+    },
+    {
+      "rfilename": "data/train-00194-of-00262-3343d2e8d29e3899.parquet"
+    },
+    {
+      "rfilename": "data/train-00195-of-00262-3a395569b4c23fa7.parquet"
+    },
+    {
+      "rfilename": "data/train-00196-of-00262-56936db00ab0ed38.parquet"
+    },
+    {
+      "rfilename": "data/train-00197-of-00262-ada4909ac7536317.parquet"
+    },
+    {
+      "rfilename": "data/train-00198-of-00262-bdac6fa9fd0ba1c8.parquet"
+    },
+    {
+      "rfilename": "data/train-00199-of-00262-9d58f620b8388308.parquet"
+    },
+    {
+      "rfilename": "data/train-00200-of-00262-4dd196cc0de8277f.parquet"
+    },
+    {
+      "rfilename": "data/train-00201-of-00262-90c4efd851f9d20a.parquet"
+    },
+    {
+      "rfilename": "data/train-00202-of-00262-0dd3c59cdd7776a7.parquet"
+    },
+    {
+      "rfilename": "data/train-00203-of-00262-4f968cebf27a8ddf.parquet"
+    },
+    {
+      "rfilename": "data/train-00204-of-00262-5228dbcecf7b9fc2.parquet"
+    },
+    {
+      "rfilename": "data/train-00205-of-00262-008c97ac9dbaed30.parquet"
+    },
+    {
+      "rfilename": "data/train-00206-of-00262-b696dfc322a7311f.parquet"
+    },
+    {
+      "rfilename": "data/train-00207-of-00262-e6f3febc4c9df074.parquet"
+    },
+    {
+      "rfilename": "data/train-00208-of-00262-f357688baf6675d5.parquet"
+    },
+    {
+      "rfilename": "data/train-00209-of-00262-8591fec86bf9e5cd.parquet"
+    },
+    {
+      "rfilename": "data/train-00210-of-00262-5e90bfa12a003d45.parquet"
+    },
+    {
+      "rfilename": "data/train-00211-of-00262-1a9d339b5a36061b.parquet"
+    },
+    {
+      "rfilename": "data/train-00212-of-00262-f33b7881722068c6.parquet"
+    },
+    {
+      "rfilename": "data/train-00213-of-00262-bf784fe21fe53850.parquet"
+    },
+    {
+      "rfilename": "data/train-00214-of-00262-db2459e7499d105c.parquet"
+    },
+    {
+      "rfilename": "data/train-00215-of-00262-f1de90c87bcfb837.parquet"
+    },
+    {
+      "rfilename": "data/train-00216-of-00262-415ec7818917fa68.parquet"
+    },
+    {
+      "rfilename": "data/train-00217-of-00262-9b5b8197b514f378.parquet"
+    },
+    {
+      "rfilename": "data/train-00218-of-00262-d9645ff50f6fce5d.parquet"
+    },
+    {
+      "rfilename": "data/train-00219-of-00262-7f104b74e597cdd0.parquet"
+    },
+    {
+      "rfilename": "data/train-00220-of-00262-e998c3cf6d63ba9d.parquet"
+    },
+    {
+      "rfilename": "data/train-00221-of-00262-cbbdb835fed99e60.parquet"
+    },
+    {
+      "rfilename": "data/train-00222-of-00262-63f5b90f9911468c.parquet"
+    },
+    {
+      "rfilename": "data/train-00223-of-00262-ce58182375af85b3.parquet"
+    },
+    {
+      "rfilename": "data/train-00224-of-00262-d38ec0f3d798d2c7.parquet"
+    },
+    {
+      "rfilename": "data/train-00225-of-00262-a8e2f2663c0d1453.parquet"
+    },
+    {
+      "rfilename": "data/train-00226-of-00262-19833dcfb055e3f1.parquet"
+    },
+    {
+      "rfilename": "data/train-00227-of-00262-8d5306edfbf19c98.parquet"
+    },
+    {
+      "rfilename": "data/train-00228-of-00262-085db004d6fe38dd.parquet"
+    },
+    {
+      "rfilename": "data/train-00229-of-00262-b0ca011a672163f1.parquet"
+    },
+    {
+      "rfilename": "data/train-00230-of-00262-3887a4cc0e56b18d.parquet"
+    },
+    {
+      "rfilename": "data/train-00231-of-00262-2529c492d8404d8e.parquet"
+    },
+    {
+      "rfilename": "data/train-00232-of-00262-dd4e5d63a02f4bc8.parquet"
+    },
+    {
+      "rfilename": "data/train-00233-of-00262-dc0459ad4b47afee.parquet"
+    },
+    {
+      "rfilename": "data/train-00234-of-00262-7c8a3abd9c56196b.parquet"
+    },
+    {
+      "rfilename": "data/train-00235-of-00262-2c88cb9774abc7c0.parquet"
+    },
+    {
+      "rfilename": "data/train-00236-of-00262-d05fd467834f8d5b.parquet"
+    },
+    {
+      "rfilename": "data/train-00237-of-00262-6d781d8da43a36a6.parquet"
+    },
+    {
+      "rfilename": "data/train-00238-of-00262-640abf8e3a141f10.parquet"
+    },
+    {
+      "rfilename": "data/train-00239-of-00262-b24f77cc5a2348dc.parquet"
+    },
+    {
+      "rfilename": "data/train-00240-of-00262-9af0f685c3b638c8.parquet"
+    },
+    {
+      "rfilename": "data/train-00241-of-00262-6004ecc68944de6c.parquet"
+    },
+    {
+      "rfilename": "data/train-00242-of-00262-b6cf8018e5d8a7d5.parquet"
+    },
+    {
+      "rfilename": "data/train-00243-of-00262-d47f9652b047a331.parquet"
+    },
+    {
+      "rfilename": "data/train-00244-of-00262-a960fd64570e804e.parquet"
+    },
+    {
+      "rfilename": "data/train-00245-of-00262-ba335758be08729d.parquet"
+    },
+    {
+      "rfilename": "data/train-00246-of-00262-6cb69d102a84015f.parquet"
+    },
+    {
+      "rfilename": "data/train-00247-of-00262-a2dd1a69074549a0.parquet"
+    },
+    {
+      "rfilename": "data/train-00248-of-00262-99e21ddd3b5d7ad5.parquet"
+    },
+    {
+      "rfilename": "data/train-00249-of-00262-945508bc9fe14042.parquet"
+    },
+    {
+      "rfilename": "data/train-00250-of-00262-a9815914fdbd5bd1.parquet"
+    },
+    {
+      "rfilename": "data/train-00251-of-00262-8f8e02d7e30084f4.parquet"
+    },
+    {
+      "rfilename": "data/train-00252-of-00262-ccb85510a7a8118e.parquet"
+    },
+    {
+      "rfilename": "data/train-00253-of-00262-6e4b6f0eb2a5628a.parquet"
+    },
+    {
+      "rfilename": "data/train-00254-of-00262-4783f46886e44625.parquet"
+    },
+    {
+      "rfilename": "data/train-00255-of-00262-3f483a66f6eb93b5.parquet"
+    },
+    {
+      "rfilename": "data/train-00256-of-00262-ca4690f09beb1768.parquet"
+    },
+    {
+      "rfilename": "data/train-00257-of-00262-915632d9b202df0c.parquet"
+    },
+    {
+      "rfilename": "data/train-00258-of-00262-bd30683a71a530de.parquet"
+    },
+    {
+      "rfilename": "data/train-00259-of-00262-fc82adc18af82c76.parquet"
+    },
+    {
+      "rfilename": "data/train-00260-of-00262-a3cb3d887a21fcb0.parquet"
+    },
+    {
+      "rfilename": "data/train-00261-of-00262-f83a5c837b1853c5.parquet"
+    }
+  ],
+  "createdAt": "2023-02-24T14:55:53.000Z",
+  "usedStorage": 142160775520
+}

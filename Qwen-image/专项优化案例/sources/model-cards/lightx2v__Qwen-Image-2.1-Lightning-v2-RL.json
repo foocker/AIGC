@@ -1,0 +1,163 @@
+{
+  "_id": "6ae879e45f5e954e9998406e",
+  "id": "lightx2v/Qwen-Image-2.1-Lightning-v2-RL",
+  "private": false,
+  "pipeline_tag": "text-to-image",
+  "library_name": "diffusers",
+  "tags": [
+    "diffusers",
+    "safetensors",
+    "lightx2v",
+    "qwen-image",
+    "image-generation",
+    "image-editing",
+    "distillation",
+    "reinforcement-learning",
+    "text-to-image",
+    "base_model:Qwen/Qwen-Image-2.1",
+    "base_model:finetune:Qwen/Qwen-Image-2.1",
+    "license:other",
+    "region:us"
+  ],
+  "downloads": 13946,
+  "likes": 49,
+  "modelId": "lightx2v/Qwen-Image-2.1-Lightning-v2-RL",
+  "author": "lightx2v",
+  "sha": "682b2529ffb5ae9ba39ceb81a31ce99e602da2ee",
+  "lastModified": "2026-11-03T02:26:08.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "other",
+    "license_name": "qwen-research",
+    "license_link": "https://huggingface.co/Qwen/Qwen-Image-2.1/blob/main/LICENSE",
+    "library_name": "diffusers",
+    "pipeline_tag": "text-to-image",
+    "base_model": "Qwen/Qwen-Image-2.1",
+    "base_model_relation": "finetune",
+    "tags": [
+      "lightx2v",
+      "qwen-image",
+      "image-generation",
+      "image-editing",
+      "distillation",
+      "reinforcement-learning",
+      "diffusers"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "assets/comparison/i2i_multi/27/base_40step.png"
+    },
+    {
+      "rfilename": "assets/comparison/i2i_multi/27/input_1.png"
+    },
+    {
+      "rfilename": "assets/comparison/i2i_multi/27/input_2.png"
+    },
+    {
+      "rfilename": "assets/comparison/i2i_multi/27/prompt.txt"
+    },
+    {
+      "rfilename": "assets/comparison/i2i_multi/27/rl_4step.png"
+    },
+    {
+      "rfilename": "assets/comparison/i2i_multi/29/base_40step.png"
+    },
+    {
+      "rfilename": "assets/comparison/i2i_multi/29/input_1.png"
+    },
+    {
+      "rfilename": "assets/comparison/i2i_multi/29/input_2.png"
+    },
+    {
+      "rfilename": "assets/comparison/i2i_multi/29/prompt.txt"
+    },
+    {
+      "rfilename": "assets/comparison/i2i_multi/29/rl_4step.png"
+    },
+    {
+      "rfilename": "assets/comparison/i2i_single/20/base_40step.png"
+    },
+    {
+      "rfilename": "assets/comparison/i2i_single/20/input_1.png"
+    },
+    {
+      "rfilename": "assets/comparison/i2i_single/20/prompt.txt"
+    },
+    {
+      "rfilename": "assets/comparison/i2i_single/20/rl_4step.png"
+    },
+    {
+      "rfilename": "assets/comparison/i2i_single/22/base_40step.png"
+    },
+    {
+      "rfilename": "assets/comparison/i2i_single/22/input_1.png"
+    },
+    {
+      "rfilename": "assets/comparison/i2i_single/22/prompt.txt"
+    },
+    {
+      "rfilename": "assets/comparison/i2i_single/22/rl_4step.png"
+    },
+    {
+      "rfilename": "assets/comparison/t2i/12/base_40step.png"
+    },
+    {
+      "rfilename": "assets/comparison/t2i/12/prompt.txt"
+    },
+    {
+      "rfilename": "assets/comparison/t2i/12/rl_4step.png"
+    },
+    {
+      "rfilename": "assets/comparison/t2i/13/base_40step.png"
+    },
+    {
+      "rfilename": "assets/comparison/t2i/13/prompt.txt"
+    },
+    {
+      "rfilename": "assets/comparison/t2i/13/rl_4step.png"
+    },
+    {
+      "rfilename": "assets/img_lightx2v.png"
+    },
+    {
+      "rfilename": "assets/wechat.jpg"
+    },
+    {
+      "rfilename": "config.json"
+    },
+    {
+      "rfilename": "diffusion_pytorch_model.safetensors"
+    },
+    {
+      "rfilename": "inference_config.json"
+    },
+    {
+      "rfilename": "qwen_image_21_lightning_v2_rl_4steps_lora_rank64.safetensors"
+    }
+  ],
+  "spaces": [
+    "hugging-apps/qwen-image-2-1-lightning-v2-rl",
+    "Jhoni08/vram-and-gpu-cost-calculator",
+    "JUDY1024618/vram-and-gpu-cost-calculator",
+    "Shanny1126/test2",
+    "ghjjhv/q21-lab2"
+  ],
+  "createdAt": "2026-11-02T11:54:12.000Z",
+  "safetensors": {
+    "parameters": {
+      "F32": 7115124736
+    },
+    "total": 7115124736
+  },
+  "usedStorage": 29178296758
+}

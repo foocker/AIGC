@@ -1,0 +1,116 @@
+{
+  "_id": "6acc734d5e4fc69acd0b36bb",
+  "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-LoRA-v0.1",
+  "private": false,
+  "pipeline_tag": "text-to-image",
+  "library_name": "diffusers",
+  "tags": [
+    "diffusers",
+    "lora",
+    "qwen-image",
+    "qwen-image-2.1",
+    "image-generation",
+    "pose-generation",
+    "image-editing",
+    "few-step",
+    "turbo",
+    "safetensors",
+    "uncensored",
+    "text-to-image",
+    "base_model:Qwen/Qwen-Image-2.1",
+    "base_model:adapter:Qwen/Qwen-Image-2.1",
+    "license:other",
+    "region:us"
+  ],
+  "downloads": 150775,
+  "likes": 191,
+  "modelId": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-LoRA-v0.1",
+  "author": "chatrlabs",
+  "sha": "63a5339deed64c829baef5600c8c199c64d18a58",
+  "lastModified": "2026-12-04T17:35:46.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "other",
+    "license_name": "qwen-research",
+    "license_link": "LICENSE",
+    "base_model": [
+      "Qwen/Qwen-Image-2.1"
+    ],
+    "base_model_relation": "adapter",
+    "pipeline_tag": "text-to-image",
+    "library_name": "diffusers",
+    "tags": [
+      "lora",
+      "qwen-image",
+      "qwen-image-2.1",
+      "image-generation",
+      "pose-generation",
+      "image-editing",
+      "few-step",
+      "turbo",
+      "safetensors",
+      "diffusers",
+      "uncensored"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "BENCHMARK.md"
+    },
+    {
+      "rfilename": "BENCHMARK_METHOD.md"
+    },
+    {
+      "rfilename": "LEADERBOARD.md"
+    },
+    {
+      "rfilename": "LICENSE"
+    },
+    {
+      "rfilename": "Notice"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "SHA256SUMS"
+    },
+    {
+      "rfilename": "chatrlabs-omni-lora-v0.1-bf16.safetensors"
+    },
+    {
+      "rfilename": "chatrlabs-omni-turbo-4step-fp32.safetensors"
+    },
+    {
+      "rfilename": "chatrlabs-omni-turbo-8step-fp32.safetensors"
+    },
+    {
+      "rfilename": "inference.py"
+    },
+    {
+      "rfilename": "requirements.txt"
+    }
+  ],
+  "spaces": [
+    "MAJDigital/qwen-image-21-omni",
+    "jamaltan32/qwen-image-21-uncensored-omni",
+    "Hugging-face-2133/qwen-image-2-1-omni-demo",
+    "lamondlu/qwen-image-omni-studio",
+    "Forgttn/qwen-image-2-1-uncensored-omni-demo",
+    "ghjjhv/q21-lab2",
+    "cydyffufufuvvv/q21-kira",
+    "cydyffufufuvvv/q21-kira2",
+    "Matejstein/qwen-image-omni-studio",
+    "das-alpha/qwen-image-2.1-omni-demo",
+    "Jamesmiltonp/qwen-image-21-uncensored-omni",
+    "jjkbhj/qwen-image-21-studio"
+  ],
+  "createdAt": "2026-10-12T05:42:37.000Z",
+  "usedStorage": 2353976440
+}

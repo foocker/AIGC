@@ -1,0 +1,44 @@
+[
+  {
+    "id": "qwen30_repo",
+    "url": "https://api.github.com/repos/QwenLM/Qwen-Image-3.0",
+    "status": 404,
+    "size": 118,
+    "prefix": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}"
+  },
+  {
+    "id": "textcaps",
+    "url": "https://textvqa.org/textcaps/",
+    "status": 200,
+    "size": 2804,
+    "prefix": ""
+  },
+  {
+    "id": "openimages",
+    "url": "https://storage.googleapis.com/openimages/web/index.html",
+    "status": 200,
+    "size": 2775,
+    "prefix": ""
+  },
+  {
+    "id": "coco",
+    "url": "https://cocodataset.org/#download",
+    "status": 200,
+    "size": 8594,
+    "prefix": ""
+  },
+  {
+    "id": "anyword",
+    "url": "https://modelscope.cn/api/v1/datasets/iic/AnyWord-3M",
+    "status": 200,
+    "size": 4061,
+    "prefix": "{\"Code\":200,\"Data\":{\"HasPreview\":true,\"Size\":null,\"UsedFor\":null,\"isTop\":null,\"topIndex\":null,\"Avatar\":null,\"SourcePlatform\":null,\"IsFlex\":0,\"ApprovalMode\":null,\"Id\":14942,\"Owner\":"
+  },
+  {
+    "id": "anytextbench",
+    "url": "https://modelscope.cn/api/v1/datasets/iic/AnyText-benchmark",
+    "status": 200,
+    "size": 2960,
+    "prefix": "{\"Code\":200,\"Data\":{\"HasPreview\":true,\"Size\":null,\"UsedFor\":null,\"isTop\":null,\"topIndex\":null,\"Avatar\":null,\"SourcePlatform\":null,\"IsFlex\":0,\"ApprovalMode\":null,\"Id\":11384,\"Owner\":"
+  }
+]

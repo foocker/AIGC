@@ -1,0 +1,244 @@
+Luma Learning Center | Luma
+New: Brand Kit & Character Library →
+It’s here! Luma is now in Claude and ChatGPT →
+Product
+Apps
+Pricing
+API
+Enterprise
+MCP
+News
+Join us
+Sign In
+Product
+Apps
+Pricing
+API
+Enterprise
+MCP
+News
+Join us
+Sign In
+Luma Learning Center
+Tutorials, guides, and inspiration to help you get the most out of Luma.
+Getting Started
+New to Luma? Start with these guides.
+Get Started Guides
+Capabilities
+Nov 25, 2026
+Seedream 5.5 Complete Guide
+Capabilities
+Oct 19, 2026
+Kling 4.0 Complete Guide
+Get Started
+Mar 9, 2026
+Welcome To Luma Agents
+Capabilities
+Mar 9, 2026
+The Agent: Your Creative Partner
+Get Started
+Mar 9, 2026
+Stop Prompting, Start Directing
+Get Started
+Mar 9, 2026
+Text Controls Everything
+Capabilities
+Aug 2, 2026
+Upscaling Images & Videos
+Workflow
+Mar 9, 2026
+Character Consistency Techniques
+Capabilities
+Aug 2, 2026
+Luma Scenes Complete Guide
+Capabilities
+Jul 13, 2026
+Editing With Layers
+Workflow
+Mar 9, 2026
+Generate Many At Once
+Get Started
+Mar 9, 2026
+Luma UI: The Toolbar
+Workflow
+Mar 9, 2026
+How To Create in Batches
+Workflow
+Mar 9, 2026
+How To Use References Properly
+Get Started
+Mar 31, 2026
+Stop Wasting Credits
+Get Started
+Mar 9, 2026
+Don't Make These Mistakes
+Capabilities
+Mar 9, 2026
+Research Before Create
+Workflow
+Mar 9, 2026
+Start At The End
+Capabilities
+Mar 9, 2026
+Multiplayer Boards
+Capabilities
+Jun 14, 2026
+Luma Connectors
+Advanced Guides
+Learn how to create with Luma through step-by-step guides.
+Explore More Articles
+Capabilities
+Nov 20, 2026
+Brand Kit and Character Library
+Get Started
+Nov 17, 2026
+The Smart Board Organizer Guide
+Capabilities
+Oct 19, 2026
+Luma Claude Connector Guide
+Capabilities
+Oct 19, 2026
+Luma ChatGPT MCP Plugin Guide
+Capabilities
+Sep 1, 2026
+GPT Image 2.5 Sunburst & Flare Complete Guide
+Capabilities
+Jul 30, 2026
+Seedance 2.5 Complete Guide
+Capabilities
+Jul 30, 2026
+MiniMax H3 Complete Guide
+Get Started
+May 23, 2026
+Seedance 2.0 Complete Guide
+Capabilities
+Jul 30, 2026
+FLUX 3 Complete Guide
+Capabilities
+Jun 14, 2026
+Luma Skills & Repeatable Workflows
+Capabilities
+Jun 3, 2026
+GPT Image 2: Complete Guide
+Capabilities
+Mar 22, 2026
+Uni-1 Complete Guide
+Capabilities
+May 27, 2026
+Ray 3.2 Video to Video
+Capabilities
+Mar 31, 2026
+HDR, EXR & Color Spaces
+Live Training & Virtual Workshops
+Join live sessions to learn new workflows, see Luma in action, and ask questions in real time.
+Weekly Luma Training
+Davicho Barona
+Every week on Wed. at 10AM PT
+Level up your creative workflow in Luma with Davicho Barona. This weekly session covers expert tips, interface walkthroughs, and real-world guidance to help you turn ideas into finished work.
+Register Now
+Luma Open Workshop
+Davicho Barona
+Every week on Thurs. at 10AM PT
+Each week, we’ll break down a new creative project and go through the entire project together, from start to finish. You’ll see the decisions, workflows, experiments, and iterations along the way.
+Register Now
+Demo Boards
+Jump in and start creating – follow guided workflows, then duplicate the board to remix, tweak, and make it yours.
+Start Your Own Board
+Feature Workflow
+How to Use Luma Scenes
+Turn a brief into an editable storyboard and finished video.
+Feature Workflow
+Using The Layers Editor
+Separate images into editable layers for precise changes and variations.
+Video
+Seedance 2.0 Getting Started
+Practical guides and prompt templates to start creating with Seedance 2.0.
+Video
+Modify Video & Motion Control
+Master V2V and Motion Control with this step-by-step guide + Keyframes & I2V
+Video
+Video LipSync & Captions
+Master LipSync and Captions in Luma with this step-by-step Demo Board.
+Image Editing
+Illustration to Photorealism
+Transform illustrations into photorealism, preserving composition and structure.
+Product
+Product to Campaign
+From a single product image, to product hero system, brand campaign and re-localization
+Marketing
+Create Slide Decks on Any Topic
+Create engaging slide decks about anything, tailored for clarity, style, and impact
+Filmmaking
+Character Consistency
+Keep characters visually consistent across variations, scenes, and generations.
+Photography
+Change Camera Model
+Recreate the shot as if captured with a different camera model.
+Image Editing
+Emojify Anything
+Convert any image or subject into expressive, stylized emoji visuals.
+Character Development
+Age Transformation
+Modify a subject’s age while preserving identity and facial features.
+Image Editing
+Modify Lighting Effects
+Adjust lighting conditions to change mood, shadows, and overall atmosphere.
+Image Editing
+Replace Background
+Swap backgrounds seamlessly while keeping subject composition intact.
+Photography
+Change Photo Aesthetic
+Transform overall look and feel with distinct visual styles and photo effects.
+Image Editing
+Change Art Style
+Apply a new artistic style while preserving original content and structure.
+Character Development
+Facial Expression Control
+Adjust facial expressions to convey different emotions while preserving identity.
+Luma FAQs
+What is Luma Agents?
+What makes Luma Agents different from other AI tools?
+What is the Luma Agent?
+What are Brainstorm Mode and Create Mode?
+What can I create with Luma Agents?
+Do I need to know which AI model to use?
+Can I edit existing images or videos?
+How does Luma Agents handle consistency?
+Can I generate multiple variations?
+Can Luma run multiple tasks at the same time?
+Can I create videos from images?
+Can I add voiceovers and audio?
+Does Luma Agents support lip sync?
+Can I collaborate with others?
+What is a board?
+How does pricing work?
+Can I organize and search my work?
+Can Luma Agents help with research?
+Is Luma Agents good for AI beginners?
+Is Luma Agents useful for professionals?
+Do I need to install multiple subscriptions?
+What is the biggest advantage of Luma Agents?
+How accurate is the Luma Agent?
+How should I start?
+✨ Final Note
+Luma
+Apps
+Product
+Pricing
+Ray
+UNI-1
+API
+AI Video Generator
+AI Video Generator from Image
+About Luma
+Enterprise
+Join Us
+Case Studies
+Creative Partner Program
+Education Program
+Learning Center
+Media kit
+Terms of Service
+Privacy Policy
+Cookie Policy
+Subprocessors

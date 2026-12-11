@@ -1,0 +1,36 @@
+---
+import Layout from '../layouts/Layout.astro';
+import BookNav from '../components/BookNav.astro';
+import Toc from '../components/Toc.astro';
+import Icon from '../components/Icon.astro';
+import { documents, sections, url, type BookDocument } from '../lib/book';
+import { resolveContentLink } from '../lib/catalog.mjs';
+export function getStaticPaths() { return documents.map((current) => ({ params: { slug: current.id }, props: { current } })); }
+interface Props { current: BookDocument }
+const { current } = Astro.props;
+const { Content } = current.source;
+const headings = current.source.getHeadings().filter((h) => (h.depth === 2 || h.depth === 3) && h.slug !== 'footnote-label');
+const index = documents.findIndex((doc) => doc.id === current.id);
+const previous = documents[index - 1];
+const next = documents[index + 1];
+const section = sections.find((section) => section.id === current.section) || { title: '阅读资料' };
+const sourceHref = resolveContentLink('', current.file, import.meta.env.BASE_URL).includes('/code/source/')
+  ? resolveContentLink('', current.file, import.meta.env.BASE_URL)
+  : url('code/source/') + '?' + new URLSearchParams({ file: 'research/' + current.file });
+---
+<Layout current={current}>
+  <div class="reader-layout">
+    <aside class="book-sidebar" data-pagefind-ignore><BookNav current={current.id} /></aside>
+    <main id="main-content" class="reader-main">
+      <div class="reader-utility" data-pagefind-ignore><a href={url()}>首页 <span aria-hidden="true">/</span> {section?.title}</a><div class="text-size-controls" aria-label="调整正文字号"><button data-font-size="-1" aria-label="减小正文字号">A−</button><button data-font-size="0" aria-label="重置正文字号"><span data-font-label>18</span></button><button data-font-size="1" aria-label="增大正文字号">A+</button></div></div>
+      {headings.length > 0 && <details class="mobile-toc" data-pagefind-ignore><summary>本页目录 <span aria-hidden="true">⌄</span></summary><Toc headings={headings} /></details>}
+      <button class="resume-banner" data-resume-position hidden></button>
+      <article data-pagefind-body>
+        <header class="article-header"><p class="eyebrow">{section?.title} {current.number ? ` / CASE ${String(current.number).padStart(2, '0')}` : ' / QWEN-IMAGE'}</p><h1 data-pagefind-meta="title">{current.title}</h1><p class="article-deck">{current.description}</p><div class="article-meta"><span>约 {current.minutes} 分钟阅读</span><span aria-hidden="true">·</span><a href={sourceHref} data-pagefind-ignore>查看 Markdown <Icon name="code" size={13} /></a></div></header>
+        <div class="prose"><Content /></div>
+      </article>
+      <nav class="chapter-pagination" aria-label="上一篇与下一篇" data-pagefind-ignore>{previous ? <a href={previous.href}><Icon name="left" size={18} /><span><small>上一篇</small><strong>{previous.title}</strong></span></a> : <a href={url()}><Icon name="left" size={18} /><span><small>返回</small><strong>阅读首页</strong></span></a>}{next && <a class="next-chapter" href={next.href}><span><small>下一篇</small><strong>{next.title}</strong></span><Icon name="arrow" size={18} /></a>}</nav>
+    </main>
+    <aside class="toc-sidebar" data-pagefind-ignore><Toc headings={headings} /></aside>
+  </div>
+</Layout>

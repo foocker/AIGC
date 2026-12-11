@@ -1,0 +1,112 @@
+[
+  {
+    "id": "search-muse",
+    "url": "https://www.bing.com/search?q=Muse+AI+video+realism+details+MuseSteamer",
+    "accessed_at": "2026-12-10T10:17:10.669877+08:00",
+    "status": 200,
+    "final_url": "https://www.bing.com/search?q=Muse+AI+video+realism+details+MuseSteamer",
+    "sha256": "1dde4c25a17efd23377bde9fa9eea819cb1c671bad2c35a8c74380d3e6905208",
+    "title": "Muse AI video realism details MuseSteamer - Search",
+    "chars": 2344,
+    "text_file": "search-muse.txt"
+  },
+  {
+    "id": "muse-ai",
+    "url": "https://muse.ai/",
+    "accessed_at": "2026-12-10T10:17:10.670880+08:00",
+    "status": 200,
+    "final_url": "https://muse.ai/",
+    "sha256": "64b2a9c869f6d5e7f40a4a6895c72c92517de8a0f96a385e852cafa2c4433b9e",
+    "title": "Muse — Your Personal AI Agent from Meta",
+    "chars": 3138,
+    "text_file": "muse-ai.txt"
+  },
+  {
+    "id": "luma-home",
+    "url": "https://lumalabs.ai/",
+    "accessed_at": "2026-12-10T10:17:10.670880+08:00",
+    "status": 200,
+    "final_url": "https://lumalabs.ai/",
+    "sha256": "255a69bb506d9d311dda13fd6d5c94df5b7848844c2d0732a8b4532c83ef4378",
+    "title": "Luma | AI Agents for Creative Work",
+    "chars": 3377,
+    "text_file": "luma-home.txt"
+  },
+  {
+    "id": "luma-dream-machine",
+    "url": "https://lumalabs.ai/dream-machine",
+    "accessed_at": "2026-12-10T10:17:10.670880+08:00",
+    "status": 200,
+    "final_url": "https://lumalabs.ai/app",
+    "sha256": "24b9f201b08038b2bf0fbc30b61189e78abc6c357522a1d360ccfbc7288a62a7",
+    "title": "Creative agents for creative professionals | Luma",
+    "chars": 7366,
+    "text_file": "luma-dream-machine.txt"
+  },
+  {
+    "id": "luma-ray3",
+    "url": "https://lumalabs.ai/ray",
+    "accessed_at": "2026-12-10T10:17:10.670880+08:00",
+    "status": 200,
+    "final_url": "https://lumalabs.ai/ray",
+    "sha256": "d62d7cdd6b5c8469e5dd4ab4237afb826a9da11733b5c2aa3702dbb4389a0ab5",
+    "title": "Direct any frame. Finish every cut. | Luma",
+    "chars": 4698,
+    "text_file": "luma-ray3.txt"
+  },
+  {
+    "id": "luma-pricing",
+    "url": "https://lumalabs.ai/dream-machine/pricing",
+    "accessed_at": "2026-12-10T10:17:10.671881+08:00",
+    "status": 200,
+    "final_url": "https://lumalabs.ai/app",
+    "sha256": "3428b7e165937acde9d11ae8f54b089c711e2ed4743c9482278732b1bbfc6ea5",
+    "title": "Creative agents for creative professionals | Luma",
+    "chars": 7366,
+    "text_file": "luma-pricing.txt"
+  },
+  {
+    "id": "runway-home",
+    "url": "https://runwayml.com/",
+    "accessed_at": "2026-12-10T10:17:12.132384+08:00",
+    "status": 200,
+    "final_url": "https://runway.com/",
+    "sha256": "3474f42c8eed056997aba77dbf0643a39a5917d99bd2e6fd48a9675ca9b7b959",
+    "title": "Runway | Intelligent tools for scaling content and teams.",
+    "chars": 7126,
+    "text_file": "runway-home.txt"
+  },
+  {
+    "id": "runway-pricing",
+    "url": "https://runwayml.com/pricing",
+    "accessed_at": "2026-12-10T10:17:12.935714+08:00",
+    "status": 200,
+    "final_url": "https://runway.com/pricing",
+    "sha256": "26c3ecb9b37e68996c082c4c2f4c795e9a2d63bbffd5891805a57129aa9d8b37",
+    "title": "Runway Pricing",
+    "chars": 9281,
+    "text_file": "runway-pricing.txt"
+  },
+  {
+    "id": "google-flow",
+    "url": "https://labs.google/flow/about",
+    "accessed_at": "2026-12-10T10:17:13.143231+08:00",
+    "status": 200,
+    "final_url": "https://flow.google.com/",
+    "sha256": "28828847c8fe4d12057f7dd2b0f3190053c8e76105da9245c874986b09b9c981",
+    "title": "Google Flow - AI Creative Studio for Video, Images & Custom Tools",
+    "chars": 85,
+    "text_file": "google-flow.txt"
+  },
+  {
+    "id": "higgsfield-home",
+    "url": "https://higgsfield.ai/",
+    "accessed_at": "2026-12-10T10:17:13.217050+08:00",
+    "status": 200,
+    "final_url": "https://higgsfield.ai/",
+    "sha256": "d483dfdb7f140c420c5cd7867b52e6f0ddef4f4e6b275153bb7cbe9733e1bf11",
+    "title": "Higgsfield AI — AI-native creative suite",
+    "chars": 5028,
+    "text_file": "higgsfield-home.txt"
+  }
+]

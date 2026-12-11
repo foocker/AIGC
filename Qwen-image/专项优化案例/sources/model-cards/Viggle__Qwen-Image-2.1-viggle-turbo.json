@@ -1,0 +1,324 @@
+{
+  "_id": "6ab200c00904bf4177659aa5",
+  "id": "Viggle/Qwen-Image-2.1-viggle-turbo",
+  "private": false,
+  "pipeline_tag": "text-to-image",
+  "library_name": "diffusers",
+  "tags": [
+    "diffusers",
+    "safetensors",
+    "gguf",
+    "lora",
+    "text-to-image",
+    "image-to-image",
+    "image-editing",
+    "distillation",
+    "turbo",
+    "few-step",
+    "qwen-image",
+    "comfyui",
+    "int8",
+    "fp8",
+    "quantized",
+    "base_model:Qwen/Qwen-Image-2.1",
+    "base_model:adapter:Qwen/Qwen-Image-2.1",
+    "license:other",
+    "region:us"
+  ],
+  "downloads": 213447,
+  "likes": 793,
+  "modelId": "Viggle/Qwen-Image-2.1-viggle-turbo",
+  "author": "Viggle",
+  "sha": "009a44a895ef85f7e643c80fdca9543795248867",
+  "lastModified": "2026-10-01T02:44:17.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "other",
+    "license_name": "qwen-research",
+    "license_link": "LICENSE",
+    "base_model": "Qwen/Qwen-Image-2.1",
+    "base_model_relation": "adapter",
+    "library_name": "diffusers",
+    "pipeline_tag": "text-to-image",
+    "tags": [
+      "diffusers",
+      "lora",
+      "text-to-image",
+      "image-to-image",
+      "image-editing",
+      "distillation",
+      "turbo",
+      "few-step",
+      "qwen-image",
+      "comfyui",
+      "gguf",
+      "int8",
+      "fp8",
+      "quantized"
+    ]
+  },
+  "gguf": {
+    "total": 7115124736,
+    "architecture": "qwen_image",
+    "totalFileSize": 4335931552
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "LICENSE"
+    },
+    {
+      "rfilename": "NOTICE"
+    },
+    {
+      "rfilename": "Qwen-Image-2.1-viggle-turbo-4step-lora-r64.safetensors"
+    },
+    {
+      "rfilename": "Qwen-Image-2.1-viggle-turbo-v0.2-5step-lora-r128.safetensors"
+    },
+    {
+      "rfilename": "Qwen-Image-2.1-viggle-turbo-v0.2-5step-lora-r256.safetensors"
+    },
+    {
+      "rfilename": "Qwen-Image-2.1-viggle-turbo-v0.2.1-6step-Q4_K_M.gguf"
+    },
+    {
+      "rfilename": "Qwen-Image-2.1-viggle-turbo-v0.2.1-6step-Q5_K_M.gguf"
+    },
+    {
+      "rfilename": "Qwen-Image-2.1-viggle-turbo-v0.2.1-6step-Q6_K.gguf"
+    },
+    {
+      "rfilename": "Qwen-Image-2.1-viggle-turbo-v0.2.1-6step-Q8_0.gguf"
+    },
+    {
+      "rfilename": "Qwen-Image-2.1-viggle-turbo-v0.2.1-6step-fp8_e4m3fn.safetensors"
+    },
+    {
+      "rfilename": "Qwen-Image-2.1-viggle-turbo-v0.2.1-6step-int8_convrot.safetensors"
+    },
+    {
+      "rfilename": "Qwen-Image-2.1-viggle-turbo-v0.2.1-6step-lora-r128.safetensors"
+    },
+    {
+      "rfilename": "Qwen-Image-2.1-viggle-turbo-v0.2.1-6step-lora-r256.safetensors"
+    },
+    {
+      "rfilename": "Qwen-Image-2.1-viggle-turbo-v0.3-6step-Q4_K_M.gguf"
+    },
+    {
+      "rfilename": "Qwen-Image-2.1-viggle-turbo-v0.3-6step-Q5_K_M.gguf"
+    },
+    {
+      "rfilename": "Qwen-Image-2.1-viggle-turbo-v0.3-6step-Q6_K.gguf"
+    },
+    {
+      "rfilename": "Qwen-Image-2.1-viggle-turbo-v0.3-6step-Q8_0.gguf"
+    },
+    {
+      "rfilename": "Qwen-Image-2.1-viggle-turbo-v0.3-6step-fp8_e4m3fn.safetensors"
+    },
+    {
+      "rfilename": "Qwen-Image-2.1-viggle-turbo-v0.3-6step-int8_convrot.safetensors"
+    },
+    {
+      "rfilename": "Qwen-Image-2.1-viggle-turbo-v0.3-6step-lora-r128.safetensors"
+    },
+    {
+      "rfilename": "Qwen-Image-2.1-viggle-turbo-v0.3-6step-lora-r256.safetensors"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "assets/viggle_turbo_promo.mp4"
+    },
+    {
+      "rfilename": "comfyui/Qwen-Image-2.1-viggle-turbo-edit.json"
+    },
+    {
+      "rfilename": "comfyui/Qwen-Image-2.1-viggle-turbo-t2i.json"
+    },
+    {
+      "rfilename": "comfyui/Qwen-Image-2.1-viggle-turbo-v0.2.1-6step-gguf-edit.json"
+    },
+    {
+      "rfilename": "comfyui/Qwen-Image-2.1-viggle-turbo-v0.2.1-6step-gguf-t2i.json"
+    },
+    {
+      "rfilename": "comfyui/Qwen-Image-2.1-viggle-turbo-v0.2.1-6step-merged-edit.json"
+    },
+    {
+      "rfilename": "comfyui/Qwen-Image-2.1-viggle-turbo-v0.2.1-6step-merged-t2i.json"
+    },
+    {
+      "rfilename": "comfyui/Qwen-Image-2.1-viggle-turbo-v0.3-6step-gguf-edit.json"
+    },
+    {
+      "rfilename": "comfyui/Qwen-Image-2.1-viggle-turbo-v0.3-6step-gguf-t2i.json"
+    },
+    {
+      "rfilename": "comfyui/Qwen-Image-2.1-viggle-turbo-v0.3-6step-merged-edit.json"
+    },
+    {
+      "rfilename": "comfyui/Qwen-Image-2.1-viggle-turbo-v0.3-6step-merged-t2i.json"
+    },
+    {
+      "rfilename": "comfyui/input/cat.webp"
+    },
+    {
+      "rfilename": "comfyui/input/woman2.webp"
+    },
+    {
+      "rfilename": "comfyui/viggle_turbo.py"
+    },
+    {
+      "rfilename": "peft/adapter_config.json"
+    },
+    {
+      "rfilename": "peft/adapter_model.safetensors"
+    },
+    {
+      "rfilename": "peft_v0.2.1/adapter_config.json"
+    },
+    {
+      "rfilename": "peft_v0.2.1/adapter_model.safetensors"
+    },
+    {
+      "rfilename": "peft_v0.2/adapter_config.json"
+    },
+    {
+      "rfilename": "peft_v0.2/adapter_model.safetensors"
+    },
+    {
+      "rfilename": "peft_v0.3/adapter_config.json"
+    },
+    {
+      "rfilename": "peft_v0.3/adapter_model.safetensors"
+    },
+    {
+      "rfilename": "scheduler/scheduler_config.json"
+    },
+    {
+      "rfilename": "transformer/config.json"
+    },
+    {
+      "rfilename": "transformer/diffusion_pytorch_model.safetensors"
+    }
+  ],
+  "spaces": [
+    "hugging-apps/bfs-best-face-swap",
+    "amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "X-HighVoltage-X/qwen-image-2.1-uncensored-aio-loras",
+    "Daankular/qwen-image-2.1-uncensored-aio-loras",
+    "xyzanonimous5/Qwen-Image-2.1-Studio",
+    "Viggle/Qwen-Image-2.1-viggle-turbo",
+    "devSuman/sumanonline-qwen-image-2.1-uncensored",
+    "Yarl23/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "apuapi2020/qwen-image-2.1-uncensored-aio-loras",
+    "Anygork/qwen-image-2.1-uncensored-aio-loras-2",
+    "linoyts/Qwen-Image-2.1-Move",
+    "linoyts/Qwen-Image-2.1-Relight",
+    "akhaliq/Qwen-Image-2.1-viggle-turbo",
+    "Pradeepccc/a",
+    "DirtMud/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "Kacia1920/bfs-best-face-swap",
+    "Tanyakhan/bfs-best-face-swap",
+    "Guaryn/qwen-image-2.1-uncensored-aio-loras",
+    "anonymousbhumikapatel/qwen-image-2.1-uncensored-aio-loras-2",
+    "Smile1305/qwen-image-2.1-uncensored-aio-loras",
+    "bhailoxzc/qwen-image-2.1-uncensored-aio-loras",
+    "hehyhub/Qwen-Image-2.1-Uncencored-with-LoRA",
+    "arudradey/qwen-image-2.1-uncensored-aio-loras",
+    "prithivMLmods/Qwen-Image-2.1-LoRAs-PnP",
+    "M3st3rJ4k3l/qwen-image-2.1-multi-Loras",
+    "prithivMLmods/qwen-image-object-remover-bbox-turbo",
+    "JaxK49/qwen-image-2.1-uncensored-aio-loras",
+    "ovi054/Qwen-Image-2.1-LORA",
+    "Viggle/Qwen-Image-2.1-viggle-turbo-workflow",
+    "Maximofn/Qwen-Image-2.1-studio",
+    "MandyDeep/bfs-best-face-swap",
+    "ML-Intern-lab/Qwen-Image-2.1-doodle-in-LoRA",
+    "ourikenn/Qwen-Image-2.1-viggle-turbo",
+    "sefulretelei/Qwen-Image-2.1-studio",
+    "MariucaFuckingGood/Qwen-Image-2.1-studio",
+    "ufrik/best-swp",
+    "akhaliq/bfs-best-face-swap-workflow",
+    "fivequibick/qwen-image-2.1-uncensored-aio-loras",
+    "tabrezahmed51/Qwen-Image-2.1-viggle-turbo",
+    "crydamour/bfs-best-face-swap",
+    "1mviews3/Qwen-Image-2.1-LORA",
+    "PaulVodafone/Qwen-Image-2.1-studio",
+    "PaddyJayVA/bfs-best-face-swap",
+    "timfromhcs/qwen-image-2.1-uncensored-aio-loras",
+    "SudoRmRfMe/Qwen-Image-2.1-LoRAs-PnP",
+    "akhaliq/qwen21-next-scene",
+    "Simzy/bfs-best-face-swap",
+    "yycc/Qwen-Image-2.1-viggle-turbo-workflow",
+    "Simzy/face-swap-runpod",
+    "richard-gpts/test",
+    "tctcdtc/bfs-best-face-swap",
+    "daniel042310/bfs-best-face-swap",
+    "AronTomas/qwen-image-2.1-uncensored-aio-loras",
+    "Ahmedweer/qwen-image-2.1-multi-Loras",
+    "userwanted/bfs-best-face-swap",
+    "Appvideoface01/omni-studio-demo",
+    "Rastafar/qwen-image-2.1-multi-Loras",
+    "Smile1305/qwen-image-2.1-uncensored-aio-loras-cool",
+    "jing96963/image999",
+    "Ma1ru2f3/All-api",
+    "iueieur/image999-recovery",
+    "baooduy/ff0000",
+    "blankingthrowaway/Qwen-Image-2.1-LoRAs-PnP",
+    "fuqwell/Qwen-Image-2.1-viggle-turbo",
+    "GuiAworld/SDNQ",
+    "quangthanhvy96/qwen-image-novel",
+    "kylekylekylekyle1234/qwen-viggle-turbo-studio",
+    "McCartt65/qwen-image-novel",
+    "mcqjcbx/qwen-image-2.1-uncensored-aio-loras",
+    "mcqjcbx/qwen-image-2.1-uncensored-aio-loras-2",
+    "Anygork/qwen-image-2.1-uncensored-aio-loras",
+    "Jffddj/Qwen-2.1-Turbo",
+    "ismailthasreef/qwen-image-2.1-viggle-turbo-demo",
+    "Battu33/Qwen-Image-2.1-viggle-turbo",
+    "cherrywena/qwenimage",
+    "patoDrama/bfs-best-face-swap",
+    "ShauryaRawal/newtestspace",
+    "hitoshifreak/qwen-image-2.1-uncensored-aio-loras",
+    "toni963/Qwen-Image-2.1-viggle-turbo",
+    "idkwhatmyusernameisrn/bfs-best-face-swap",
+    "Gotlayeh/Qwen-2.1-Turbo",
+    "KevinJustinSpredlhuaba/qwen-image-2.1-loras",
+    "theblackcoffeecafe/Qwen-Image-2.1-viggle-turbo-demo",
+    "douccana/Qwen-Image-2.1-viggle-turbo",
+    "jasfn/qwen-image-2.1-uncensored-aio-loras",
+    "ohokaystar/Qwen-Image-2.1-viggle-slow",
+    "silf563/qwen-image-2.1-uncensored-aio-loras",
+    "Tr2882/LP6",
+    "yamunacr/qwen-image-2.1-uncensored-aio-loras",
+    "bcbagalihog/qwen-image-2.1-uncensored-aio-loras",
+    "Hatracc/qwen-image-2.1-uncensored-aio-loras",
+    "korrante/qwen-image-2.1-uncensored-aio-loras",
+    "Futchzy/qwen-image-2.1-uncensored-aio-loras3",
+    "Danny20261984/imgturbo",
+    "Sam1882/QP2",
+    "Navikaran1/Qwen-Image-2.1-viggle-turbo",
+    "Dobby94/Qwen-Image-2.1-viggle-turbo",
+    "ysharma/Qwen-Image-2.1-image-translator-LoRA",
+    "gly29368/qwen-image-2.1-uncensored-aio-loras",
+    "Daverrrr75/qwen-image-2.1-uncensored-aio-loras"
+  ],
+  "createdAt": "2026-09-22T04:14:56.000Z",
+  "safetensors": {
+    "parameters": {
+      "BF16": 7115124736
+    },
+    "total": 7115124736
+  },
+  "usedStorage": 105939234839
+}

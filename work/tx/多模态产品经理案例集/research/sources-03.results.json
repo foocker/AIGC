@@ -1,0 +1,68 @@
+[
+  {
+    "id": "search-workbuddy",
+    "url": "https://www.bing.com/search?q=%E8%85%BE%E8%AE%AF+WorkBuddy+%E5%AE%98%E6%96%B9+AI+%E5%8A%A9%E6%89%8B+%E5%A4%9A%E6%A8%A1%E6%80%81%E7%94%9F%E6%88%90",
+    "accessed_at": "2026-12-10T10:21:59.794222+08:00",
+    "status": 200,
+    "final_url": "https://www.bing.com/search?q=%E8%85%BE%E8%AE%AF+WorkBuddy+%E5%AE%98%E6%96%B9+AI+%E5%8A%A9%E6%89%8B+%E5%A4%9A%E6%A8%A1%E6%80%81%E7%94%9F%E6%88%90",
+    "sha256": "830cf8fbdb8818d97c773fa89cfe1a3f9c108679997cba3e5b21b5be29f8c039",
+    "title": "腾讯 WorkBuddy 官方 AI 助手 多模态生成 - Search",
+    "chars": 1676,
+    "text_file": "search-workbuddy.txt"
+  },
+  {
+    "id": "search-tencent-hunyuan-image",
+    "url": "https://www.bing.com/search?q=site%3Atencentcloud.com+Hunyuan+image+generation+API+Tencent+official",
+    "accessed_at": "2026-12-10T10:21:59.794222+08:00",
+    "status": 200,
+    "final_url": "https://www.bing.com/search?q=site%3Atencentcloud.com+Hunyuan+image+generation+API+Tencent+official",
+    "sha256": "ade3f231ad00ab1f26b4a200c046b0ec9d93cdab9aeb1fdca62a5840ada107e2",
+    "title": "site:tencentcloud.com Hunyuan image generation API Tencent official - Search",
+    "chars": 2389,
+    "text_file": "search-tencent-hunyuan-image.txt"
+  },
+  {
+    "id": "search-tencent-hunyuan-video",
+    "url": "https://www.bing.com/search?q=site%3Atencentcloud.com+Hunyuan+video+generation+API+Tencent+official",
+    "accessed_at": "2026-12-10T10:21:59.794222+08:00",
+    "status": 200,
+    "final_url": "https://www.bing.com/search?q=site%3Atencentcloud.com+Hunyuan+video+generation+API+Tencent+official",
+    "sha256": "0dbbe922a00397e26f8ce72a7faae24c5cecb0e8f49732d86bb4b831812acb5d",
+    "title": "site:tencentcloud.com Hunyuan video generation API Tencent official - Search",
+    "chars": 2329,
+    "text_file": "search-tencent-hunyuan-video.txt"
+  },
+  {
+    "id": "search-workbuddy-pricing",
+    "url": "https://www.bing.com/search?q=WorkBuddy+%E8%85%BE%E8%AE%AF+%E4%BB%B7%E6%A0%BC+%E6%94%B6%E8%B4%B9+%E5%85%AC%E6%B5%8B",
+    "accessed_at": "2026-12-10T10:21:59.795221+08:00",
+    "status": 200,
+    "final_url": "https://www.bing.com/search?q=WorkBuddy+%E8%85%BE%E8%AE%AF+%E4%BB%B7%E6%A0%BC+%E6%94%B6%E8%B4%B9+%E5%85%AC%E6%B5%8B",
+    "sha256": "078e52b796cb1869878ffceffd04c9987795e10bdd4d62417ddcbac94422065f",
+    "title": "WorkBuddy 腾讯 价格 收费 公测 - Search",
+    "chars": 1947,
+    "text_file": "search-workbuddy-pricing.txt"
+  },
+  {
+    "id": "search-childbook-workflow",
+    "url": "https://www.bing.com/search?q=Childbook.ai+consistent+characters+storybook+official+workflow",
+    "accessed_at": "2026-12-10T10:21:59.795221+08:00",
+    "status": 200,
+    "final_url": "https://www.bing.com/search?q=Childbook.ai+consistent+characters+storybook+official+workflow",
+    "sha256": "2f35f1cf06bef575874fadfe52ba06c8c99986cefd0d643af1fefddd6d1f0029",
+    "title": "Childbook.ai consistent characters storybook official workflow - Search",
+    "chars": 2570,
+    "text_file": "search-childbook-workflow.txt"
+  },
+  {
+    "id": "search-muse-correct",
+    "url": "https://www.bing.com/search?q=Muse+AI+video+generator+video+realism+tool",
+    "accessed_at": "2026-12-10T10:21:59.795221+08:00",
+    "status": 200,
+    "final_url": "https://www.bing.com/search?q=Muse+AI+video+generator+video+realism+tool",
+    "sha256": "0fe416d128f4ec85227747615642319aad983351a254dcec2878844c1bae007a",
+    "title": "Muse AI video generator video realism tool - Search",
+    "chars": 2421,
+    "text_file": "search-muse-correct.txt"
+  }
+]

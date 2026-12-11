@@ -1,0 +1,54 @@
+[
+  {
+    "text": "New Project",
+    "href": "/canvas?newProject=true"
+  },
+  {
+    "text": "Home",
+    "href": "/home"
+  },
+  {
+    "text": "Projects",
+    "href": "/projects"
+  },
+  {
+    "text": "Skills",
+    "href": "/skills"
+  },
+  {
+    "text": "Assets",
+    "href": "/asset-library"
+  },
+  {
+    "text": "New Project",
+    "href": "/canvas?newProject=true"
+  },
+  {
+    "text": "Home",
+    "href": "/home"
+  },
+  {
+    "text": "Projects",
+    "href": "/projects"
+  },
+  {
+    "text": "Skills",
+    "href": "/skills"
+  },
+  {
+    "text": "Assets",
+    "href": "/asset-library"
+  },
+  {
+    "text": "Profile",
+    "href": "/profile"
+  },
+  {
+    "text": "Delegated tasks",
+    "href": "/schedules"
+  },
+  {
+    "text": "Arti Beta",
+    "href": "/arti"
+  }
+]

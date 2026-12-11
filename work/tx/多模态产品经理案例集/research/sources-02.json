@@ -1,0 +1,16 @@
+[
+  {"id":"childbook-home","url":"https://www.childbook.ai/"},
+  {"id":"childbook-pricing","url":"https://www.childbook.ai/pricing"},
+  {"id":"firefly-home","url":"https://www.adobe.com/products/firefly.html"},
+  {"id":"firefly-reference","url":"https://helpx.adobe.com/firefly/web/generate-images-with-text-to-image/customize-generated-images/match-image-composition-to-reference-image.html"},
+  {"id":"express-home","url":"https://www.adobe.com/express/"},
+  {"id":"express-mobile","url":"https://www.adobe.com/express/feature/mobile"},
+  {"id":"canva-magic","url":"https://www.canva.com/magic/"},
+  {"id":"canva-pricing","url":"https://www.canva.com/pricing/"},
+  {"id":"rosebud-home","url":"https://rosebud.ai/"},
+  {"id":"rosebud-pricing","url":"https://rosebud.ai/pricing"},
+  {"id":"gamma-home","url":"https://gamma.app/"},
+  {"id":"gamma-pricing","url":"https://gamma.app/pricing"},
+  {"id":"lovart-home","url":"https://www.lovart.ai/"},
+  {"id":"lovart-pricing","url":"https://www.lovart.ai/pricing"}
+]

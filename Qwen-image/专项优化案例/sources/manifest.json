@@ -1,0 +1,273 @@
+{
+  "research_date": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "method": "Public model cards and repository file lists; no inference or training executed. Revisions refer to metadata captured during 2026-12-10/11 research.",
+  "models": [
+    {
+      "id": "e-n-v-y/Qwen-Image-2.1-Fix",
+      "repo_revision": "5b2c7be6ced92cc2e09f9309ad00567b3a3bb6ce",
+      "card_url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/blob/5b2c7be6ced92cc2e09f9309ad00567b3a3bb6ce/README.md",
+      "local_card": "model-cards/e-n-v-y__Qwen-Image-2.1-Fix.md",
+      "card_sha256": "fe191f4fcbfe5720884a11ab19a3f73cccd85176883462e129c134ad58dafae8",
+      "snapshot_status": "pinned_snapshot",
+      "base_model": "Qwen/Qwen-Image-2.1",
+      "declared_license": null,
+      "updated_at": "2026-09-22T21:07:53.000Z"
+    },
+    {
+      "id": "e-n-v-y/Qwen-Image-2.1-Fix-v2.0",
+      "repo_revision": "045f682888e1f32977d1d7358e5022228fbac4f8",
+      "card_url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix-v2.0/blob/045f682888e1f32977d1d7358e5022228fbac4f8/README.md",
+      "local_card": "model-cards/e-n-v-y__Qwen-Image-2.1-Fix-v2.0.md",
+      "card_sha256": "fa4053446aa2a94619df851a2918cb845c62391dfe961d7a984ff68ba9366dff",
+      "snapshot_status": "pinned_snapshot",
+      "base_model": "Qwen/Qwen-Image-2.1",
+      "declared_license": null,
+      "updated_at": "2026-10-09T21:52:43.000Z"
+    },
+    {
+      "id": "e-n-v-y/Qwen-Image-2.1-Fix-Opinionated-v1.0",
+      "repo_revision": "f70a98eb808f181a14dbfd9c4e47162a978f667b",
+      "card_url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix-Opinionated-v1.0/blob/f70a98eb808f181a14dbfd9c4e47162a978f667b/README.md",
+      "local_card": "model-cards/e-n-v-y__Qwen-Image-2.1-Fix-Opinionated-v1.0.md",
+      "card_sha256": "b60c8f044e966f72c36ac431270d9702c8b98873c33580b0163a81d1cebc16b9",
+      "snapshot_status": "pinned_snapshot",
+      "base_model": "Qwen/Qwen-Image-2.1",
+      "declared_license": null,
+      "updated_at": "2026-10-03T08:27:34.000Z"
+    },
+    {
+      "id": "prithivMLmods/Qwen-Image-2.1-Natural-Exposure-LoRA",
+      "repo_revision": "382d066d079854a86c9513f3c5a4026ada21ddbe",
+      "card_url": "https://huggingface.co/prithivMLmods/Qwen-Image-2.1-Natural-Exposure-LoRA/blob/382d066d079854a86c9513f3c5a4026ada21ddbe/README.md",
+      "local_card": "model-cards/prithivMLmods__Qwen-Image-2.1-Natural-Exposure-LoRA.md",
+      "card_sha256": "25d6abb4107cb37f014b398cf974e6b8a385537411b350ea4a2b9ae4751713c8",
+      "snapshot_status": "pinned_snapshot",
+      "base_model": [
+        "Qwen/Qwen-Image-2.1"
+      ],
+      "declared_license": "other",
+      "updated_at": "2026-09-23T16:23:14.000Z"
+    },
+    {
+      "id": "19nbrown/qwen-image-2.1-casual-phone-photo-style-lora",
+      "repo_revision": "3ace7de571892ac5fa6245aed4f0500ae1da795a",
+      "card_url": "https://huggingface.co/19nbrown/qwen-image-2.1-casual-phone-photo-style-lora/blob/3ace7de571892ac5fa6245aed4f0500ae1da795a/README.md",
+      "local_card": "model-cards/19nbrown__qwen-image-2.1-casual-phone-photo-style-lora.md",
+      "card_sha256": "d490aad02e7aa602ae84cffa5bbe56ffb3cab0256cf611e4c997594b53de79c1",
+      "snapshot_status": "pinned_snapshot",
+      "base_model": "Qwen/Qwen-Image-2.1",
+      "declared_license": null,
+      "updated_at": "2026-10-05T01:30:58.000Z"
+    },
+    {
+      "id": "madebyollin/texture-fix-vae-for-qwen-image-2.1",
+      "repo_revision": "9a10df811f183323e4e94d255c18add1924ce340",
+      "card_url": "https://huggingface.co/madebyollin/texture-fix-vae-for-qwen-image-2.1/blob/9a10df811f183323e4e94d255c18add1924ce340/README.md",
+      "local_card": "model-cards/madebyollin__texture-fix-vae-for-qwen-image-2.1.md",
+      "card_sha256": "73e7fe2d318452b2466318316f9585bf0f12e5376a2d4ac0fc2add2a18cc615b",
+      "snapshot_status": "pinned_snapshot",
+      "base_model": "Qwen/Qwen-Image-2.1",
+      "declared_license": "other",
+      "updated_at": "2026-10-22T12:52:16.000Z"
+    },
+    {
+      "id": "WarmBloodAban/Qwen-Image-2.1-LoRAs",
+      "repo_revision": "c4ab5473bfdf585fc19cfd1e280f79d2b0c79947",
+      "card_url": "https://huggingface.co/WarmBloodAban/Qwen-Image-2.1-LoRAs/blob/c4ab5473bfdf585fc19cfd1e280f79d2b0c79947/README.md",
+      "local_card": "model-cards/WarmBloodAban__Qwen-Image-2.1-LoRAs.md",
+      "card_sha256": "8d3dabf9ae86a4fd898738e46c46eb1f4436c08c8910add63d1da2b11c6a8961",
+      "snapshot_status": "pinned_snapshot",
+      "base_model": "Qwen/Qwen-Image-2.1",
+      "declared_license": "apache-2.0",
+      "updated_at": "2026-09-27T15:33:03.000Z"
+    },
+    {
+      "id": "akhaliq/Qwen-Image-2.1-Multiple-Angles-LoRA",
+      "repo_revision": "175b29b6eb41307473eebc363fca8fc198216b60",
+      "card_url": "https://huggingface.co/akhaliq/Qwen-Image-2.1-Multiple-Angles-LoRA/blob/175b29b6eb41307473eebc363fca8fc198216b60/README.md",
+      "local_card": "model-cards/akhaliq__Qwen-Image-2.1-Multiple-Angles-LoRA.md",
+      "card_sha256": "49aea1cd9bd960c3e388b63b92154929e12870acb1904d02452e1d33419fc2d3",
+      "snapshot_status": "pinned_snapshot",
+      "base_model": "Qwen/Qwen-Image-2.1",
+      "declared_license": "apache-2.0",
+      "updated_at": "2026-10-13T16:29:45.000Z"
+    },
+    {
+      "id": "gribbliest/qwen-image-2.1-qma-camera-angles",
+      "repo_revision": "13007eec2648c09529e930164c2ccc9c8c12428c",
+      "card_url": "https://huggingface.co/gribbliest/qwen-image-2.1-qma-camera-angles/blob/13007eec2648c09529e930164c2ccc9c8c12428c/README.md",
+      "local_card": "model-cards/gribbliest__qwen-image-2.1-qma-camera-angles.md",
+      "card_sha256": "109bee3cd40fc5036c6ef4e86c591fdaf848a1d80ac6b20e741e61ff89fac040",
+      "snapshot_status": "pinned_snapshot",
+      "base_model": "Qwen/Qwen-Image-2.1",
+      "declared_license": "apache-2.0",
+      "updated_at": "2026-10-13T13:34:02.000Z"
+    },
+    {
+      "id": "ML-Intern-lab/Qwen-Image-2.1-doodle-in-LoRA",
+      "repo_revision": "cd3fe4d2d568d7224e18d06a732c3b49e55defad",
+      "card_url": "https://huggingface.co/ML-Intern-lab/Qwen-Image-2.1-doodle-in-LoRA/blob/cd3fe4d2d568d7224e18d06a732c3b49e55defad/README.md",
+      "local_card": "model-cards/ML-Intern-lab__Qwen-Image-2.1-doodle-in-LoRA.md",
+      "card_sha256": "63aaccbf16853eaf0f99837b85c7a26fa579ac05bc17bd10d84cbe6d8cabf4bd",
+      "snapshot_status": "pinned_snapshot",
+      "base_model": [
+        "Qwen/Qwen-Image-2.1"
+      ],
+      "declared_license": "other",
+      "updated_at": "2026-09-29T05:11:05.000Z"
+    },
+    {
+      "id": "prithivMLmods/Qwen-Image-2.1-Object-Remover-Bbox-turbo",
+      "repo_revision": "90f708f53feb896a2873378629ffe414e0e584c0",
+      "card_url": "https://huggingface.co/prithivMLmods/Qwen-Image-2.1-Object-Remover-Bbox-turbo/blob/90f708f53feb896a2873378629ffe414e0e584c0/README.md",
+      "local_card": "model-cards/prithivMLmods__Qwen-Image-2.1-Object-Remover-Bbox-turbo.md",
+      "card_sha256": "5cacdeb9ab3d02bf637f261f970b1889a5e9075e0ab859e6cb90e9fe4fc81b05",
+      "snapshot_status": "pinned_snapshot",
+      "base_model": [
+        "Qwen/Qwen-Image-2.1"
+      ],
+      "declared_license": "other",
+      "updated_at": "2026-09-24T06:08:14.000Z"
+    },
+    {
+      "id": "prithivMLmods/Qwen-Image-2.1-Object-Remover-Bbox-Preview",
+      "repo_revision": "1ff76a8941482dfe41fddd084ecb15244eab677a",
+      "card_url": "https://huggingface.co/prithivMLmods/Qwen-Image-2.1-Object-Remover-Bbox-Preview/blob/1ff76a8941482dfe41fddd084ecb15244eab677a/README.md",
+      "local_card": "model-cards/prithivMLmods__Qwen-Image-2.1-Object-Remover-Bbox-Preview.md",
+      "card_sha256": "a532f08705cd70fc49f813fafdafe38f3f41f55dc00d4dfd9bd9d19e84640e2d",
+      "snapshot_status": "pinned_snapshot",
+      "base_model": [
+        "Qwen/Qwen-Image-2.1"
+      ],
+      "declared_license": "other",
+      "updated_at": "2026-09-24T05:33:37.000Z"
+    },
+    {
+      "id": "akhaliq/Qwen-Image-2.1-Next-Scene-LoRA",
+      "repo_revision": "67ce88cd413fe177758af5d91e25eb3a334aa06f",
+      "card_url": "https://huggingface.co/akhaliq/Qwen-Image-2.1-Next-Scene-LoRA/blob/67ce88cd413fe177758af5d91e25eb3a334aa06f/README.md",
+      "local_card": "model-cards/akhaliq__Qwen-Image-2.1-Next-Scene-LoRA.md",
+      "card_sha256": "f4d28de778cc4c777ea2739aef732cb8dc8bf8b28f6389f4fe81688e6d8f1582",
+      "snapshot_status": "pinned_snapshot",
+      "base_model": "Qwen/Qwen-Image-2.1",
+      "declared_license": "apache-2.0",
+      "updated_at": "2026-10-13T16:30:16.000Z"
+    },
+    {
+      "id": "nomadoor/qwen-image-2.1-360-panorama-outpaint-lora",
+      "repo_revision": "e559d4437d9d4a997f21a98713d501c8743cce1d",
+      "card_url": "https://huggingface.co/nomadoor/qwen-image-2.1-360-panorama-outpaint-lora/blob/e559d4437d9d4a997f21a98713d501c8743cce1d/README.md",
+      "local_card": "model-cards/nomadoor__qwen-image-2.1-360-panorama-outpaint-lora.md",
+      "card_sha256": "243cf367622b3c0b48d8de46dd4e3141624ddeba2bc670bce9c2ffa8afa4f808",
+      "snapshot_status": "pinned_snapshot",
+      "base_model": "Qwen/Qwen-Image-2.1",
+      "declared_license": "other",
+      "updated_at": "2026-10-30T14:34:50.000Z"
+    },
+    {
+      "id": "Viggle/Qwen-Image-2.1-viggle-turbo",
+      "repo_revision": "009a44a895ef85f7e643c80fdca9543795248867",
+      "card_url": "https://huggingface.co/Viggle/Qwen-Image-2.1-viggle-turbo/blob/009a44a895ef85f7e643c80fdca9543795248867/README.md",
+      "local_card": "model-cards/Viggle__Qwen-Image-2.1-viggle-turbo.md",
+      "card_sha256": "1824d4bcb93bb14d20a84df42a8fadffa6b932a9ad49ca8c50b7ac9e5a451f9d",
+      "snapshot_status": "pinned_snapshot",
+      "base_model": "Qwen/Qwen-Image-2.1",
+      "declared_license": "other",
+      "updated_at": "2026-10-01T02:44:17.000Z"
+    },
+    {
+      "id": "lightx2v/Qwen-Image-2.1-Lightning",
+      "repo_revision": "6b0a1176327c01522a44276c5da67331a025b6fc",
+      "card_url": "https://huggingface.co/lightx2v/Qwen-Image-2.1-Lightning/blob/6b0a1176327c01522a44276c5da67331a025b6fc/README.md",
+      "local_card": "model-cards/lightx2v__Qwen-Image-2.1-Lightning.md",
+      "card_sha256": "8a11b86f862e752df75ee72a06e373b18ac4877a74773f9b060098603eed77a5",
+      "snapshot_status": "pinned_snapshot",
+      "base_model": "Qwen/Qwen-Image-2.1",
+      "declared_license": null,
+      "updated_at": "2026-10-14T06:43:37.000Z"
+    },
+    {
+      "id": "lightx2v/Qwen-Image-2.1-Lightning-v2-RL",
+      "repo_revision": "682b2529ffb5ae9ba39ceb81a31ce99e602da2ee",
+      "card_url": "https://huggingface.co/lightx2v/Qwen-Image-2.1-Lightning-v2-RL/blob/682b2529ffb5ae9ba39ceb81a31ce99e602da2ee/README.md",
+      "local_card": "model-cards/lightx2v__Qwen-Image-2.1-Lightning-v2-RL.md",
+      "card_sha256": "619c5558ddd07c7aa85938dad45181ba0fff3c3b8afc49fa9e714052d936c67b",
+      "snapshot_status": "pinned_snapshot",
+      "base_model": "Qwen/Qwen-Image-2.1",
+      "declared_license": "other",
+      "updated_at": "2026-11-03T02:26:08.000Z"
+    },
+    {
+      "id": "alibaba-pai/Qwen-Image-2.1-Fun-Acc-LoRAs",
+      "repo_revision": "f7545234760e1847cd8e89e52bd951cb0b7e327f",
+      "card_url": "https://huggingface.co/alibaba-pai/Qwen-Image-2.1-Fun-Acc-LoRAs/blob/f7545234760e1847cd8e89e52bd951cb0b7e327f/README.md",
+      "local_card": "model-cards/alibaba-pai__Qwen-Image-2.1-Fun-Acc-LoRAs.md",
+      "card_sha256": "7ef9c5f4df286ddb47152660b3408bab44e10621436a033c1bf9cc48c0437048",
+      "snapshot_status": "pinned_snapshot",
+      "base_model": "Qwen/Qwen-Image-2.1",
+      "declared_license": "other",
+      "updated_at": "2026-09-24T10:52:16.000Z"
+    },
+    {
+      "id": "linoyts/Qwen-Image-2.1-DMD2-2steps",
+      "repo_revision": "88455a22d4aae892da41302de1122a560d9fe2dc",
+      "card_url": "https://huggingface.co/linoyts/Qwen-Image-2.1-DMD2-2steps/blob/88455a22d4aae892da41302de1122a560d9fe2dc/README.md",
+      "local_card": "model-cards/linoyts__Qwen-Image-2.1-DMD2-2steps.md",
+      "card_sha256": "7c6b94f2d3ba30f9816905e9f7076a5c2de44c51fb7051a1535edebbb7f3e998",
+      "snapshot_status": "pinned_snapshot",
+      "base_model": "Qwen/Qwen-Image-2.1",
+      "declared_license": "other",
+      "updated_at": "2026-11-02T15:49:45.000Z"
+    },
+    {
+      "id": "chriswritescode/Turbo8-LoRA-Qwen-Image-2.1",
+      "repo_revision": "611a3f86d0cc53d21a1a09d07ea7dc82df3d68a1",
+      "card_url": "https://huggingface.co/chriswritescode/Turbo8-LoRA-Qwen-Image-2.1/blob/611a3f86d0cc53d21a1a09d07ea7dc82df3d68a1/README.md",
+      "local_card": "model-cards/chriswritescode__Turbo8-LoRA-Qwen-Image-2.1.md",
+      "card_sha256": "6522b6bb4e29c02922d236b5def53b79dfb5bd0f9942d97dcbc21d483760073a",
+      "snapshot_status": "pinned_snapshot",
+      "base_model": "Qwen/Qwen-Image-2.1",
+      "declared_license": "other",
+      "updated_at": "2026-09-27T03:43:12.000Z"
+    },
+    {
+      "id": "alibaba-pai/Qwen-Image-2.1-Fun-Controlnet-Union",
+      "repo_revision": "8a4702014d4dabb5f896fcba917e2ee0a961465f",
+      "card_url": "https://huggingface.co/alibaba-pai/Qwen-Image-2.1-Fun-Controlnet-Union/blob/8a4702014d4dabb5f896fcba917e2ee0a961465f/README.md",
+      "local_card": "model-cards/alibaba-pai__Qwen-Image-2.1-Fun-Controlnet-Union.md",
+      "card_sha256": "890e417695a2667a0b65362ef1d98a18fc5c3751aadba6581a5fa2c7c91fee07",
+      "snapshot_status": "pinned_snapshot",
+      "base_model": null,
+      "declared_license": "other",
+      "updated_at": "2026-09-24T06:02:12.000Z"
+    },
+    {
+      "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-LoRA-v0.1",
+      "repo_revision": "63a5339deed64c829baef5600c8c199c64d18a58",
+      "card_url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-LoRA-v0.1/blob/63a5339deed64c829baef5600c8c199c64d18a58/README.md",
+      "local_card": "model-cards/chatrlabs__Qwen-Image-2.1-Uncensored-Omni-LoRA-v0.1.md",
+      "card_sha256": "25a0564bb8e41a85813b1d92c52db9187659b1751338b74aa2ca449721c5d143",
+      "snapshot_status": "pinned_snapshot",
+      "base_model": [
+        "Qwen/Qwen-Image-2.1"
+      ],
+      "declared_license": "other",
+      "updated_at": "2026-12-04T17:35:46.000Z"
+    },
+    {
+      "id": "flymy-ai/qwen-image-realism-lora",
+      "repo_revision": "9b5a5951d4f9c998349000aeb84bc2823fc7975f",
+      "card_url": "https://huggingface.co/flymy-ai/qwen-image-realism-lora/blob/9b5a5951d4f9c998349000aeb84bc2823fc7975f/README.md",
+      "local_card": "model-cards/flymy-ai__qwen-image-realism-lora.md",
+      "card_sha256": "1ae5d5cc8ebc98b7a4741d6ca2ab9e8ee8de3fabff501b60a1f8b7fe5304b624",
+      "snapshot_status": "pinned_snapshot",
+      "base_model": [
+        "Qwen/Qwen-Image"
+      ],
+      "declared_license": "apache-2.0",
+      "updated_at": "2025-08-13T12:28:31.000Z"
+    }
+  ],
+  "card_sha256_scope": "Raw bytes of the archived local UTF-8 file (Windows line endings may differ from HTTP source)."
+}

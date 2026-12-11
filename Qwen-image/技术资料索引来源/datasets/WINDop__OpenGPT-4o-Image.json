@@ -1,0 +1,117 @@
+{
+  "_id": "68da24eb08f6f9a8ac31976e",
+  "id": "WINDop/OpenGPT-4o-Image",
+  "author": "WINDop",
+  "sha": "67d8e3f87f6a3d1a0d02cf0e8981eafa686ee253",
+  "lastModified": "2025-11-02T12:50:23.000Z",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "tags": [
+    "task_categories:text-to-image",
+    "task_categories:image-to-image",
+    "language:en",
+    "license:apache-2.0",
+    "arxiv:2509.24900",
+    "region:us",
+    "multimodal",
+    "image-generation",
+    "image-editing",
+    "gpt-4o"
+  ],
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tOpenGPT-4o-Image Dataset\n\t\n\nWe introduce OpenGPT-4o-Image, a large-scale dataset constructed using a novel methodology that combines hierarchical task taxonomy with automated data generation. Our taxonomy not only includes fundamental capabilities such as text rendering and style control but also introduces highly practical yet challenging categories like scientific imagery for chemistry illustrations and complex instruction editing requiring simultaneous execution of multiple… See the full description on the dataset page: https://huggingface.co/datasets/WINDop/OpenGPT-4o-Image.",
+  "downloads": 2607,
+  "likes": 25,
+  "cardData": {
+    "task_categories": [
+      "text-to-image",
+      "image-to-image"
+    ],
+    "language": [
+      "en"
+    ],
+    "size_categories": [
+      "10k<n<100k"
+    ],
+    "tags": [
+      "multimodal",
+      "image-generation",
+      "image-editing",
+      "gpt-4o"
+    ],
+    "license": "apache-2.0"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "assets/editing-examples.png"
+    },
+    {
+      "rfilename": "assets/generation-examples.png"
+    },
+    {
+      "rfilename": "assets/teaser.png"
+    },
+    {
+      "rfilename": "editing.json"
+    },
+    {
+      "rfilename": "editing.tar.gz.00"
+    },
+    {
+      "rfilename": "editing.tar.gz.01"
+    },
+    {
+      "rfilename": "editing.tar.gz.02"
+    },
+    {
+      "rfilename": "editing.tar.gz.03"
+    },
+    {
+      "rfilename": "editing.tar.gz.04"
+    },
+    {
+      "rfilename": "editing.tar.gz.05"
+    },
+    {
+      "rfilename": "editing.tar.gz.06"
+    },
+    {
+      "rfilename": "editing.tar.gz.07"
+    },
+    {
+      "rfilename": "editing.tar.gz.08"
+    },
+    {
+      "rfilename": "gen.json"
+    },
+    {
+      "rfilename": "gen.tar.gz.00"
+    },
+    {
+      "rfilename": "gen.tar.gz.01"
+    },
+    {
+      "rfilename": "gen.tar.gz.02"
+    },
+    {
+      "rfilename": "gen.tar.gz.03"
+    },
+    {
+      "rfilename": "gen.tar.gz.04"
+    },
+    {
+      "rfilename": "gen.tar.gz.05"
+    },
+    {
+      "rfilename": "temp/ref_editing.tar.gz"
+    }
+  ],
+  "createdAt": "2025-09-29T06:19:23.000Z",
+  "usedStorage": 264446651190
+}

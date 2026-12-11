@@ -1,0 +1,222 @@
+Rosebud AI | Create Games with AI
+Rosebud AI
+CREATE
+PLAY
+PRICING
+SIGN IN
+Create games with AI
+Describe your game below.
+rosie
+Create
+Rosie asks a few questions, then builds a first version you can play.
+Top games made with Rosebud
+View more
+FLOODGATE
+Sir Falls-A-Lot
+SUPERHOT MARIO
+Camo Chameleon
+Chiikawa Bonk
+Midnight Racer
+Kingdom Core
+Not A Parrot Racing Game
+Finger Haunt – Haunted Survival FPS
+TRAINO
+Candy Merge
+Totoy Bato
+STICKY BUNNY
+MOWZONE
+ATTENTION PASSENGERS - Plane Crash Survival Game
+Watch Rosie build a game
+Describe it
+One sentence, like “a cozy garden tycoon”.
+Rosie builds it
+Code, art and music, playable in minutes.
+Change anything
+Ask for a raccoon, or send a photo of your dog.
+Publish
+A link that plays in any browser.
+Make any kind of game with AI
+RPGs, platformers, horror, racing and more. Play what others made, make your own, then send it to Rosebud Play to find your first players.
+RPG games
+Quests, battles, dialogue and loot, in 2D or 3D.
+All RPG games
+→
+Platformer games
+Run-and-jump levels with tight controls and checkpoints.
+All Platformer games
+→
+Multiplayer games
+Rooms your friends join from a link to play together.
+All Multiplayer games
+→
+Sports games
+Basketball, soccer, golf and arcade sports.
+All Sports games
+→
+Horror games
+Dark corridors, chases and jump scares.
+All Horror games
+→
+Puzzle games
+Logic, word and physics puzzles with levels that ramp up.
+All Puzzle games
+→
+Racing games
+Cars, karts and bikes on tracks you describe.
+All Racing games
+→
+Simulation games
+Farms, cities, shops and life sims.
+All Simulation games
+→
+Or start from a template
+→
+Publish your game anywhere
+Every Rosebud game is a real web game. Share it as a link, post it on X, or take it to Steam.
+Share a link
+→
+Anyone plays it in the browser, on desktop or mobile.
+Post on X
+→
+People play your game right in the feed.
+Windows and Steam
+→
+Pro plans export a Windows build for Steam.
+Coding agents
+→
+Publish from Claude Code, Codex or Cursor in one command.
+Rosebud AI FAQ
+What is Rosebud AI?
+Rosebud AI is a browser-based platform for making, sharing and playing games, from a San Francisco company founded in 2019 and backed by Y Combinator. More than 1 million creators have made over 2.5 million games on Rosebud. You describe a game in plain language and it writes the code, art and sound for a playable 2D or 3D game, or you publish a game you built elsewhere.
+Is Rosebud AI free?
+Yes. The Free plan starts you with 10,000 credits and no credit card, and in eligible regions those credits refill every week. You can create, play, remix and share games, and upgrade whenever you need more credits or features.
+How do I make a game with AI?
+Type what your game is about in the box at the top of this page, or start from a template. Rosie asks a few quick questions, like 2D or 3D, mobile or desktop, and solo or multiplayer, then builds a first playable version. Play it, ask for changes in chat, and publish when you like it.
+Do I need to know how to code?
+No. You describe your game in plain language and Rosebud writes the code. If you do code, you can open and edit everything it generates.
+Do I need to download anything?
+No. Rosebud runs in your browser on Windows, Mac, Linux, Chromebooks and tablets, and your projects are saved in the cloud.
+What kinds of games can I make?
+2D games, 3D games powered by Three.js, and voxel worlds: RPGs, platformers, visual novels, puzzle games, sports games, multiplayer games and more.
+Is Rosebud an AI game generator or a game engine?
+Both. It generates a playable game from your prompt, and that game is a real project with a code editor, asset manager and live build that you keep improving in chat. Creators have launched games made on Rosebud on Steam and Epic Games.
+Can I make multiplayer games?
+Yes. Choose multiplayer when Rosie asks. Players can invite friends into a private room or join a public room with people online.
+Can I remix games made by other people?
+Yes. Many games on Rosebud Play are open to remix: press Remix to copy one into your own editor and change it with prompts.
+PRODUCTS
+Rosebud Game Creator
+Chat with AI Characters
+AI Character Creator
+Interactive Story Maker
+Rosebud for Educators
+AI 3D Website Builder
+Free Game Hosting
+X Playables
+Playable Ads
+AI ASSETS
+All AI Game Assets
+2D Asset Generator
+Sprite Sheet Generator
+3D Model Generator
+Skybox Generator
+AI Video Generator
+Assets for Coding Agents
+GAME DEV FEATURES
+3D Game Maker
+Vibe Coding Tool
+Visual Novel Maker
+RPG Maker
+Free Online Game Maker
+BLOG
+Rosebud AI Tutorial
+All Blog Posts
+Engineering
+COMPANY
+About Rosebud
+Pricing
+Jobs
+Terms of Service
+Privacy Policy
+Code of Ethics
+Report Abuse
+SOCIAL MEDIA
+X/Twitter
+Discord
+Reddit
+YouTube
+Email
+PRODUCTS
+▼
+Rosebud Game Creator
+Chat with AI Characters
+AI Character Creator
+Interactive Story Maker
+Rosebud for Educators
+AI 3D Website Builder
+Free Game Hosting
+X Playables
+Playable Ads
+AI ASSETS
+▼
+All AI Game Assets
+2D Asset Generator
+Sprite Sheet Generator
+3D Model Generator
+Skybox Generator
+AI Video Generator
+Assets for Coding Agents
+GAME DEV FEATURES
+▼
+3D Game Maker
+Vibe Coding Tool
+Visual Novel Maker
+RPG Maker
+Free Online Game Maker
+BLOG
+▼
+Rosebud AI Tutorial
+All Blog Posts
+Engineering
+COMPANY
+▼
+About Rosebud
+Pricing
+Jobs
+Terms of Service
+Privacy Policy
+Code of Ethics
+Report Abuse
+SOCIAL MEDIA
+▼
+X/Twitter
+Discord
+Reddit
+YouTube
+Email
+COPYRIGHT ©
+2026
+ROSEBUD AI, INC.
+ALL RIGHTS RESERVED
+English
+English
+Español
+Spanish
+Deutsch
+German
+Français
+French
+Italiano
+Italian
+Português
+Portuguese
+日本語
+Japanese
+한국어
+Korean
+Nederlands
+Dutch
+Polski
+Polish
+Türkçe
+Turkish

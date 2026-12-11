@@ -1,0 +1,284 @@
+{
+  "_id": "6ab2de498b30228bd6190b8e",
+  "id": "e-n-v-y/Qwen-Image-2.1-Fix",
+  "private": false,
+  "pipeline_tag": "text-to-image",
+  "library_name": "diffusers",
+  "tags": [
+    "diffusers",
+    "text-to-image",
+    "lora",
+    "template:diffusion-lora",
+    "base_model:Qwen/Qwen-Image-2.1",
+    "base_model:adapter:Qwen/Qwen-Image-2.1",
+    "region:us"
+  ],
+  "downloads": 6422,
+  "likes": 101,
+  "modelId": "e-n-v-y/Qwen-Image-2.1-Fix",
+  "author": "e-n-v-y",
+  "sha": "5b2c7be6ced92cc2e09f9309ad00567b3a3bb6ce",
+  "lastModified": "2026-09-22T21:07:53.000Z",
+  "gated": false,
+  "disabled": false,
+  "widgetData": [
+    {
+      "output": {
+        "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00124_.png"
+      },
+      "text": "-"
+    },
+    {
+      "output": {
+        "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00126_.png"
+      },
+      "text": "-"
+    },
+    {
+      "output": {
+        "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00125_.png"
+      },
+      "text": "-"
+    },
+    {
+      "output": {
+        "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00127_.png"
+      },
+      "text": "-"
+    },
+    {
+      "output": {
+        "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00128_.png"
+      },
+      "text": "-"
+    },
+    {
+      "output": {
+        "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00130_.png"
+      },
+      "text": "-"
+    },
+    {
+      "output": {
+        "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00131_.png"
+      },
+      "text": "-"
+    },
+    {
+      "output": {
+        "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00132_.png"
+      },
+      "text": "-"
+    },
+    {
+      "output": {
+        "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00153_.png"
+      },
+      "text": "-"
+    },
+    {
+      "output": {
+        "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00154_.png"
+      },
+      "text": "-"
+    },
+    {
+      "output": {
+        "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00155_.png"
+      },
+      "text": "-"
+    },
+    {
+      "output": {
+        "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00156_.png"
+      },
+      "text": "-"
+    },
+    {
+      "output": {
+        "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00160_.png"
+      },
+      "text": "-"
+    },
+    {
+      "output": {
+        "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00163_.png"
+      },
+      "text": "-"
+    },
+    {
+      "output": {
+        "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00167_.png"
+      },
+      "text": "-"
+    }
+  ],
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "tags": [
+      "text-to-image",
+      "lora",
+      "diffusers",
+      "template:diffusion-lora"
+    ],
+    "widget": [
+      {
+        "output": {
+          "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00124_.png"
+        },
+        "text": "-"
+      },
+      {
+        "output": {
+          "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00126_.png"
+        },
+        "text": "-"
+      },
+      {
+        "output": {
+          "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00125_.png"
+        },
+        "text": "-"
+      },
+      {
+        "output": {
+          "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00127_.png"
+        },
+        "text": "-"
+      },
+      {
+        "output": {
+          "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00128_.png"
+        },
+        "text": "-"
+      },
+      {
+        "output": {
+          "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00130_.png"
+        },
+        "text": "-"
+      },
+      {
+        "output": {
+          "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00131_.png"
+        },
+        "text": "-"
+      },
+      {
+        "output": {
+          "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00132_.png"
+        },
+        "text": "-"
+      },
+      {
+        "output": {
+          "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00153_.png"
+        },
+        "text": "-"
+      },
+      {
+        "output": {
+          "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00154_.png"
+        },
+        "text": "-"
+      },
+      {
+        "output": {
+          "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00155_.png"
+        },
+        "text": "-"
+      },
+      {
+        "output": {
+          "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00156_.png"
+        },
+        "text": "-"
+      },
+      {
+        "output": {
+          "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00160_.png"
+        },
+        "text": "-"
+      },
+      {
+        "output": {
+          "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00163_.png"
+        },
+        "text": "-"
+      },
+      {
+        "output": {
+          "url": "https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/resolve/main/images/qwen21-comparison-_00167_.png"
+        },
+        "text": "-"
+      }
+    ],
+    "base_model": "Qwen/Qwen-Image-2.1",
+    "instance_prompt": null
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "Qwen Edit 2.1 Optimal Settings.json.zip"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "images/qwen21-comparison-_00124_.png"
+    },
+    {
+      "rfilename": "images/qwen21-comparison-_00125_.png"
+    },
+    {
+      "rfilename": "images/qwen21-comparison-_00126_.png"
+    },
+    {
+      "rfilename": "images/qwen21-comparison-_00127_.png"
+    },
+    {
+      "rfilename": "images/qwen21-comparison-_00128_.png"
+    },
+    {
+      "rfilename": "images/qwen21-comparison-_00130_.png"
+    },
+    {
+      "rfilename": "images/qwen21-comparison-_00131_.png"
+    },
+    {
+      "rfilename": "images/qwen21-comparison-_00132_.png"
+    },
+    {
+      "rfilename": "images/qwen21-comparison-_00153_.png"
+    },
+    {
+      "rfilename": "images/qwen21-comparison-_00154_.png"
+    },
+    {
+      "rfilename": "images/qwen21-comparison-_00155_.png"
+    },
+    {
+      "rfilename": "images/qwen21-comparison-_00156_.png"
+    },
+    {
+      "rfilename": "images/qwen21-comparison-_00160_.png"
+    },
+    {
+      "rfilename": "images/qwen21-comparison-_00163_.png"
+    },
+    {
+      "rfilename": "images/qwen21-comparison-_00167_.png"
+    },
+    {
+      "rfilename": "qwen-image-2.1-fix-1.0-comfy.safetensors"
+    }
+  ],
+  "spaces": [
+    "Galaxydude2/dd"
+  ],
+  "createdAt": "2026-09-22T20:00:09.000Z",
+  "usedStorage": 330359614
+}

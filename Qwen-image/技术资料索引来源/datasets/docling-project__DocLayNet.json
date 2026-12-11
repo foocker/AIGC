@@ -1,0 +1,66 @@
+{
+  "_id": "63c6539f7b72f89d803366fb",
+  "id": "docling-project/DocLayNet",
+  "author": "docling-project",
+  "sha": "5656dbae459cf15b3a112d46bb6b5484cabcd2d2",
+  "lastModified": "2023-01-25T17:01:19.000Z",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "tags": [
+    "task_categories:object-detection",
+    "task_categories:image-segmentation",
+    "task_ids:instance-segmentation",
+    "annotations_creators:crowdsourced",
+    "license:other",
+    "size_categories:10K<n<100K",
+    "region:us",
+    "layout-segmentation",
+    "COCO",
+    "document-understanding",
+    "PDF"
+  ],
+  "citation": "@article{doclaynet2022,\n  title = {DocLayNet: A Large Human-Annotated Dataset for Document-Layout Analysis},  \n  doi = {10.1145/3534678.353904},\n  url = {https://arxiv.org/abs/2206.01062},\n  author = {Pfitzmann, Birgit and Auer, Christoph and Dolfi, Michele and Nassar, Ahmed S and Staar, Peter W J},\n  year = {2022}\n}",
+  "description": "DocLayNet is a human-annotated document layout segmentation dataset from a broad variety of document sources.",
+  "downloads": 972,
+  "likes": 153,
+  "cardData": {
+    "annotations_creators": [
+      "crowdsourced"
+    ],
+    "license": "other",
+    "pretty_name": "DocLayNet",
+    "size_categories": [
+      "10K<n<100K"
+    ],
+    "tags": [
+      "layout-segmentation",
+      "COCO",
+      "document-understanding",
+      "PDF"
+    ],
+    "task_categories": [
+      "object-detection",
+      "image-segmentation"
+    ],
+    "task_ids": [
+      "instance-segmentation"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": ".gitignore"
+    },
+    {
+      "rfilename": "DocLayNet.py"
+    },
+    {
+      "rfilename": "README.md"
+    }
+  ],
+  "createdAt": "2023-01-17T07:51:59.000Z",
+  "usedStorage": 0
+}

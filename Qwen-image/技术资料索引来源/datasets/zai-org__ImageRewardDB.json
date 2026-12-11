@@ -1,0 +1,165 @@
+{
+  "_id": "646a3b2a3721aab2edf4d4aa",
+  "id": "zai-org/ImageRewardDB",
+  "author": "zai-org",
+  "sha": "c493721e19e296eb615420036f2a2eed08412bb4",
+  "lastModified": "2023-06-21T06:36:29.000Z",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "tags": [
+    "task_categories:text-to-image",
+    "language:en",
+    "license:apache-2.0",
+    "size_categories:100K<n<1M",
+    "arxiv:2304.05977",
+    "region:us"
+  ],
+  "citation": "@misc{xu2023imagereward,\n      title={ImageReward: Learning and Evaluating Human Preferences for Text-to-Image Generation}, \n      author={Jiazheng Xu and Xiao Liu and Yuchen Wu and Yuxuan Tong and Qinkai Li and Ming Ding and Jie Tang and Yuxiao Dong},\n      year={2023},\n      eprint={2304.05977},\n      archivePrefix={arXiv},\n      primaryClass={cs.CV}\n}",
+  "description": "ImageRewardDB is a comprehensive text-to-image comparison dataset, focusing on text-to-image human preference. It consists of 137k pairs of expert comparisons, based on text prompts and corresponding model outputs from DiffusionDB. To build the ImageRewadDB, we design a pipeline tailored for it, establishing criteria for quantitative assessment and annotator training, optimizing labeling experience, and ensuring quality validation. \\",
+  "downloads": 9122,
+  "likes": 48,
+  "cardData": {
+    "license": "apache-2.0",
+    "task_categories": [
+      "text-to-image"
+    ],
+    "language": [
+      "en"
+    ],
+    "pretty_name": "ImageReward Dataset",
+    "size_categories": [
+      "100K<n<1M"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "ImageRewardDB.py"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "images/test/test_1.zip"
+    },
+    {
+      "rfilename": "images/test/test_2.zip"
+    },
+    {
+      "rfilename": "images/train/train_1.zip"
+    },
+    {
+      "rfilename": "images/train/train_10.zip"
+    },
+    {
+      "rfilename": "images/train/train_11.zip"
+    },
+    {
+      "rfilename": "images/train/train_12.zip"
+    },
+    {
+      "rfilename": "images/train/train_13.zip"
+    },
+    {
+      "rfilename": "images/train/train_14.zip"
+    },
+    {
+      "rfilename": "images/train/train_15.zip"
+    },
+    {
+      "rfilename": "images/train/train_16.zip"
+    },
+    {
+      "rfilename": "images/train/train_17.zip"
+    },
+    {
+      "rfilename": "images/train/train_18.zip"
+    },
+    {
+      "rfilename": "images/train/train_19.zip"
+    },
+    {
+      "rfilename": "images/train/train_2.zip"
+    },
+    {
+      "rfilename": "images/train/train_20.zip"
+    },
+    {
+      "rfilename": "images/train/train_21.zip"
+    },
+    {
+      "rfilename": "images/train/train_22.zip"
+    },
+    {
+      "rfilename": "images/train/train_23.zip"
+    },
+    {
+      "rfilename": "images/train/train_24.zip"
+    },
+    {
+      "rfilename": "images/train/train_25.zip"
+    },
+    {
+      "rfilename": "images/train/train_26.zip"
+    },
+    {
+      "rfilename": "images/train/train_27.zip"
+    },
+    {
+      "rfilename": "images/train/train_28.zip"
+    },
+    {
+      "rfilename": "images/train/train_29.zip"
+    },
+    {
+      "rfilename": "images/train/train_3.zip"
+    },
+    {
+      "rfilename": "images/train/train_30.zip"
+    },
+    {
+      "rfilename": "images/train/train_31.zip"
+    },
+    {
+      "rfilename": "images/train/train_32.zip"
+    },
+    {
+      "rfilename": "images/train/train_4.zip"
+    },
+    {
+      "rfilename": "images/train/train_5.zip"
+    },
+    {
+      "rfilename": "images/train/train_6.zip"
+    },
+    {
+      "rfilename": "images/train/train_7.zip"
+    },
+    {
+      "rfilename": "images/train/train_8.zip"
+    },
+    {
+      "rfilename": "images/train/train_9.zip"
+    },
+    {
+      "rfilename": "images/validation/validation_1.zip"
+    },
+    {
+      "rfilename": "images/validation/validation_2.zip"
+    },
+    {
+      "rfilename": "metadata-test.parquet"
+    },
+    {
+      "rfilename": "metadata-train.parquet"
+    },
+    {
+      "rfilename": "metadata-validation.parquet"
+    }
+  ],
+  "createdAt": "2023-05-21T15:39:22.000Z",
+  "usedStorage": 120210360170
+}

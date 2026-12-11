@@ -1,0 +1,32 @@
+{
+  "name": "qwen-image-reader",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "node scripts/prepare-assets.mjs && astro dev --host 127.0.0.1 --port 4322",
+    "build": "node scripts/prepare-assets.mjs && astro build && pagefind --site dist",
+    "preview": "astro preview --host 127.0.0.1 --port 4322",
+    "check": "node scripts/prepare-assets.mjs && astro check",
+    "test": "node scripts/check-site.mjs",
+    "test:browser": "playwright test"
+  },
+  "dependencies": {
+    "astro": "7.4.14",
+    "@astrojs/markdown-remark": "7.3.10",
+    "katex": "^0.18.0",
+    "rehype-katex": "^7.0.1",
+    "remark-math": "^6.0.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.0.0",
+    "cheerio": "^1.1.2",
+    "pagefind": "^1.6.0",
+    "typescript": "^5.9.3"
+  }
+}

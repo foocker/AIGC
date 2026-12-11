@@ -1,0 +1,368 @@
+Runway News | Introducing Runway App Studio
+Runway app for iPhone
+Runway app for Android
+Create anything, anytime.
+Try app
+Try app
+Creative
+Dev
+Robotics
+Research
+Resources
+Enterprise
+Pricing
+The complete creative toolkit
+Access the world's best image, video, audio, editing and language models in one place.
+Products
+Overview
+One creative workspace
+Agent
+Your 24/7 creative agent
+Runway Ads
+New
+Performance marketing engine
+App Studio
+New
+↗
+Build your own creative apps
+Pricing
+Try today, cancel anytime
+iOS app
+↗
+Android app
+↗
+Integrations
+ChatGPT plugin
+Create from ChatGPT
+MCP
+Connect Runway to your agents
+Plugins
+Runway in your creative tools
+Create
+Text to video
+Generate video from a prompt
+Text to image
+Generate any image from a prompt
+Image to video
+Bring any image to life
+Expand images
+Extend beyond the frame
+Edit with natural language
+Change any shot by describing it
+Product reshoot
+Restage any product photo
+Convert to HDR
+Grade SDR video into true HDR
+Localize content
+Adapt content for any language
+Upscale video
+Sharpen and enhance footage
+Create slides
+Turn ideas into finished decks
+The AI media platform for developers
+The best image, video, audio and real-time models from Runway and other labs
+Platform
+Explore
+↗
+Models, Model Router, Recipes and Workflows
+Models
+↗
+Runway's frontier models plus the best from other labs
+Model licensing
+License our model weights to fine-tune and self-host
+Pricing
+Usage-based
+Features
+Model Router
+↗
+The right model for each request, by rules you set
+Workflows
+Chain models and tasks into your own endpoint
+Recipes
+↗
+Pre-built endpoints for production-ready assets
+Characters
+Custom-voiced characters, ready for live interaction
+Build
+Documentation
+↗
+Praxis-1 is now available
+Robot policies built on video pretraining, starting with Praxis-1: open weights under Apache 2.0.
+Capabilities
+Praxis-1
+Open-weight frontier world action model
+Explore Praxis-1
+Overview
+Announcement
+Technical blog
+Building AI to simulate the world
+Foundational research on General World Models — systems that understand, perceive, generate, and act.
+Main
+Research News
+Publications
+RNA Sessions
+Optimization
+Video Models
+Gen-4.5
+Video generation
+Aleph 2.0
+Video modification
+Ruby
+SDR-to-HDR color grading
+Act-Two
+Motion capture
+General World Models
+Solaris
+Realtime interactive interfaces
+Characters
+Realtime video agents
+Robotics
+Toolkit for robot learning
+World Simulation
+Interactive worlds
+Resources
+Learn
+Academy
+↗
+Help Center
+↗
+Ways to Use Runway
+↗
+Stay current
+News
+Changelog
+AI Festival
+↗
+AI Summit
+↗
+Company
+About Us
+Careers
+Safety
+Verify Content Credentials
+The creative platform for enterprise teams
+The system of record for creative production — with the security, administration, and support global teams demand.
+Platform
+Runway Creative
+Runway Ads
+App Studio
+Runway Dev
+↗
+Runway MCP
+By industry
+Media and entertainment
+Marketing and advertising
+Product and design
+Gaming and interactive
+Professional services
+By use case
+Ideation and concepting
+Content creation
+Enhancement and editing
+Marketing and distribution
+Why Runway
+Security and Admin
+Model licensing
+Services and support
+↗
+Customer stories
+News and partnerships
+Enterprise Sales
+Login
+Try Runway
+Enterprises get up to 2 months of usage free. Sign by 12/31.
+See terms
+Enterprises get up to 2 months of usage free. Sign by 12/31.
+See terms
+Contact sales
+News
+/
+Company News
+Introducing Runway App Studio
+October 26, 2026
+· by
+Runway
+What You Can Build
+What Early Access Customers Are Building
+Turn Your Best Workflow Into an App
+Build Without Writing Code
+Built on Your Brand Kits, Workflows and Assets
+Share With Your Team or Anyone on Runway
+Controls for Enterprise
+Try it Today
+Contents
+What You Can Build
+What Early Access Customers Are Building
+Turn Your Best Workflow Into an App
+Build Without Writing Code
+Built on Your Brand Kits, Workflows and Assets
+Share With Your Team or Anyone on Runway
+Controls for Enterprise
+Try it Today
+Make the creative app you wish existed, for yourself or your whole team, with no coding required.
+Today, we're launching App Studio, a new, on-demand way to build custom creative software inside Runway. Describe the tool you need in plain language and App Studio builds a custom app with its own interface that generates images, video and audio using your Brand Kits and your Workflows. Use it yourself, share it with your team or publish a link anyone with a Runway account can use.
+No two teams create the same way. Every creative workflow is shaped by years of doing the work: the references your team reaches for, the models they use and the steps that turn a rough idea into something that ships to customers. Today, that knowledge usually lives in one person's prompts and settings. Whoever figures out the right model, reference and prompt becomes a power user, and everyone else either waits for them to help or gets a different result.
+With App Studio, professional creatives can turn their workflow into tools others can use, so the work is no longer limited by their own hours. Companies can turn their brand standards into software anyone on the team can use. App Studio turns years of institutional knowledge and creative expertise into a tool the whole company can run, so everyone on every team can get an on-brand asset the moment they need it.
+What You Can Build
+LLMs and coding agents have given millions of people the ability to create software on demand, but those breakthroughs haven’t yet translated to creative work. App Studio brings that same level of instant creation to anyone working with media, from brand and marketing teams to global advertisers and Hollywood studios.
+App Studio is launching with a series of built-in apps from our team. Use any of them as they are, or remix them into your own:
+Character Swap.
+Cast yourself or any character into any video. Version one spot for every market with the right talent for each, or recast a scene without reshooting it.
+AutoComp.
+Swap a product into existing footage while keeping labels and packaging accurate. Roll a single spot out across every SKU in a product line without rebuilding it each time.
+Product Portfolio.
+Drop in an image of any product and turn it into polished, professional product visuals. Go from one product photo to imagery for a launch, a catalog or an ecommerce page.
+3D Camera Control.
+Set your camera’s position and movement with precise control in 3D space. Plan shots for previz, VFX and animation, or line up the exact angle a product shot needs.
+Precise Edit.
+Mark exactly what you want changed in an image and retouch only that area. Fix one detail on an otherwise final asset without regenerating the whole thing.
+Runway Pro.
+Build your own version of Runway, set up around the way your production pipeline works. It’s one of the tools our Enterprise customers ask for most, for teams whose needs go beyond the standard Runway experience.
+You can also build custom apps for the work that only your team does:
+Bridge your 3D pipeline to AI.
+Bring your models, compositions or animatics into an app that adds texturing, lighting and lensing for fast previz or final pixels.
+Go from script to previz.
+Turn a script into storyboards, then into previz your team can review.
+Multiply a single asset.
+Upload one image and generate a full set of new variations inspired by it.
+Give every team access to the right assets.
+Build a simple interface over your workspace’s assets so brand managers can find the videos they need without chasing down production.
+What Early Access Customers Are Building
+Global architecture firm KPF used App Studio to build an app that brings its design renderings to life. Designers mark what should move in a still image, draw a camera path and get back directed video of the design.
+“KPF has always pushed what’s possible in design, and AI is part of that,” said KPF Associate Principal Andy Christoforou. “Runway’s App Studio lets us build our own AI tools around the way our teams work, so every designer in the studio can use them, not just a few specialists, all within our own environment.”
+KPF is one of many design partners that built dozens of custom apps during early access, each for work no off-the-shelf tool was made for:
+Plan a fly-through over any location.
+A film studio built an app that turns a single location photo and a drawn camera path into one continuous, cinematic move, so directors can work out a shot before anyone books a drone or helicopter.
+Localize end titles for every market.
+The same film studio translates a trailer’s on-screen text into any language while keeping the original fonts, effects and layout, so every market gets a version that matches the master.
+Match background plates to the camera.
+A production company drops in a green-screen take and gets a clean background plate that follows the original camera move frame for frame, ready to composite.
+Keep characters consistent across every shot.
+A game studio generates a matching set of shots for each character from a few reference images, all collected in a shared gallery. When a design changes, the team regenerates every shot at once.
+Create culturally accurate scenes for every region.
+A global ad agency picks a country, region and occasion and gets a scene with the right dishes, plating and table layout, each one checked against the brand’s cultural guidelines.
+Build a soundtrack library.
+A global technology company describes a creative direction and gets a full instrumental album of 8 to 12 tracks with cover art, added to a shared shelf the whole team can pull music from.
+Pull every product out of a spec.
+An accounting firm uploads a technical specification and gets every product, brand and model it names, along with the page it came from, exported to a spreadsheet.
+Turn Your Best Workflow Into an App
+If you already have an Agent session or Workflow that produces the result you want, you can turn it into an app in one click. Lock in the prompt, model chain and settings, then give teammates a simple interface with only the inputs they need. A teammate can upload a product photo and get an on-brand reshoot automatically, without needing to toggle through models or redesign prompts.
+You can also start from scratch. A marketer can describe the app they want — say, an app that turns campaign briefs into mood boards — and get a shareable version in a single session.
+Build Without Writing Code
+App Studio writes, tests and deploys every app. You keep refining it in plain language, preview each change before you publish and roll back to an earlier version whenever you need to. The code stays visible for anyone who wants to inspect it.
+As your brand evolves, your apps evolve with it. Update the workflow, references or your Brand Kit at any time, and new outputs reflect the latest direction.
+Built on Your Brand Kits, Workflows and Assets
+At launch, apps can use Runway's image, video and audio models along with your Brand Kits, Workflows, Assets and References. Every app follows the same model controls as the rest of your Runway account, and publishing requires no API keys, hosting setup or separate infrastructure.
+Share With Your Team or Anyone on Runway
+Every app is private to its creator until they choose to share it. Team and Enterprise customers can share apps with specific teammates, a project or the whole workspace. Customers on paid plans can also publish a public link: visitors see a preview you can customize, and can sign in with a Runway account to use the app on their own credits. Free users can use built-in apps and apps shared with them, and can upgrade to any paid plan to build their own.
+When someone runs an app on their own credits, the output is theirs and saves to their Assets like any other generation. App creators choose whether assets generated in their app stay private, go to a project or go to the workspace.
+Controls for Enterprise
+Apps follow your existing model controls, so a model disabled in the admin panel is disabled in every app, and users see why. Admins can turn App Studio off by workspace and decide whether public links are allowed. Every Enterprise app link requires sign-in with an existing Runway account, and admins can see App Studio usage across every app in the workspace.
+Try it Today
+App Studio is included in every paid plan with no new purchase or add-on. Building, running and hosting apps all draw from your existing Runway credit balance, and each app shows its usage so you can manage spend across your apps and your workspace. If you share an app publicly, visitors pay for their own generations. You pay only to build the app, run generations yourself and keep it hosted.
+App Studio is available to all paid plans now.
+Build your first app today
+.
+Discover more
+Company News
+Introducing Runway Ads
+Company News
+Runway Joins Claude Marketplace
+Company News
+Runway Joins the OpenAI Marketplace
+Creative
+Overview
+Agent
+Android app
+↗
+iOS app
+↗
+ChatGPT Plugin
+MCP
+Use Cases
+Pricing
+Team Plan
+Login
+Dev
+Platform
+↗
+Models
+↗
+Model Router
+↗
+Workflows
+Recipes
+↗
+Characters
+Documentation
+↗
+Pricing
+Robotics
+Overview
+Get Access
+Praxis-1
+Enterprise
+Overview
+Data Security
+Customer Stories
+For Education
+Contact Sales
+Research
+Research Hub
+Research News
+Publications
+Gen-4.5
+Aleph 2.0
+Ruby
+Act-Two
+Solaris
+Robotics
+World Simulation
+Resources
+Academy
+↗
+Help Center
+↗
+Articles
+News
+Changelog
+Meetups
+↗
+AI Video Generator
+AI Video Editor
+AI Image Generator
+Compare
+Events & Programs
+AI Festival
+↗
+AI Summit 2026
+↗
+Gen:48
+Studios
+Creative Partners Program
+Runway Builders
+Runway Rewards
+Talent Network
+↗
+Company
+About Us
+Careers
+Safety
+Verify Content Credentials
+Brand Guidelines
+Press
+Partnerships
+© 2026 Runway AI, Inc.
+/
+Terms of Use
+/
+Privacy Policy
+/
+California Notices
+/
+Your Privacy Choices
+/
+Cookie Settings
+Code of Conduct
+/
+System Status

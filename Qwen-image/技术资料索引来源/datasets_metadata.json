@@ -1,0 +1,270 @@
+[
+  {
+    "id": "WINDop/OpenGPT-4o-Image",
+    "revision": "67d8e3f87f6a3d1a0d02cf0e8981eafa686ee253",
+    "license": "apache-2.0",
+    "size": [
+      "10k<n<100k"
+    ],
+    "files": [
+      ".gitattributes",
+      "README.md",
+      "assets/editing-examples.png",
+      "assets/generation-examples.png",
+      "assets/teaser.png",
+      "editing.json",
+      "editing.tar.gz.00",
+      "editing.tar.gz.01"
+    ],
+    "intro": "---\ntask_categories:\n- text-to-image\n- image-to-image\nlanguage:\n- en\nsize_categories:\n- 10k<n<100k\ntags:\n- multimodal\n- image-generation\n- image-editing\n- gpt-4o\nlicense: apache-2.0\n---\n\n# OpenGPT-4o-Image Dataset\n\nWe introduce **OpenGPT-4o-Image**, a large-scale dataset constructed using a novel methodology that combines hierarchical task taxonomy with automated data generation. Our taxonomy not only includes fundamental capabilities such as text rendering and style control but also introduces highly practical yet challenging categories like **scientific imagery** for chemistry illustrations and **complex instruction editing** requiring simultaneous execution of multiple operations. Through an automated pipeline leveraging structured resource pools and GPT-4o, we generate 80k high-quality instruction-image pairs with controlled diversity, covering 11 major domains and 51 subtasks.\n\n[Paper](https://huggingface.co/papers/2509.24900) | [Code](https://github.com/NROwind/OpenGPT-4o-Image)\n\n<div align=center>\n<img src=\"./assets/teaser.png\"  width = \"90%\" alt=\"Teaser Image\" align=center/>\n</div>\n\nThis dataset is designed for text-to-image and image editing tasks. It is split into two main parts:\n\n*   **Text-to-Image Generation**: Generating images from textual descriptions.\n*   **Image Editing**: Modifying existing images based on instructional prompts.\n\n| Data Type               | Number of Samples |\n| :---------------------- | :---------------- |\n| Text-to-Image Generation       "
+  },
+  {
+    "id": "TIGER-Lab/OmniEdit-Filtered-1.2M",
+    "revision": "82455c6cd66db7f0e5bfce8d7a236441af59d6df",
+    "license": "mit",
+    "size": [
+      "1M<n<10M"
+    ],
+    "files": [
+      ".gitattributes",
+      "README.md",
+      "comparison.png",
+      "data/dev-00000-of-00001.parquet",
+      "data/train-00000-of-00571.parquet",
+      "data/train-00001-of-00571.parquet",
+      "data/train-00002-of-00571.parquet",
+      "data/train-00003-of-00571.parquet"
+    ],
+    "intro": "---\nlanguage:\n- en\nlicense: mit\nsize_categories:\n- 1M<n<10M\npretty_name: OmniEdit\ndataset_info:\n  features:\n  - name: omni_edit_id\n    dtype: string\n  - name: task\n    dtype: string\n  - name: src_img\n    dtype: image\n  - name: edited_img\n    dtype: image\n  - name: edited_prompt_list\n    sequence: string\n  - name: width\n    dtype: int64\n  - name: height\n    dtype: int64\n  - name: sc_score_1\n    dtype: int64\n  - name: sc_score_2\n    dtype: int64\n  - name: sc_reasoning\n    dtype: string\n  - name: pq_score\n    dtype: int64\n  - name: pq_reasoning\n    dtype: string\n  - name: o_score\n    dtype: float64\n  splits:\n  - name: dev\n    num_bytes: 1547839078.0\n    num_examples: 700\n  - name: train\n    num_bytes: 2852916299223.88\n    num_examples: 1202797\n  download_size: 2978259415518\n  dataset_size: 2854464138301.88\nconfigs:\n- config_name: default\n  data_files:\n  - split: dev\n    path: data/dev-*\n  - split: train\n    path: data/train-*\ntags:\n- image\n---\n\n\n## OmniEdit\n\nIn this paper, we present OMNI-EDIT, which is an omnipotent editor to handle seven different image editing tasks with any aspect ratio seamlessly. Our contribution is in four folds: (1) OMNI-EDIT is trained by utilizing the supervision\nfrom seven different specialist models to ensure task coverage. (2) we utilize importance sampling based on the scores provided by large multimodal models (like GPT-4o) instead of CLIP-score to improve the data quality. \n\n[📃Paper](https://tiger-ai-lab.github.io/OmniEdit/) | [🌐Website](https://"
+  },
+  {
+    "id": "osunlp/MagicBrush",
+    "revision": "6c254560879df7851233ea0fd2ae2a62764d0ef2",
+    "license": "cc-by-4.0",
+    "size": [
+      "10K<n<100K"
+    ],
+    "files": [
+      ".gitattributes",
+      "README.md",
+      "data/dev-00000-of-00004-f147d414270a90e1.parquet",
+      "data/dev-00001-of-00004-8ef3de1dc8cb8a6a.parquet",
+      "data/dev-00002-of-00004-54c4d7b0a9e49db5.parquet",
+      "data/dev-00003-of-00004-384b81a61c93b7e3.parquet",
+      "data/test-00000-of-00006.parquet",
+      "data/test-00001-of-00006.parquet"
+    ],
+    "intro": "---\nlicense: cc-by-4.0\ndataset_info:\n  features:\n  - name: img_id\n    dtype: string\n  - name: turn_index\n    dtype: int32\n  - name: source_img\n    dtype: image\n  - name: mask_img\n    dtype: image\n  - name: instruction\n    dtype: string\n  - name: target_img\n    dtype: image\n  splits:\n  - name: train\n    num_bytes: 25446150928.986\n    num_examples: 8807\n  - name: dev\n    num_bytes: 1521183444\n    num_examples: 528\n  - name: test\n    num_bytes: 3070366456\n    num_examples: 1053\n  download_size: 30197726673\n  dataset_size: 30037700828.986\nconfigs:\n- config_name: default\n  data_files:\n  - split: train\n    path: data/train-*\n  - split: dev\n    path: data/dev-*\n  - split: test\n    path: data/test-*\ntask_categories:\n- text-to-image\n- image-to-image\nlanguage:\n- en\npretty_name: MagicBrush\nsize_categories:\n- 10K<n<100K\n---\n\n\n# Dataset Card for MagicBrush\n\n## Dataset Description\n- **Homepage:** https://osu-nlp-group.github.io/MagicBrush\n- **Repository:** https://github.com/OSU-NLP-Group/MagicBrush\n- **Point of Contact:** [Kai Zhang](mailto:zhang.13253@osu.edu)\n\n### Dataset Summary\n\nMagicBrush is the first large-scale, manually-annotated instruction-guided image editing dataset covering diverse scenarios single-turn, multi-turn, mask-provided, and mask-free editing. MagicBrush comprises 10K (source image, instruction, target image) triples, which is sufficient to train large-scale image editing models.\n\nPlease check our [website](https://osu-nlp-group.github.io/MagicBrush/) to explore mor"
+  },
+  {
+    "id": "timbrooks/instructpix2pix-clip-filtered",
+    "revision": "aa665b890915f7a42f8615bee868a9f3447e178f",
+    "license": null,
+    "size": [
+      "100K<n<1M"
+    ],
+    "files": [
+      ".gitattributes",
+      "README.md",
+      "data/train-00000-of-00262-57cebf95b4a9170c.parquet",
+      "data/train-00001-of-00262-b4c37264e7cef478.parquet",
+      "data/train-00002-of-00262-b42012f7e4ae416f.parquet",
+      "data/train-00003-of-00262-beec1ad73590fbca.parquet",
+      "data/train-00004-of-00262-2feebdb2fb92f493.parquet",
+      "data/train-00005-of-00262-5ef1a4f4039851b9.parquet"
+    ],
+    "intro": "---\ndataset_info:\n  features:\n  - name: original_prompt\n    dtype: string\n  - name: original_image\n    dtype: image\n  - name: edit_prompt\n    dtype: string\n  - name: edited_prompt\n    dtype: string\n  - name: edited_image\n    dtype: image\n  splits:\n  - name: train\n    num_bytes: 130930966429.88\n    num_examples: 313010\n  download_size: 63067247926\n  dataset_size: 130930966429.88\nlanguage:\n- en\nsize_categories:\n- 100K<n<1M\n---\n# Dataset Card for InstructPix2Pix CLIP-filtered\n\n## Table of Contents\n- [Table of Contents](#table-of-contents)\n- [Dataset Description](#dataset-description)\n  - [Dataset Summary](#dataset-summary)\n  - [Supported Tasks and Leaderboards](#supported-tasks-and-leaderboards)\n  - [Languages](#languages)\n- [Dataset Structure](#dataset-structure)\n  - [Data Instances](#data-instances)\n  - [Data Fields](#data-fields)\n  - [Data Splits](#data-splits)\n- [Dataset Creation](#dataset-creation)\n  - [Curation Rationale](#curation-rationale)\n  - [Source Data](#source-data)\n  - [Annotations](#annotations)\n  - [Personal and Sensitive Information](#personal-and-sensitive-information)\n- [Considerations for Using the Data](#considerations-for-using-the-data)\n  - [Social Impact of Dataset](#social-impact-of-dataset)\n  - [Discussion of Biases](#discussion-of-biases)\n  - [Other Known Limitations](#other-known-limitations)\n- [Additional Information](#additional-information)\n  - [Dataset Curators](#dataset-curators)\n  - [Licensing Information](#licensing-information)\n  - [Citation "
+  },
+  {
+    "id": "HuggingFaceM4/TextCaps",
+    "revision": "4e7b9d3eb67b6ce54ef37ea23f276ebe21f63aa2",
+    "license": "cc-by-4.0",
+    "size": null,
+    "files": [
+      ".gitattributes",
+      "README.md",
+      "TextCaps.py"
+    ],
+    "intro": "---\nlicense: cc-by-4.0\n---\n"
+  },
+  {
+    "id": "docling-project/DocLayNet",
+    "revision": "5656dbae459cf15b3a112d46bb6b5484cabcd2d2",
+    "license": "other",
+    "size": [
+      "10K<n<100K"
+    ],
+    "files": [
+      ".gitattributes",
+      ".gitignore",
+      "DocLayNet.py",
+      "README.md"
+    ],
+    "intro": "---\nannotations_creators:\n- crowdsourced\nlicense: other\npretty_name: DocLayNet\nsize_categories:\n- 10K<n<100K\ntags:\n- layout-segmentation\n- COCO\n- document-understanding\n- PDF\ntask_categories:\n- object-detection\n- image-segmentation\ntask_ids:\n- instance-segmentation\n---\n\n# Dataset Card for DocLayNet\n\n## Table of Contents\n- [Table of Contents](#table-of-contents)\n- [Dataset Description](#dataset-description)\n  - [Dataset Summary](#dataset-summary)\n  - [Supported Tasks and Leaderboards](#supported-tasks-and-leaderboards)\n- [Dataset Structure](#dataset-structure)\n  - [Data Fields](#data-fields)\n  - [Data Splits](#data-splits)\n- [Dataset Creation](#dataset-creation)\n  - [Annotations](#annotations)\n- [Additional Information](#additional-information)\n  - [Dataset Curators](#dataset-curators)\n  - [Licensing Information](#licensing-information)\n  - [Citation Information](#citation-information)\n  - [Contributions](#contributions)\n\n## Dataset Description\n\n- **Homepage:** https://developer.ibm.com/exchanges/data/all/doclaynet/\n- **Repository:** https://github.com/DS4SD/DocLayNet\n- **Paper:** https://doi.org/10.1145/3534678.3539043\n- **Leaderboard:**\n- **Point of Contact:**\n\n### Dataset Summary\n\nDocLayNet provides page-by-page layout segmentation ground-truth using bounding-boxes for 11 distinct class labels on 80863 unique pages from 6 document categories. It provides several unique features compared to related work such as PubLayNet or DocBank:\n\n1. *Human Annotation*: DocLayNet is hand-"
+  },
+  {
+    "id": "HuggingFaceM4/WebSight",
+    "revision": "b11f8172f89c992b56ac702319e02c428cca4a4e",
+    "license": "cc-by-4.0",
+    "size": [
+      "1M<n<10M"
+    ],
+    "files": [
+      ".gitattributes",
+      "README.md",
+      "data/train-00000-of-00071-eb722b04b83e13b7.parquet",
+      "data/train-00001-of-00071-df5cc75986b4e6ff.parquet",
+      "data/train-00002-of-00071-9d21c8aebfdd8330.parquet",
+      "data/train-00003-of-00071-83f53528b74fb44b.parquet",
+      "data/train-00004-of-00071-bfbc2f1f2948d57f.parquet",
+      "data/train-00005-of-00071-0c56bff1917d8e38.parquet"
+    ],
+    "intro": "---\nlanguage:\n- en\nlicense: cc-by-4.0\nsize_categories:\n- 1M<n<10M\npretty_name: WebSight\ndataset_info:\n- config_name: v0.2\n  features:\n  - name: image\n    dtype: image\n  - name: text\n    dtype: string\n  - name: llm_generated_idea\n    dtype: string\n  splits:\n  - name: train\n    num_bytes: 368943620718.125\n    num_examples: 1922671\n  download_size: 144861710051\n  dataset_size: 368943620718.125\n- config_name: v0.1\n  features:\n  - name: image\n    dtype: image\n  - name: text\n    dtype: string\n  splits:\n  - name: train\n    num_bytes: 35386660486.65\n    num_examples: 822987\n  download_size: 31394170440\n  dataset_size: 35386660486.65\nconfigs:\n- config_name: v0.2\n  default: true\n  data_files:\n  - split: train\n    path: v0.2/train-*\n- config_name: v0.1\n  data_files:\n  - split: train\n    path: data/train-*\ntags:\n- code\n- synthetic\n---\n# Dataset Card for WebSight\n\n\n## Dataset Description\n\nWebSight is a large synthetic dataset containing HTML/CSS codes representing synthetically generated English websites, each accompanied by a corresponding screenshot.\n\nThis dataset serves as a valuable resource for tasks such as generating UI codes from a screenshot.\n\nIt comes in two versions:\n - v0.1: Websites are coded with HTML + CSS. They do not include real images.\n - v0.2: Websites are coded with HTML + Tailwind CSS. They do include real images.\n\nEssentially, here are the improvements in version v0.2, compared to version v0.1:\n- Websites include real images (related to the context of the website!!)"
+  },
+  {
+    "id": "zai-org/ImageRewardDB",
+    "revision": "c493721e19e296eb615420036f2a2eed08412bb4",
+    "license": "apache-2.0",
+    "size": [
+      "100K<n<1M"
+    ],
+    "files": [
+      ".gitattributes",
+      "ImageRewardDB.py",
+      "README.md",
+      "images/test/test_1.zip",
+      "images/test/test_2.zip",
+      "images/train/train_1.zip",
+      "images/train/train_10.zip",
+      "images/train/train_11.zip"
+    ],
+    "intro": "---\nlicense: apache-2.0\ntask_categories:\n- text-to-image\nlanguage:\n- en\npretty_name: ImageReward Dataset\nsize_categories:\n- 100K<n<1M\n---\n\n# ImageRewardDB\n\n## Dataset Description\n\n- **Homepage: https://huggingface.co/datasets/wuyuchen/ImageRewardDB** \n- **Repository: https://github.com/THUDM/ImageReward** \n- **Paper: https://arxiv.org/abs/2304.05977** \n\n### Dataset Summary\n\nImageRewardDB is a comprehensive text-to-image comparison dataset, focusing on text-to-image human preference. \nIt consists of 137k pairs of expert comparisons, based on text prompts and corresponding model outputs from DiffusionDB. \nTo build the ImageRewadDB, we design a pipeline tailored for it, establishing criteria for quantitative assessment and \nannotator training, optimizing labeling experience, and ensuring quality validation. And ImageRewardDB is now publicly available at \n[🤗 Hugging Face Dataset](https://huggingface.co/datasets/wuyuchen/ImageRewardDB).\n\nNotice: All images in ImageRewardDB are collected from DiffusionDB, and in addition, we gathered together images corresponding to the same prompt.\n\n### Languages\n\nThe text in the dataset is all in English.\n\n### Four Subsets\n\nConsidering that the ImageRewardDB contains a large number of images, we provide four subsets in different scales to support different needs.\nFor all subsets, the validation and test splits remain the same. The validation split(1.10GB) contains 412 prompts and 2.6K images(7.32K pairs) and \nthe test(1.16GB) split contains 466 p"
+  },
+  {
+    "id": "pickapic-anonymous/pickapic_v2",
+    "error": "401 Client Error: Unauthorized for url: https://huggingface.co/api/datasets/pickapic-anonymous/pickapic_v2"
+  },
+  {
+    "id": "zeyuanyin/Dome-Objaverse",
+    "revision": "d45c6d047679d1505a3fe65adecf36d7127f9433",
+    "license": "cc-by-4.0",
+    "size": [
+      "10K<n<100K"
+    ],
+    "files": [
+      ".gitattributes",
+      "README.md",
+      "dome_objaverse/0/10010.parquet",
+      "dome_objaverse/0/10013.parquet",
+      "dome_objaverse/0/10016.parquet",
+      "dome_objaverse/0/10017.parquet",
+      "dome_objaverse/0/10032.parquet",
+      "dome_objaverse/0/10036.parquet"
+    ],
+    "intro": "---\nlicense: cc-by-4.0\ntask_categories:\n  - image-to-3d\n  - text-to-3d\ntags:\n  - 3d\n  - multi-view\n  - objaverse\n  - gobjaverse\n  - rendering\nsize_categories:\n  - 10K<n<100K\nviewer: false\n---\n\n<div align=\"center\">\n\n# Dome-Objaverse\n\n### Multi-view renders of 83,296 Objaverse objects — 48 views each, on a camera dome of 4 elevations &times; 12 azimuths.\n\n<p align=\"center\">\n  <a href=\"https://huggingface.co/datasets/zeyuanyin/Dome-Objaverse\"><img src=\"https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-FFD21E?style=for-the-badge&logoColor=black\" alt=\"Hugging Face Dataset\"></a>\n  &nbsp;&nbsp;\n  <a href=\"https://zeyuanyin.github.io/Dome-Objaverse/\"><img src=\"https://img.shields.io/badge/%F0%9F%8C%90%20Viewer%20Website-Online%20Demo-2f6df6?style=for-the-badge\" alt=\"Viewer Website\"></a>\n  &nbsp;&nbsp;\n  <a href=\"https://github.com/zeyuanyin/Dome-Objaverse\"><img src=\"https://img.shields.io/badge/GitHub-Code-181717?style=for-the-badge&logo=github\" alt=\"GitHub Code\"></a>\n</p>\n\n[![Stepping through all 48 views beside the camera that took each one](https://raw.githubusercontent.com/zeyuanyin/Dome-Objaverse/main/web/assets/spin.gif)](https://zeyuanyin.github.io/Dome-Objaverse/#object=0/10228&split=dome_objaverse)\n\n*The 48 views in order: three azimuth rings at elevations 0°, 30° and 60°, plus a top-down ring at 90°. The highlighted camera on the dome is the one that took the image on the left.*\n\n</div>\n\n---\n\nRendering is the computationally demanding bottleneck of multi-vi"
+  },
+  {
+    "id": "ML-Intern-lab/doodle-in-pairs",
+    "revision": "ff445de876823a358ca67252c3e8f8043a921d87",
+    "license": null,
+    "size": null,
+    "files": [
+      ".gitattributes",
+      "build_scripts/__pycache__/build_inputs.cpython-312.pyc",
+      "build_scripts/__pycache__/build_plan.cpython-312.pyc",
+      "build_scripts/__pycache__/scribble.cpython-312.pyc",
+      "build_scripts/baselines.py",
+      "build_scripts/bootstrap_full_eval.py",
+      "build_scripts/bootstrap_ood_only.py",
+      "build_scripts/bootstrap_vote_ood.py"
+    ],
+    "intro": ""
+  },
+  {
+    "id": "akhaliq/qwen21-multiple-angles-train-v2",
+    "revision": "e445e9226674a1e697055f5d69d874bbe72a0d2a",
+    "license": "cc-by-4.0",
+    "size": [
+      "10K<n<100K"
+    ],
+    "files": [
+      ".gitattributes",
+      "README.md",
+      "data/train-00000.parquet",
+      "data/train-00001.parquet",
+      "data/train-00002.parquet",
+      "data/train-00003.parquet",
+      "data/train-00004.parquet",
+      "data/train-00005.parquet"
+    ],
+    "intro": "---\nlicense: cc-by-4.0\ntask_categories:\n  - image-to-image\ntags:\n  - qwen-image-2.1\n  - lora\n  - multiple-angles\n  - camera-control\n  - dome-objaverse\nsize_categories:\n  - 10K<n<100K\n---\n# Qwen-Image-2.1 Multiple-Angles training pairs — v2\n\n**16,670** image-edit pairs in 18 parquet shards\n(columns: `input_png`, `target_png`, `caption`, `source`).\n\nv2 expands [v1](https://huggingface.co/datasets/akhaliq/qwen21-multiple-angles-train-v1)\n(5,028 pairs, 2,514 objects) on the axis v1 was weakest: subject diversity, especially\ncharacters and creatures.\n\n| Source | Shards | Objects | Pairs | License |\n|---|---|---|---|---|\n| [zeyuanyin/Dome-Objaverse](https://huggingface.co/datasets/zeyuanyin/Dome-Objaverse) 48-view dome renders, category-filtered toward characters/creatures via Cap3D captions | `train-0000{0-9}` | 4,688 | 9,376 | renders CC-BY-4.0 (source meshes carry their own licenses — see Dome-Objaverse README) |\n| [Linzhan/Objaverse-XL-Rigged-Animated-Renders](https://huggingface.co/datasets/Linzhan/Objaverse-XL-Rigged-Animated-Renders) rest-pose grids of rigged characters/creatures, **filtered to permissive upstream licenses** (CC-BY / CC-BY-SA / CC0 / public domain only, verified per-asset via allenai/objaverse metadata) | `train-0002{0-3}` | ~1,986 | 3,952 | per-asset, filtered permissive |\n| Dome objects composited on **real Unsplash backgrounds** + background-reconstruction pairs (v2.1 lever: the synthetic-studio domain gap) | `train-0003{0-3}` | 1,114 | 3,342 | background"
+  },
+  {
+    "id": "akhaliq/qwen21-next-scene-train",
+    "revision": "a8acf0eeda0d7305db53ab85d2b6abf5144e5af6",
+    "license": null,
+    "size": null,
+    "files": [
+      ".gitattributes",
+      "control/000001.jpg",
+      "control/000002.jpg",
+      "control/000003.jpg",
+      "control/000004.jpg",
+      "control/000005.jpg",
+      "control/000006.jpg",
+      "control/000007.jpg"
+    ],
+    "intro": ""
+  },
+  {
+    "id": "Qwen/Qwen-Image-Bench",
+    "revision": "d2493deb153b020cf169c7e3f57d15e4dd697038",
+    "license": "apache-2.0",
+    "size": [
+      "1K<n<10K"
+    ],
+    "files": [
+      ".gitattributes",
+      "README.md",
+      "assets/figure_1_overall.png",
+      "assets/figure_2_l1_ranking.png",
+      "assets/figure_3_variance.png",
+      "assets/heatmap.png",
+      "assets/show_case.png",
+      "backends/__init__.py"
+    ],
+    "intro": "---\nlicense: apache-2.0\ntask_categories:\n  - image-to-text\nlanguage:\n  - en\n  - zh\nsize_categories:\n  - 1K<n<10K\ntags:\n  - text-to-image\n  - image-generation\n  - benchmark\n  - evaluation\nconfigs:\n  - config_name: default\n    data_files:\n      - split: test\n        path: qwen_image_bench_hf_v0518.jsonl\n---\n\n# Qwen-Image-Bench\n\n<p align=\"center\">\n  <a href=\"http://arxiv.org/abs/2605.28091\"><img src=\"https://img.shields.io/badge/Paper-arXiv-b31b1b?logo=arxiv\" alt=\"Paper\"></a>\n  <a href=\"https://github.com/QwenLM/Qwen-Image-Bench\"><img src=\"https://img.shields.io/badge/GitHub-Repo-blue?logo=github\" alt=\"GitHub\"></a>\n  <a href=\"https://huggingface.co/Qwen/Qwen-Image-Bench\"><img src=\"https://img.shields.io/badge/Judge_Model-HuggingFace-ffd21e?logo=huggingface\" alt=\"Model\"></a>\n  <a href=\"https://www.modelscope.cn/models/Qwen/Qwen-Image-Bench\"><img src=\"https://img.shields.io/badge/Judge_Model-ModelScope-624aff?logo=data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB2ZXJzaW9uPSIxLjEiIHdpZHRoPSIyNCIgaGVpZ2h0PSIxNCIgdmlld0JveD0iMCAwIDI0IDE0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGl0bGU+TW9kZWxTY29wZSBCYWRnZTwvdGl0bGU+CjxnIGZpbGw9Im5vbmUiIGZpbGwtcnVsZT0iZXZlbm9kZCI+CjxnIGZpbGwtcnVsZT0ibm9uemVybyI+CjxwYXRoIGQ9Im0wIDIuNjY3aDIuNjY3djIuNjY3aC0yLjY2N3YtMi42Njd6bTggMi42NjZoMi42Njd2Mi42NjdoLTIuNjY3di0yLjY2N3oiIGZpbGw9IiMzNkNFRDAiLz4KPHBhdGggZD0ibTAgNS4zMzNoMi42Njd2Mi42NjdoLTIuNjY3di0yLjY2N3ptMi42NjcgMi42NjdoMi42NjZ2Mi42NjdoMi42Njd2Mi42NjZoLTUuMzM"
+  },
+  {
+    "id": "stepfun-ai/GEdit-Bench",
+    "revision": "50766778e2a737474c7e9bdf84cdce82c3ea3f4f",
+    "license": "mit",
+    "size": null,
+    "files": [
+      ".gitattributes",
+      "README.md",
+      "data-00000-of-00009.arrow",
+      "data-00001-of-00009.arrow",
+      "data-00002-of-00009.arrow",
+      "data-00003-of-00009.arrow",
+      "data-00004-of-00009.arrow",
+      "data-00005-of-00009.arrow"
+    ],
+    "intro": "---\nlicense: mit\ntask_categories:\n- image-to-image\n---\n\nDataset for [Step1X-Edit: A Practical Framework for General Image Editing](https://arxiv.org/abs/2504.17761).\n\nThis dataset is a new benchmark, grounded in real-world usages is developed to support more authentic and comprehensive evaluation of image editing models.\n\n[Code](https://github.com/stepfun-ai/Step1X-Edit)"
+  },
+  {
+    "id": "X-Omni/LongText-Bench",
+    "revision": "429e30e9c1e0dea535038ae4238ea6ec42823098",
+    "license": "apache-2.0",
+    "size": [
+      "n<1K"
+    ],
+    "files": [
+      ".gitattributes",
+      "README.md",
+      "text_prompts.jsonl",
+      "text_prompts_zh.jsonl"
+    ],
+    "intro": "---\nlicense: apache-2.0\ntask_categories:\n- text-to-image\nlanguage:\n- en\n- zh\nsize_categories:\n- n<1K\n---\n\n# 📊Dataset Card for LongText-Bench\n\nLongText-Bench, proposed in [X-Omni](https://arxiv.org/pdf/2507.22058), focuses on evaluating the performance on rendering longer texts in both English and Chinese.\n\n\n## Leaderboard\n| Method           | Open-source | Avg.    | English | Chinese |\n|:-----------------|:-----------:|:-------:|:-------:|:-------:|\n| Seedream 3.0     |             | 0.887   | 0.896   | 0.878   |\n| X-Omni           | ✓           | 0.857   | 0.900   | 0.814   |\n| GPT-4o           |             | 0.788   | 0.956   | 0.619   |\n| BAGEL            | ✓           | 0.342   | 0.373   | 0.310   |\n| OmniGen2         | ✓           | 0.310   | 0.561   | 0.059   |\n| FLUX.1-dev       | ✓           | 0.306   | 0.607   | 0.005   |\n| Kolors 2.0       |             | 0.294   | 0.258   | 0.329   |\n| HiDream-I1-Full  | ✓           | 0.284   | 0.543   | 0.024   |\n| BLIP3-o          | ✓           | 0.020   | 0.021   | 0.018   |\n| Janus-Pro        | ✓           | 0.013   | 0.019   | 0.006   |\n| Show-o2          | ✓           | 0.004   | 0.006   | 0.002   |\n\n\n## Prompts Construction\n\nPrompts in the LongText-Bench are meticulously curated through an automatic pipeline with manual post-review. In the first step, we define 8 common scenarios featuring text-rich contexts, including signboards, objects with labels, printed materials, web pages, slides, posters, captions, and dialogues. S"
+  }
+]

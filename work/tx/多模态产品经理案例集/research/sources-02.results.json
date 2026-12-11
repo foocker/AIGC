@@ -1,0 +1,156 @@
+[
+  {
+    "id": "childbook-home",
+    "url": "https://www.childbook.ai/",
+    "accessed_at": "2026-12-10T10:18:38.488063+08:00",
+    "status": 200,
+    "final_url": "https://www.childbook.ai/",
+    "sha256": "599070a522afea5a98a20e0e4f7ee652960f2a57288956713a3732e2eda0abd2",
+    "title": "AI Children’s Book Creator | Personalized Books with Consistent Characters | Childbook.ai",
+    "chars": 7148,
+    "text_file": "childbook-home.txt"
+  },
+  {
+    "id": "childbook-pricing",
+    "url": "https://www.childbook.ai/pricing",
+    "accessed_at": "2026-12-10T10:18:38.488063+08:00",
+    "status": 404,
+    "final_url": "https://www.childbook.ai/pricing",
+    "sha256": "a12269b80063de668d150e4db8c63de48f58bcfe5ae303b0ec3686967c14bc69",
+    "title": "404: This page could not be found",
+    "chars": 77,
+    "text_file": "childbook-pricing.txt"
+  },
+  {
+    "id": "firefly-home",
+    "url": "https://www.adobe.com/products/firefly.html",
+    "accessed_at": "2026-12-10T10:18:38.488063+08:00",
+    "status": 403,
+    "final_url": "https://www.adobe.com/products/firefly.html",
+    "sha256": "e8e57a0e634a1e447c690560f5f5783127565fad47f5af4fa2acdff3da3d51ac",
+    "title": "Access Denied",
+    "chars": 228,
+    "text_file": "firefly-home.txt"
+  },
+  {
+    "id": "firefly-reference",
+    "url": "https://helpx.adobe.com/firefly/web/generate-images-with-text-to-image/customize-generated-images/match-image-composition-to-reference-image.html",
+    "accessed_at": "2026-12-10T10:18:38.488063+08:00",
+    "status": 403,
+    "final_url": "https://helpx.adobe.com/firefly/web/generate-images-with-text-to-image/customize-generated-images/match-image-composition-to-reference-image.html",
+    "sha256": "e5491b2f91219801d25997611ea539dc813b59c9deadf557f84dc3de3aba3dfc",
+    "title": "Access Denied",
+    "chars": 330,
+    "text_file": "firefly-reference.txt"
+  },
+  {
+    "id": "express-home",
+    "url": "https://www.adobe.com/express/",
+    "accessed_at": "2026-12-10T10:18:38.489064+08:00",
+    "status": 403,
+    "final_url": "https://www.adobe.com/express/",
+    "sha256": "c65e22002c0c37c05fc8a04ad6b3dbd45f3a7e85e430bc6e81c7671b5c18af1b",
+    "title": "Access Denied",
+    "chars": 215,
+    "text_file": "express-home.txt"
+  },
+  {
+    "id": "express-mobile",
+    "url": "https://www.adobe.com/express/feature/mobile",
+    "accessed_at": "2026-12-10T10:18:38.489064+08:00",
+    "status": 403,
+    "final_url": "https://www.adobe.com/express/feature/mobile",
+    "sha256": "f61f49d56ec961e85dacbcbd4977bd8c043aa0d4bcd31de94fb779c496309d60",
+    "title": "Access Denied",
+    "chars": 229,
+    "text_file": "express-mobile.txt"
+  },
+  {
+    "id": "canva-magic",
+    "url": "https://www.canva.com/magic/",
+    "accessed_at": "2026-12-10T10:18:39.649133+08:00",
+    "status": 403,
+    "final_url": "https://www.canva.com/magic/",
+    "sha256": "d0d782219eb1a1db40c530c73ac37d0c1ec80a10598d4b51291d0b4e95316b7c",
+    "title": "Canva",
+    "chars": 150,
+    "text_file": "canva-magic.txt"
+  },
+  {
+    "id": "canva-pricing",
+    "url": "https://www.canva.com/pricing/",
+    "accessed_at": "2026-12-10T10:18:39.677243+08:00",
+    "status": 403,
+    "final_url": "https://www.canva.com/pricing/",
+    "sha256": "2d8ad9eaa67e8e3a54c80f3bf106affd8e162b9216c18eca32feaf6b89ba467f",
+    "title": "Canva",
+    "chars": 150,
+    "text_file": "canva-pricing.txt"
+  },
+  {
+    "id": "rosebud-home",
+    "url": "https://rosebud.ai/",
+    "accessed_at": "2026-12-10T10:18:39.978956+08:00",
+    "status": 200,
+    "final_url": "https://rosebud.ai/",
+    "sha256": "692cf2201a763dd82693efc9ae4b7ee94b03131aeedf62862088bc9387ee6e39",
+    "title": "Rosebud AI | Create Games with AI",
+    "chars": 5579,
+    "text_file": "rosebud-home.txt"
+  },
+  {
+    "id": "rosebud-pricing",
+    "url": "https://rosebud.ai/pricing",
+    "accessed_at": "2026-12-10T10:18:40.130816+08:00",
+    "status": 200,
+    "final_url": "https://rosebud.ai/pricing",
+    "sha256": "afed5cf9ed742eb12c5d7192c43a9f17444e6ce5f803e2a8e97f33cdd562422e",
+    "title": "Rosebud AI Pricing: Free Plan, Credits & Plans",
+    "chars": 6678,
+    "text_file": "rosebud-pricing.txt"
+  },
+  {
+    "id": "gamma-home",
+    "url": "https://gamma.app/",
+    "accessed_at": "2026-12-10T10:18:40.367401+08:00",
+    "status": 403,
+    "final_url": "https://gamma.app/",
+    "sha256": "10e6c3a6c191765c00d860e9d7de9a929dca0b793eec35060d28c6b93e8700dd",
+    "title": "",
+    "chars": 16,
+    "text_file": "gamma-home.txt"
+  },
+  {
+    "id": "gamma-pricing",
+    "url": "https://gamma.app/pricing",
+    "accessed_at": "2026-12-10T10:18:40.751524+08:00",
+    "status": 403,
+    "final_url": "https://gamma.app/pricing",
+    "sha256": "a430e93ac0d3fa5da7b6826a506b9771b62ddb50dadc0ba9049408a0ff3bc3bf",
+    "title": "",
+    "chars": 16,
+    "text_file": "gamma-pricing.txt"
+  },
+  {
+    "id": "lovart-home",
+    "url": "https://www.lovart.ai/",
+    "accessed_at": "2026-12-10T10:18:41.972258+08:00",
+    "status": 200,
+    "final_url": "https://www.lovart.ai/",
+    "sha256": "70d18bfa70a82560d3ff57efdc4298681e17a27afbfef8eaa38c41daaabce57b",
+    "title": "Lovart – World's First AI Design Agent | Create Pro Designs in Minutes",
+    "chars": 458,
+    "text_file": "lovart-home.txt"
+  },
+  {
+    "id": "lovart-pricing",
+    "url": "https://www.lovart.ai/pricing",
+    "accessed_at": "2026-12-10T10:18:42.013116+08:00",
+    "status": 200,
+    "final_url": "https://www.lovart.ai/pricing",
+    "sha256": "312e360c572c096e7ea31b6ad072d84b4da81332f4c351efb93ee23b77df2b9e",
+    "title": "Lovart AI Pricing Plans 2026 | Free & Pro AI Design Agent",
+    "chars": 6295,
+    "text_file": "lovart-pricing.txt"
+  }
+]

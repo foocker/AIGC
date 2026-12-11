@@ -1,0 +1,61 @@
+{
+  "_id": "6ae4a8c2b38a9e1f3294c619",
+  "id": "nomadoor/qwen-image-2.1-360-panorama-outpaint-lora",
+  "private": false,
+  "library_name": "diffusers",
+  "tags": [
+    "diffusers",
+    "lora",
+    "qwen-image",
+    "image-editing",
+    "panorama",
+    "360",
+    "equirectangular",
+    "base_model:Qwen/Qwen-Image-2.1",
+    "base_model:adapter:Qwen/Qwen-Image-2.1",
+    "license:other",
+    "region:us"
+  ],
+  "downloads": 1901,
+  "likes": 6,
+  "modelId": "nomadoor/qwen-image-2.1-360-panorama-outpaint-lora",
+  "author": "nomadoor",
+  "sha": "e559d4437d9d4a997f21a98713d501c8743cce1d",
+  "lastModified": "2026-10-30T14:34:50.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "other",
+    "license_name": "qwen-research",
+    "license_link": "https://huggingface.co/Qwen/Qwen-Image-2.1",
+    "base_model": "Qwen/Qwen-Image-2.1",
+    "library_name": "diffusers",
+    "tags": [
+      "lora",
+      "qwen-image",
+      "image-editing",
+      "panorama",
+      "360",
+      "equirectangular"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "LICENSE.md"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "qwen_image_2_1_360_panorama_outpaint_lora_v0_1.safetensors"
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2026-10-30T14:25:06.000Z",
+  "usedStorage": 159435984
+}

@@ -1,0 +1,598 @@
+[
+  {
+    "text": "Higgsfield",
+    "href": "/"
+  },
+  {
+    "text": "Home",
+    "href": "/"
+  },
+  {
+    "text": "Image",
+    "href": "/ai/image"
+  },
+  {
+    "text": "Video",
+    "href": "/ai/video"
+  },
+  {
+    "text": "Audio",
+    "href": "/audio"
+  },
+  {
+    "text": "MCP",
+    "href": "/mcp"
+  },
+  {
+    "text": "Agentic",
+    "href": "/supercomputer"
+  },
+  {
+    "text": "Studios",
+    "href": "/generate"
+  },
+  {
+    "text": "Community",
+    "href": "/community"
+  },
+  {
+    "text": "Contests",
+    "href": "/community/contests"
+  },
+  {
+    "text": "Arena",
+    "href": "/arena"
+  },
+  {
+    "text": "Learn",
+    "href": "/academy"
+  },
+  {
+    "text": "Enterprise",
+    "href": "https://higgsfield.ai/enterprise"
+  },
+  {
+    "text": "",
+    "href": "https://higgsfield.ai/enterprise"
+  },
+  {
+    "text": "Pricing",
+    "href": "/pricing"
+  },
+  {
+    "text": "Open Nano Banana 3.0",
+    "href": "https://higgsfield.ai/ai/image?model=nano-banana-3"
+  },
+  {
+    "text": "Open Nano Banana 3.0",
+    "href": "https://higgsfield.ai/ai/image?model=nano-banana-3"
+  },
+  {
+    "text": "Open Prompt Battle $500,000 Hackathon",
+    "href": "https://higgsfield.ai/contests/arena"
+  },
+  {
+    "text": "Open Prompt Battle $500,000 Hackathon",
+    "href": "https://higgsfield.ai/contests/arena"
+  },
+  {
+    "text": "Open RUN:TIME $500,000 Hackathon",
+    "href": "https://higgsfield.ai/contests/runtime-contest"
+  },
+  {
+    "text": "Open RUN:TIME $500,000 Hackathon",
+    "href": "https://higgsfield.ai/contests/runtime-contest"
+  },
+  {
+    "text": "Open Higgsfield Isekai",
+    "href": "https://higgsfield.ai/ai/video?model=isekai"
+  },
+  {
+    "text": "Open Higgsfield Isekai",
+    "href": "https://higgsfield.ai/ai/video?model=isekai"
+  },
+  {
+    "text": "Seedance 2.5 The most advanced video model 4K",
+    "href": "/ai/video?model=seedance_2_5&resolution=1080p"
+  },
+  {
+    "text": "Seed Audio 1.5 Audio for video, 6 voices and translation New",
+    "href": "/audio?voiceMode=voiceover&audioModel=seed_audio_1_5"
+  },
+  {
+    "text": "Higgsfield Genjutsu One video, many versions Trending",
+    "href": "/ai/video?model=genjutsu"
+  },
+  {
+    "text": "Higgsfield Editing Room Change the angle, light and camera of any video",
+    "href": "/editing-room"
+  },
+  {
+    "text": "Higgsfield MCP for Claude Generate images and videos in Claude",
+    "href": "/mcp?tab=claude"
+  },
+  {
+    "text": "Supercomputer Agent powered by Fable 5.2",
+    "href": "/supercomputer?model=anthropic/claude-opus-5-5"
+  },
+  {
+    "text": "Connect Higgsfield MCP",
+    "href": "/mcp?tab=claude"
+  },
+  {
+    "text": "Explore use cases",
+    "href": "/mcp?tab=claude#workflows"
+  },
+  {
+    "text": "",
+    "href": "https://higgsfield.ai/@higgsfield.studio/blogs/claude-fable-5-2-built-a-dragon-riding-game-play-it-free"
+  },
+  {
+    "text": "",
+    "href": "https://higgsfield.ai/@higgsfield.studio/blogs/one-claude-operator-ten-helpers-how-the-torqk-launch-film-was-made"
+  },
+  {
+    "text": "",
+    "href": "https://higgsfield.ai/@higgsfield.studio/blogs/how-we-built-a-transparent-glass-head-in-3d-with-claude-and-one-360-video"
+  },
+  {
+    "text": "",
+    "href": "https://higgsfield.ai/@higgsfield.studio/blogs/build-a-browser-mmo-with-claude-fable-5-2"
+  },
+  {
+    "text": "",
+    "href": "https://higgsfield.ai/@higgsfield.studio/blogs/a-931-part-jet-that-builds-itself-photoreal-3d-assembly-written-entirely-in-code"
+  },
+  {
+    "text": "",
+    "href": "https://higgsfield.ai/@higgsfield.studio/blogs/houndkeeperfable-5-2-made-an-animated-short-entirely-in-code"
+  },
+  {
+    "text": "",
+    "href": "https://higgsfield.ai/@higgsfield.studio/blogs/how-to-model-in-blender-with-claude-and-render-on-higgsfield-gpu"
+  },
+  {
+    "text": "",
+    "href": "https://higgsfield.ai/@higgsfield.studio/blogs/from-code-to-cartoon-how-claude-built-a-3-minute-film"
+  },
+  {
+    "text": "See all",
+    "href": "/mcp?tab=claude#workflows"
+  },
+  {
+    "text": "Higgsfield Shorts Studio",
+    "href": "/shorts-studio"
+  },
+  {
+    "text": "View all presets",
+    "href": "/shorts-studio"
+  },
+  {
+    "text": "Higgsfield Genjutsu by Community",
+    "href": "/higgsfield-genjutsu-presets"
+  },
+  {
+    "text": "Start generating",
+    "href": "/ai/video?model=genjutsu"
+  },
+  {
+    "text": "Learn more",
+    "href": "/genjutsu"
+  },
+  {
+    "text": "View all presets",
+    "href": "/higgsfield-genjutsu-presets"
+  },
+  {
+    "text": "",
+    "href": "/@noubir/projects/murderer-music-video"
+  },
+  {
+    "text": "",
+    "href": "/@r4ijen/projects/@id__1f2ff992-0651-47b2-b37d-75d563d16ba1"
+  },
+  {
+    "text": "",
+    "href": "/@alpius/projects/@id__85b601ec-63fd-4abc-9e13-72a4654d98c0"
+  },
+  {
+    "text": "",
+    "href": "/@corailcreation/projects/@id__7455f09f-e452-4b66-850c-c8c1725b0edd"
+  },
+  {
+    "text": "",
+    "href": "/@bp180theater/projects/bp180-envelope"
+  },
+  {
+    "text": "",
+    "href": "/@deanroberts/projects/the-monster-in-my-wardrobe"
+  },
+  {
+    "text": "",
+    "href": "/@filippo_di_primio/projects/9091-ai-film-festival"
+  },
+  {
+    "text": "",
+    "href": "/@treeswallowproductions/projects/pining-for-yesterday"
+  },
+  {
+    "text": "",
+    "href": "/@thomasdeoliveira/projects/trapped"
+  },
+  {
+    "text": "",
+    "href": "/@elijahk/projects/why-do-all-maps-lie"
+  },
+  {
+    "text": "",
+    "href": "/@chillucci/projects/@id__a1cfcb6e-e77c-44ca-af84-001f0f51a2c6"
+  },
+  {
+    "text": "",
+    "href": "/@one94our/projects/@id__ebe72d42-8869-4b67-841f-a1c5bbeccdf0"
+  },
+  {
+    "text": "Explore community",
+    "href": "/community"
+  },
+  {
+    "text": "Seedance 2.5",
+    "href": "/seedance-2-5-community"
+  },
+  {
+    "text": "View all of Seedance 2.5",
+    "href": "/seedance-2-5-community"
+  },
+  {
+    "text": "AI Video",
+    "href": "/ai-video"
+  },
+  {
+    "text": "AI Video Effects",
+    "href": "/effects"
+  },
+  {
+    "text": "AI Image to Video",
+    "href": "/image-to-video-ai"
+  },
+  {
+    "text": "AI Text to Video",
+    "href": "/text-to-video-ai"
+  },
+  {
+    "text": "AI Video Editor",
+    "href": "/ai-video-editor"
+  },
+  {
+    "text": "Shorts Studio",
+    "href": "https://higgsfield.ai/shorts-studio-intro"
+  },
+  {
+    "text": "Faceless Studio",
+    "href": "https://higgsfield.ai/faceless-studio-intro"
+  },
+  {
+    "text": "AI Explainer",
+    "href": "https://higgsfield.ai/explainer-intro"
+  },
+  {
+    "text": "AI Image",
+    "href": "/ai-image"
+  },
+  {
+    "text": "Edit Image",
+    "href": "/layers?model=nano_banana_pro_inpaint"
+  },
+  {
+    "text": "Inpaint",
+    "href": "/image-editing"
+  },
+  {
+    "text": "AI Image Upscaler",
+    "href": "/ai-image-upscaler"
+  },
+  {
+    "text": "AI Video Upscaler",
+    "href": "/ai-video-upscaler"
+  },
+  {
+    "text": "Mixed Media",
+    "href": "/mixed-media-intro"
+  },
+  {
+    "text": "AI Face Swap",
+    "href": "/apps/face-swap"
+  },
+  {
+    "text": "AI Influencer",
+    "href": "/ai-influencer"
+  },
+  {
+    "text": "Apps",
+    "href": "/apps"
+  },
+  {
+    "text": "Seedance 2.5",
+    "href": "/seedance/2.5"
+  },
+  {
+    "text": "Seedance 2.0",
+    "href": "/seedance/2.0"
+  },
+  {
+    "text": "Kling 4.0",
+    "href": "/kling-4-0-intro"
+  },
+  {
+    "text": "HappyWan",
+    "href": "/happy-wan"
+  },
+  {
+    "text": "Veo 3.1",
+    "href": "/veo3.1"
+  },
+  {
+    "text": "MAGI-2",
+    "href": "/magi-2-intro"
+  },
+  {
+    "text": "Wan 3.0",
+    "href": "/wan-ai-video"
+  },
+  {
+    "text": "Grok Imagine 1.5",
+    "href": "/grok-imagine-1.5"
+  },
+  {
+    "text": "Gemini Omni Flash",
+    "href": "/gemini-omni-flash"
+  },
+  {
+    "text": "MiniMax H3",
+    "href": "/minimax/h3"
+  },
+  {
+    "text": "Nano Banana 3",
+    "href": "/nano-banana/3"
+  },
+  {
+    "text": "GPT Image 2.6",
+    "href": "/chatgpt-image-2-6"
+  },
+  {
+    "text": "Seedream 5.5",
+    "href": "/blog/seedream-5-5-higgsfield"
+  },
+  {
+    "text": "Flux 3.1 Image",
+    "href": "/blog/flux-3-higgsfield"
+  },
+  {
+    "text": "Kling Image 4.0",
+    "href": "/kling-4-0-intro"
+  },
+  {
+    "text": "Ideogram 4.6",
+    "href": "/ideogram-4-5-intro"
+  },
+  {
+    "text": "Cinema Studio",
+    "href": "/cinematic-video-generator"
+  },
+  {
+    "text": "Short Drama",
+    "href": "/short-drama"
+  },
+  {
+    "text": "Ads Studio",
+    "href": "/ads-studio-intro"
+  },
+  {
+    "text": "Marketing Studio",
+    "href": "/marketing-studio-intro"
+  },
+  {
+    "text": "Lipsync Studio",
+    "href": "/lipsync-studio"
+  },
+  {
+    "text": "Higgsfield Popcorn",
+    "href": "/storyboard-generator"
+  },
+  {
+    "text": "Higgsfield Canvas",
+    "href": "/canvas-intro"
+  },
+  {
+    "text": "Higgsfield Mangaka",
+    "href": "/mangaka-intro"
+  },
+  {
+    "text": "Higgsfield Genjutsu",
+    "href": "/genjutsu"
+  },
+  {
+    "text": "Higgsfield Isekai",
+    "href": "/isekai-intro"
+  },
+  {
+    "text": "Soul 2.0",
+    "href": "/soul-intro"
+  },
+  {
+    "text": "Soul ID Character",
+    "href": "/character"
+  },
+  {
+    "text": "Soul Cinema",
+    "href": "/soul-cinema"
+  },
+  {
+    "text": "Supercomputer",
+    "href": "/supercomputer-intro"
+  },
+  {
+    "text": "AI Motion Designer",
+    "href": "/ai-motion-designer"
+  },
+  {
+    "text": "MCP/CLI",
+    "href": "/mcp"
+  },
+  {
+    "text": "API",
+    "href": "https://higgsfield.ai/higgsfield-api"
+  },
+  {
+    "text": "Collab",
+    "href": "/chat-intro"
+  },
+  {
+    "text": "Games",
+    "href": "/games-intro"
+  },
+  {
+    "text": "Reference Extension",
+    "href": "https://chromewebstore.google.com/detail/higgsfield-reference/oohmjaflbknghbidmaoonmchcodhmkgj"
+  },
+  {
+    "text": "Blog",
+    "href": "/blog"
+  },
+  {
+    "text": "Help Center",
+    "href": "/creator-hub/help-center"
+  },
+  {
+    "text": "Academy",
+    "href": "/academy"
+  },
+  {
+    "text": "Prompt Guide",
+    "href": "/nano-banana-pro-prompt-guide"
+  },
+  {
+    "text": "About",
+    "href": "/about"
+  },
+  {
+    "text": "Trust",
+    "href": "/trust"
+  },
+  {
+    "text": "Report a vulnerability",
+    "href": "https://bugcrowd.com/engagements/higgsfield-ai-vdp-pro"
+  },
+  {
+    "text": "Enterprise",
+    "href": "/enterprise"
+  },
+  {
+    "text": "Team",
+    "href": "/team-plan"
+  },
+  {
+    "text": "Pricing",
+    "href": "/pricing"
+  },
+  {
+    "text": "Careers",
+    "href": "https://jobs.ashbyhq.com/higgsfieldai"
+  },
+  {
+    "text": "Contact",
+    "href": "/contact"
+  },
+  {
+    "text": "Community",
+    "href": "/community"
+  },
+  {
+    "text": "Contests",
+    "href": "/community/contests"
+  },
+  {
+    "text": "Creative Partners",
+    "href": "https://higgsfield.ai/creator-partnership-program"
+  },
+  {
+    "text": "X / Twitter",
+    "href": "https://x.com/higgsfield"
+  },
+  {
+    "text": "Youtube",
+    "href": "https://www.youtube.com/@HiggsfieldAI"
+  },
+  {
+    "text": "LinkedIn",
+    "href": "https://www.linkedin.com/company/higgsfield"
+  },
+  {
+    "text": "Tiktok",
+    "href": "https://www.tiktok.com/@higgsfield.ai90"
+  },
+  {
+    "text": "Discord",
+    "href": "https://discord.com/invite/higgsfield"
+  },
+  {
+    "text": "X / Twitter",
+    "href": "https://x.com/higgsfield"
+  },
+  {
+    "text": "Youtube",
+    "href": "https://www.youtube.com/@HiggsfieldAI"
+  },
+  {
+    "text": "LinkedIn",
+    "href": "https://www.linkedin.com/company/higgsfield"
+  },
+  {
+    "text": "Tiktok",
+    "href": "https://www.tiktok.com/@higgsfield.ai90"
+  },
+  {
+    "text": "Discord",
+    "href": "https://discord.com/invite/higgsfield"
+  },
+  {
+    "text": "Help center",
+    "href": "/creator-hub/help-center"
+  },
+  {
+    "text": "Cookie Notice",
+    "href": "/cookie-notice"
+  },
+  {
+    "text": "Terms",
+    "href": "/terms-of-use-agreement"
+  },
+  {
+    "text": "Privacy",
+    "href": "/privacy-policy"
+  },
+  {
+    "text": "Affiliate Terms",
+    "href": "/affiliate/terms-of-use-agreement"
+  },
+  {
+    "text": "Report a vulnerability",
+    "href": "https://bugcrowd.com/engagements/higgsfield-ai-vdp-pro"
+  },
+  {
+    "text": "Higgsfield Isekai",
+    "href": "/ai/video?model=isekai"
+  },
+  {
+    "text": "Start generating",
+    "href": "/ai/video?model=isekai"
+  },
+  {
+    "text": "Learn more",
+    "href": "/isekai-intro"
+  },
+  {
+    "text": "View all presets",
+    "href": "/ai/video?model=isekai"
+  }
+]

@@ -1,0 +1,97 @@
+Brand Kit and Character Library | Luma
+New: Brand Kit & Character Library →
+It’s here! Luma is now in Claude and ChatGPT →
+Product
+Apps
+Pricing
+API
+Enterprise
+MCP
+News
+Join us
+Sign In
+Brand Kit
+Character Library
+Campaign · Holiday 2026
+Locations
+Brand Kit
+Characters
+Campaigns
+New in Luma · Available now to everyone
+An AI brand guardian for every image, video and character
+Luma keeps every image, video, and character consistent without you asking.
+Get started
+Brand Kit
+Build your Brand Kit in Luma
+Brand Kit is the source of truth for your logos, fonts, colors, products, references and brand rules, setting up the Luma Agent to be your brand guardian as you generate images and video.
+Every generation references the guidelines and rules in the Brand Kit without needing a human prompt. You can also upload your guideline docs or website, and Luma will draft a Brand Kit for your review.
+Character Library
+Set up Luma Character Library
+Set up an asset library for each character or avatar your brand uses, including face, body, wardrobe, expressions and locations.
+Think of this as a digital asset management system for your characters all in one place. Evolve these assets, new wardrobes, new locations, and store them for future executions.
+New to Luma? Get free credits when you set up Brand Kit.
+Start Luma Free Trial
+Ultimate Creative Workflow
+Start a board, add your brand with a # hashtag and your characters with an @ sign, and create on-brand campaigns without re-prompting or brand drift.
+Luma Agent reads your Brand Kit automatically
+No extra prompting
+Brand Kit and Character Library work together
+Not stored in different places
+Available to all Luma customers
+Not limited to enterprise plans
+Multiple Brands & Characters
+Store as many brands and characters as your work requires
+Built on Luma’s frontier models
+Trained to remember what matters and render it right, every time.
+Exact logo geometry, true colorways, real product shapes, the detail that holds up to your brand team’s review. Characters read as people, not renders, with real skin and hair texture scene after scene.
+Stay on brand inside ChatGPT or Claude
+Generate on brand images and video inside Claude and ChatGPT.
+Connect your assistant to Luma and # your brand and @ the character you want to generate in those chats.
+Add Luma to your Claude or ChatGPT
+Connect Luma now
+How does it work?
+You upload your brand and character assets once, and Luma’s agent reads it every time you create.
+Start Now
+1. Upload brand materials
+In Brand Kit, add your logos, fonts, product shots, brand guidelines, or add your website to create a draft brand kit.
+2. Upload character assets
+In Assets, add your character references or campaign assets featuring your talent or characters. Or, use our Character Sheet and Expressions Sheet to create your character assets.
+3. Add it to your board
+You can # your brand (e.g. # Luma) and @ the character you want to use. This becomes the source of truth your board generations use.
+4. Start creating
+Tell the Luma agent your brief and output needs. Luma’s agent reads your Brand and Character for every generation.
+Brand Kit and Character Library FAQs
+What is a Brand Kit?
+A Brand Kit is where your brand lives in Luma: logos, fonts, colors, products, references and brand rules. Upload your brand guideline docs or website and Luma drafts one for you, or build it together with the Luma Agent. From then on, every generation intelligently follows it.
+What is a Character Library?
+Do I have to add my Brand Kit to every prompt?
+Who can use Brand Kit and Character Library?
+What can I upload to my Brand Kit?
+Do Brand Kit and Character Library work outside the Luma app?
+See how to set up a Brand Kit and Character Library in Luma
+Teach Luma your brand
+once.
+Luma holds your brand across every session and project, so it never leaves the room.
+Start now
+Get free credits when you set up your Luma account.
+Luma
+Apps
+Product
+Pricing
+Ray
+UNI-1
+API
+AI Video Generator
+AI Video Generator from Image
+About Luma
+Enterprise
+Join Us
+Case Studies
+Creative Partner Program
+Education Program
+Learning Center
+Media kit
+Terms of Service
+Privacy Policy
+Cookie Policy
+Subprocessors

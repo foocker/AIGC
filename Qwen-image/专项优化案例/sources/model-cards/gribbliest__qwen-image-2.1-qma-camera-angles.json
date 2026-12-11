@@ -1,0 +1,74 @@
+{
+  "_id": "6ace318b22d7157d30c10b15",
+  "id": "gribbliest/qwen-image-2.1-qma-camera-angles",
+  "private": false,
+  "pipeline_tag": "image-to-image",
+  "library_name": "diffusers",
+  "tags": [
+    "diffusers",
+    "lora",
+    "qwen-image",
+    "image-editing",
+    "camera-control",
+    "camera-angle",
+    "multi-view",
+    "image-to-image",
+    "base_model:Qwen/Qwen-Image-2.1",
+    "base_model:adapter:Qwen/Qwen-Image-2.1",
+    "license:apache-2.0",
+    "region:us"
+  ],
+  "downloads": 7928,
+  "likes": 66,
+  "modelId": "gribbliest/qwen-image-2.1-qma-camera-angles",
+  "author": "gribbliest",
+  "sha": "13007eec2648c09529e930164c2ccc9c8c12428c",
+  "lastModified": "2026-10-13T13:34:02.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "apache-2.0",
+    "base_model": "Qwen/Qwen-Image-2.1",
+    "library_name": "diffusers",
+    "pipeline_tag": "image-to-image",
+    "tags": [
+      "lora",
+      "qwen-image",
+      "image-editing",
+      "camera-control",
+      "camera-angle",
+      "multi-view"
+    ],
+    "instance_prompt": "<qma>"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "examples/orbit_1.mp4"
+    },
+    {
+      "rfilename": "examples/orbit_2.mp4"
+    },
+    {
+      "rfilename": "examples/orbit_3.mp4"
+    },
+    {
+      "rfilename": "examples/orbit_4.mp4"
+    },
+    {
+      "rfilename": "qwen-image-2.1-qma-camera-angles.safetensors"
+    }
+  ],
+  "spaces": [
+    "hugging-apps/qma-camera-angles"
+  ],
+  "createdAt": "2026-10-13T13:26:35.000Z",
+  "usedStorage": 327234907
+}

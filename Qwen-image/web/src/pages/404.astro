@@ -1,0 +1,5 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { url } from '../lib/book';
+---
+<Layout title="没有找到这一页"><main id="main-content" class="not-found" data-pagefind-ignore="all"><p class="eyebrow">404 / 阅读路径</p><h1>换一个入口，接着读。</h1><p>回到阅读首页，或在顶部搜索问题与资料。</p><a class="button primary" href={url()}>返回阅读首页 →</a></main></Layout>

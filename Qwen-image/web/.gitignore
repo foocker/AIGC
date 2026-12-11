@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.astro/
+public/files/
+public/source-files.json
+test-results/
+playwright-report/

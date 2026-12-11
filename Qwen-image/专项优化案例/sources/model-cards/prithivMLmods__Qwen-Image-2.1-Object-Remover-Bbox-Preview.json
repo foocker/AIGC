@@ -1,0 +1,91 @@
+{
+  "_id": "6ab0fe9f97f42d96e172f806",
+  "id": "prithivMLmods/Qwen-Image-2.1-Object-Remover-Bbox-Preview",
+  "private": false,
+  "pipeline_tag": "image-to-image",
+  "library_name": "diffusers",
+  "tags": [
+    "diffusers",
+    "qwen",
+    "image-generation",
+    "image-editing",
+    "rgba",
+    "lora",
+    "bbox",
+    "object-remover",
+    "image-to-image",
+    "en",
+    "zh",
+    "base_model:Qwen/Qwen-Image-2.1",
+    "base_model:adapter:Qwen/Qwen-Image-2.1",
+    "license:other",
+    "region:us"
+  ],
+  "downloads": 264,
+  "likes": 7,
+  "modelId": "prithivMLmods/Qwen-Image-2.1-Object-Remover-Bbox-Preview",
+  "author": "prithivMLmods",
+  "sha": "1ff76a8941482dfe41fddd084ecb15244eab677a",
+  "lastModified": "2026-09-24T05:33:37.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "base_model": [
+      "Qwen/Qwen-Image-2.1"
+    ],
+    "license": "other",
+    "license_name": "qwen-research",
+    "license_link": "LICENSE",
+    "pipeline_tag": "image-to-image",
+    "tags": [
+      "qwen",
+      "image-generation",
+      "image-editing",
+      "rgba",
+      "lora",
+      "bbox",
+      "object-remover"
+    ],
+    "library_name": "diffusers",
+    "language": [
+      "en",
+      "zh"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "Qwen-Image-2.1-Object-Remover-Bbox-Preview-5000.safetensors"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "ckpts/Qwen-Image-2.1-Object-Remover-Bbox-Preview-1000.safetensors"
+    },
+    {
+      "rfilename": "ckpts/Qwen-Image-2.1-Object-Remover-Bbox-Preview-2000.safetensors"
+    },
+    {
+      "rfilename": "ckpts/Qwen-Image-2.1-Object-Remover-Bbox-Preview-3000.safetensors"
+    },
+    {
+      "rfilename": "ckpts/Qwen-Image-2.1-Object-Remover-Bbox-Preview-4000.safetensors"
+    },
+    {
+      "rfilename": "ckpts/Qwen-Image-2.1-Object-Remover-Bbox-Preview-5000.safetensors"
+    }
+  ],
+  "spaces": [
+    "prithivMLmods/Qwen-Image-2.1-LoRAs-PnP",
+    "SudoRmRfMe/Qwen-Image-2.1-LoRAs-PnP",
+    "blankingthrowaway/Qwen-Image-2.1-LoRAs-PnP",
+    "tteq/Qwen-Image-2.1-LoRAs-PnP"
+  ],
+  "createdAt": "2026-09-21T09:53:35.000Z",
+  "usedStorage": 419719760
+}

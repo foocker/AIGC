@@ -1,0 +1,313 @@
+{
+  "_id": "648923f10c3b80ce6167101f",
+  "id": "osunlp/MagicBrush",
+  "author": "osunlp",
+  "sha": "6c254560879df7851233ea0fd2ae2a62764d0ef2",
+  "lastModified": "2026-10-17T22:33:56.000Z",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "tags": [
+    "task_categories:text-to-image",
+    "task_categories:image-to-image",
+    "language:en",
+    "license:cc-by-4.0",
+    "size_categories:10K<n<100K",
+    "format:parquet",
+    "modality:image",
+    "modality:text",
+    "library:datasets",
+    "library:dask",
+    "library:polars",
+    "library:mlcroissant",
+    "region:us"
+  ],
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for MagicBrush\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Summary\n\t\n\nMagicBrush is the first large-scale, manually-annotated instruction-guided image editing dataset covering diverse scenarios single-turn, multi-turn, mask-provided, and mask-free editing. MagicBrush comprises 10K (source image, instruction, target image) triples, which is sufficient to train large-scale image editing models.\nPlease check our website to explore more visual results.\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Structure\n\t\n\n\"img_id\"… See the full description on the dataset page: https://huggingface.co/datasets/osunlp/MagicBrush.",
+  "downloads": 19328,
+  "likes": 118,
+  "cardData": {
+    "license": "cc-by-4.0",
+    "dataset_info": {
+      "features": [
+        {
+          "name": "img_id",
+          "dtype": "string"
+        },
+        {
+          "name": "turn_index",
+          "dtype": "int32"
+        },
+        {
+          "name": "source_img",
+          "dtype": "image"
+        },
+        {
+          "name": "mask_img",
+          "dtype": "image"
+        },
+        {
+          "name": "instruction",
+          "dtype": "string"
+        },
+        {
+          "name": "target_img",
+          "dtype": "image"
+        }
+      ],
+      "splits": [
+        {
+          "name": "train",
+          "num_bytes": 25446150928.986,
+          "num_examples": 8807
+        },
+        {
+          "name": "dev",
+          "num_bytes": 1521183444,
+          "num_examples": 528
+        },
+        {
+          "name": "test",
+          "num_bytes": 3070366456,
+          "num_examples": 1053
+        }
+      ],
+      "download_size": 30197726673,
+      "dataset_size": 30037700828.986
+    },
+    "configs": [
+      {
+        "config_name": "default",
+        "data_files": [
+          {
+            "split": "train",
+            "path": "data/train-*"
+          },
+          {
+            "split": "dev",
+            "path": "data/dev-*"
+          },
+          {
+            "split": "test",
+            "path": "data/test-*"
+          }
+        ]
+      }
+    ],
+    "task_categories": [
+      "text-to-image",
+      "image-to-image"
+    ],
+    "language": [
+      "en"
+    ],
+    "pretty_name": "MagicBrush",
+    "size_categories": [
+      "10K<n<100K"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "data/dev-00000-of-00004-f147d414270a90e1.parquet"
+    },
+    {
+      "rfilename": "data/dev-00001-of-00004-8ef3de1dc8cb8a6a.parquet"
+    },
+    {
+      "rfilename": "data/dev-00002-of-00004-54c4d7b0a9e49db5.parquet"
+    },
+    {
+      "rfilename": "data/dev-00003-of-00004-384b81a61c93b7e3.parquet"
+    },
+    {
+      "rfilename": "data/test-00000-of-00006.parquet"
+    },
+    {
+      "rfilename": "data/test-00001-of-00006.parquet"
+    },
+    {
+      "rfilename": "data/test-00002-of-00006.parquet"
+    },
+    {
+      "rfilename": "data/test-00003-of-00006.parquet"
+    },
+    {
+      "rfilename": "data/test-00004-of-00006.parquet"
+    },
+    {
+      "rfilename": "data/test-00005-of-00006.parquet"
+    },
+    {
+      "rfilename": "data/train-00000-of-00051-9fd9f23e2b1cb397.parquet"
+    },
+    {
+      "rfilename": "data/train-00001-of-00051-7fc041c6c75c7a1b.parquet"
+    },
+    {
+      "rfilename": "data/train-00002-of-00051-4683be833ed06f1c.parquet"
+    },
+    {
+      "rfilename": "data/train-00003-of-00051-dbbf01b8d4790783.parquet"
+    },
+    {
+      "rfilename": "data/train-00004-of-00051-d373bd832c322236.parquet"
+    },
+    {
+      "rfilename": "data/train-00005-of-00051-261c379dee1873a0.parquet"
+    },
+    {
+      "rfilename": "data/train-00006-of-00051-1601e4998b870515.parquet"
+    },
+    {
+      "rfilename": "data/train-00007-of-00051-097905247104899b.parquet"
+    },
+    {
+      "rfilename": "data/train-00008-of-00051-45475d9537033a27.parquet"
+    },
+    {
+      "rfilename": "data/train-00009-of-00051-cf6ff6a53b3552a6.parquet"
+    },
+    {
+      "rfilename": "data/train-00010-of-00051-d73c61985d708102.parquet"
+    },
+    {
+      "rfilename": "data/train-00011-of-00051-8b4c59c53a36a8bb.parquet"
+    },
+    {
+      "rfilename": "data/train-00012-of-00051-7a326334a53d22a3.parquet"
+    },
+    {
+      "rfilename": "data/train-00013-of-00051-7a32a843bae55f17.parquet"
+    },
+    {
+      "rfilename": "data/train-00014-of-00051-34fbf4e78f18f540.parquet"
+    },
+    {
+      "rfilename": "data/train-00015-of-00051-b0616f1aa69cc303.parquet"
+    },
+    {
+      "rfilename": "data/train-00016-of-00051-2ce592a2aa4c0b2d.parquet"
+    },
+    {
+      "rfilename": "data/train-00017-of-00051-29b16824f54f172d.parquet"
+    },
+    {
+      "rfilename": "data/train-00018-of-00051-b8a3cc2bebe485c7.parquet"
+    },
+    {
+      "rfilename": "data/train-00019-of-00051-7496aa939d5aaf12.parquet"
+    },
+    {
+      "rfilename": "data/train-00020-of-00051-0e4f76bd7de39d68.parquet"
+    },
+    {
+      "rfilename": "data/train-00021-of-00051-aea46908b3d257d7.parquet"
+    },
+    {
+      "rfilename": "data/train-00022-of-00051-3a7846cdc795c3a8.parquet"
+    },
+    {
+      "rfilename": "data/train-00023-of-00051-581ce36816474c33.parquet"
+    },
+    {
+      "rfilename": "data/train-00024-of-00051-63f85f8694db99da.parquet"
+    },
+    {
+      "rfilename": "data/train-00025-of-00051-eb6b4b387abb3bf6.parquet"
+    },
+    {
+      "rfilename": "data/train-00026-of-00051-a37258445ad77cdd.parquet"
+    },
+    {
+      "rfilename": "data/train-00027-of-00051-0c3caef58833e30b.parquet"
+    },
+    {
+      "rfilename": "data/train-00028-of-00051-a864102cdd7e0dd0.parquet"
+    },
+    {
+      "rfilename": "data/train-00029-of-00051-d4b5816a0785e257.parquet"
+    },
+    {
+      "rfilename": "data/train-00030-of-00051-d57316916f4cce1f.parquet"
+    },
+    {
+      "rfilename": "data/train-00031-of-00051-baa9fa3e29dfb87c.parquet"
+    },
+    {
+      "rfilename": "data/train-00032-of-00051-cfc5f479ca56251a.parquet"
+    },
+    {
+      "rfilename": "data/train-00033-of-00051-80e659de48bfed44.parquet"
+    },
+    {
+      "rfilename": "data/train-00034-of-00051-d5a8a32783d7b749.parquet"
+    },
+    {
+      "rfilename": "data/train-00035-of-00051-6df799054d7c060c.parquet"
+    },
+    {
+      "rfilename": "data/train-00036-of-00051-3c85ce9e4996c78b.parquet"
+    },
+    {
+      "rfilename": "data/train-00037-of-00051-24003f9a1733a271.parquet"
+    },
+    {
+      "rfilename": "data/train-00038-of-00051-a035b244c8b6e231.parquet"
+    },
+    {
+      "rfilename": "data/train-00039-of-00051-0a94fb0d0e1e35f8.parquet"
+    },
+    {
+      "rfilename": "data/train-00040-of-00051-3770c96bedf6c3fa.parquet"
+    },
+    {
+      "rfilename": "data/train-00041-of-00051-45bf2e581124371a.parquet"
+    },
+    {
+      "rfilename": "data/train-00042-of-00051-494734a9b0704ee9.parquet"
+    },
+    {
+      "rfilename": "data/train-00043-of-00051-340358803f36555c.parquet"
+    },
+    {
+      "rfilename": "data/train-00044-of-00051-12cc4bb9cdfcfd54.parquet"
+    },
+    {
+      "rfilename": "data/train-00045-of-00051-ac7a4fc63484f54c.parquet"
+    },
+    {
+      "rfilename": "data/train-00046-of-00051-caf11c5fbe9bb110.parquet"
+    },
+    {
+      "rfilename": "data/train-00047-of-00051-a99476a212efcb35.parquet"
+    },
+    {
+      "rfilename": "data/train-00048-of-00051-9aa83b8e4abb3e92.parquet"
+    },
+    {
+      "rfilename": "data/train-00049-of-00051-e24aa47c28573c94.parquet"
+    },
+    {
+      "rfilename": "data/train-00050-of-00051-7a5506bb37822b16.parquet"
+    },
+    {
+      "rfilename": "test_metadata/edit_sessions.json"
+    },
+    {
+      "rfilename": "test_metadata/edit_turns.json"
+    },
+    {
+      "rfilename": "test_metadata/global_descriptions.json"
+    },
+    {
+      "rfilename": "test_metadata/local_descriptions.json"
+    }
+  ],
+  "createdAt": "2023-06-14T02:20:33.000Z",
+  "usedStorage": 96414366583
+}

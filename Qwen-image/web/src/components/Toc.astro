@@ -1,0 +1,9 @@
+---
+interface Props { headings: { depth: number; slug: string; text: string }[] }
+const { headings } = Astro.props;
+---
+<nav class="toc" aria-label="本页目录">
+  <p class="nav-label">本页目录</p>
+  <ol>{headings.map((h) => <li class:list={{ 'toc-child': h.depth === 3 }}><a href={`#${h.slug}`} data-toc={h.slug}>{h.text}</a></li>)}</ol>
+  <a class="toc-top" href="#main-content">返回顶部 ↑</a>
+</nav>

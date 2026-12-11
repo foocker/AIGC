@@ -1,0 +1,38 @@
+[
+  {
+    "id": "lightx2v/Qwen-Image-2.1-Lightning-v2-RL",
+    "url": "https://modelscope.cn/models/lightx2v/Qwen-Image-2.1-Lightning-v2-RL",
+    "api_url": "https://modelscope.cn/api/v1/models/lightx2v/Qwen-Image-2.1-Lightning-v2-RL",
+    "code": 200,
+    "message": "success",
+    "name": "Qwen-Image-2.1-Lightning-v2-RL",
+    "model_id": 1625350,
+    "license": "other",
+    "revision": "master",
+    "verification_date": "2026-12-11"
+  },
+  {
+    "id": "PAI/Qwen-Image-2.1-Fun-Acc-LoRAs",
+    "url": "https://modelscope.cn/models/PAI/Qwen-Image-2.1-Fun-Acc-LoRAs",
+    "api_url": "https://modelscope.cn/api/v1/models/PAI/Qwen-Image-2.1-Fun-Acc-LoRAs",
+    "code": 200,
+    "message": "success",
+    "name": "Qwen-Image-2.1-Fun-Acc-LoRAs",
+    "model_id": 1588021,
+    "license": "other",
+    "revision": "master",
+    "verification_date": "2026-12-11"
+  },
+  {
+    "id": "PAI/Qwen-Image-2.1-Fun-Controlnet-Union",
+    "url": "https://modelscope.cn/models/PAI/Qwen-Image-2.1-Fun-Controlnet-Union",
+    "api_url": "https://modelscope.cn/api/v1/models/PAI/Qwen-Image-2.1-Fun-Controlnet-Union",
+    "code": 200,
+    "message": "success",
+    "name": "Qwen-Image-2.1-Fun-Controlnet-Union",
+    "model_id": 1586549,
+    "license": "other",
+    "revision": "master",
+    "verification_date": "2026-12-11"
+  }
+]

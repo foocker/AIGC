@@ -1,0 +1,73 @@
+{
+  "schema_version": 2,
+  "recorded_at": "2026-12-11",
+  "source": {
+    "name": "LightX2V",
+    "url": "https://github.com/ModelTC/LightX2V.git",
+    "branch_at_capture": "main",
+    "revision": "ec8e9e540df96d62615282c797a99f426ad724c6",
+    "checkout": "upstream/LightX2V",
+    "strategy": "Full main-repository working tree, shallow history, no recursive submodule initialization, no LFS smudge.",
+    "required_paths": [
+      "LICENSE",
+      "README.md",
+      "pyproject.toml",
+      "configs",
+      "scripts",
+      "lightx2v",
+      "lightx2v_train/train.py",
+      "lightx2v_train/lightx2v_train",
+      "lightx2v_train/configs/train/flow/qwen_image_2_1_lora.yaml",
+      "lightx2v_rl",
+      "third_party",
+      "tests"
+    ],
+    "inventory": {
+      "tracked_regular_files": 4076,
+      "tracked_git_blob_bytes": 27363868,
+      "excludes": "Git object database, external LFS content, submodule contents, dependencies, model weights, datasets."
+    },
+    "submodules": [
+      {
+        "path": "lightx2v_ros/src/simulator/simulator/libero_node/LIBERO",
+        "revision": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+        "initialized_by_default": false
+      },
+      {
+        "path": "lightx2v_ros/src/simulator/simulator/libero_node/LIBERO-plus",
+        "revision": "4976dc30028e805ff8094b55501d532c48fec182",
+        "initialized_by_default": false
+      },
+      {
+        "path": "lightx2v_ros/src/simulator/simulator/robolab_node/RoboLab",
+        "revision": "b2c0ca7061181e3ad3c0617feb8a05eef28c6dcf",
+        "initialized_by_default": false
+      },
+      {
+        "path": "lightx2v_ros/src/simulator/simulator/robotwin_node/RoboTwin",
+        "revision": "bf44be51cf5717a5595ce59447f2cf5263d2aa95",
+        "initialized_by_default": false
+      },
+      {
+        "path": "third_party/verl-omni",
+        "revision": "e09850c5abb919f9c1893dc72f9d623698742093",
+        "initialized_by_default": false
+      }
+    ]
+  },
+  "reference_sources": [
+    {
+      "name": "Qwen-Image-2.1 official",
+      "url": "https://github.com/QwenLM/Qwen-Image-2.1.git",
+      "revision": "ab96caa944157ca28a4f36b695c3047549f48f98",
+      "checkout": "../Qwen-Image-2.1",
+      "strategy": "Fixed-commit source checkout, shallow when restored, no recursive submodule initialization, no LFS smudge.",
+      "required_paths": [
+        "README.md",
+        "LICENSE",
+        "prompt_rewrite/README.md",
+        "prompt_rewrite/pe_core.py"
+      ]
+    }
+  ]
+}

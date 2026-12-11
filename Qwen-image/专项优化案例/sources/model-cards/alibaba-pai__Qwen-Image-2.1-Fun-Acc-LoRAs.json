@@ -1,0 +1,240 @@
+{
+  "_id": "6ab4e0eb2ce4ed9ed080b8d3",
+  "id": "alibaba-pai/Qwen-Image-2.1-Fun-Acc-LoRAs",
+  "private": false,
+  "pipeline_tag": "text-to-image",
+  "library_name": "videox_fun",
+  "tags": [
+    "videox_fun",
+    "text-to-image",
+    "image-editing",
+    "arxiv:2607.26004",
+    "base_model:Qwen/Qwen-Image-2.1",
+    "base_model:adapter:Qwen/Qwen-Image-2.1",
+    "license:other",
+    "region:us"
+  ],
+  "downloads": 4338,
+  "likes": 50,
+  "modelId": "alibaba-pai/Qwen-Image-2.1-Fun-Acc-LoRAs",
+  "author": "alibaba-pai",
+  "sha": "f7545234760e1847cd8e89e52bd951cb0b7e327f",
+  "lastModified": "2026-09-24T10:52:16.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "other",
+    "license_name": "qwen-research",
+    "license_link": "LICENSE",
+    "base_model": "Qwen/Qwen-Image-2.1",
+    "base_model_relation": "adapter",
+    "library_name": "videox_fun",
+    "pipeline_tag": "text-to-image",
+    "tags": [
+      "text-to-image",
+      "image-editing"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "LICENSE"
+    },
+    {
+      "rfilename": "LICENSE_CODE"
+    },
+    {
+      "rfilename": "NOTICE"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "asset/qwen_edit_1412128_input1.png"
+    },
+    {
+      "rfilename": "lora_utils_pdd.py"
+    },
+    {
+      "rfilename": "models/Qwen-Image-2.1-Fun-Acc-4Step.safetensors"
+    },
+    {
+      "rfilename": "models/pdd_config.json"
+    },
+    {
+      "rfilename": "predict_t2i.py"
+    },
+    {
+      "rfilename": "predict_t2i_edit.py"
+    },
+    {
+      "rfilename": "predict_t2i_edit_videox_fun.py"
+    },
+    {
+      "rfilename": "predict_t2i_videox_fun.py"
+    },
+    {
+      "rfilename": "qwenimage21_pdd.py"
+    },
+    {
+      "rfilename": "results/ours/pdd_val_04_seed42.png"
+    },
+    {
+      "rfilename": "results/ours/pdd_val_05_seed45.png"
+    },
+    {
+      "rfilename": "results/ours/pdd_val_07_seed43.png"
+    },
+    {
+      "rfilename": "results/ours/qwen_edit_1412128_seed42.png"
+    },
+    {
+      "rfilename": "results/ours/viggle_edit_2ref_cat_seed43.png"
+    },
+    {
+      "rfilename": "results/ours/viggle_edit_3ref_klein_seed44.png"
+    },
+    {
+      "rfilename": "results/teacher/pdd_val_04_seed42.png"
+    },
+    {
+      "rfilename": "results/teacher/pdd_val_05_seed45.png"
+    },
+    {
+      "rfilename": "results/teacher/pdd_val_07_seed43.png"
+    },
+    {
+      "rfilename": "results/teacher/qwen_edit_1412128_seed42.png"
+    },
+    {
+      "rfilename": "results/teacher/viggle_edit_2ref_cat_seed43.png"
+    },
+    {
+      "rfilename": "results/teacher/viggle_edit_3ref_klein_seed44.png"
+    },
+    {
+      "rfilename": "results/viggle_v01/pdd_val_04_seed42.png"
+    },
+    {
+      "rfilename": "results/viggle_v01/pdd_val_05_seed45.png"
+    },
+    {
+      "rfilename": "results/viggle_v01/pdd_val_07_seed43.png"
+    },
+    {
+      "rfilename": "results/viggle_v01/qwen_edit_1412128_seed42.png"
+    },
+    {
+      "rfilename": "results/viggle_v01/viggle_edit_2ref_cat_seed43.png"
+    },
+    {
+      "rfilename": "results/viggle_v01/viggle_edit_3ref_klein_seed44.png"
+    }
+  ],
+  "spaces": [
+    "X-HighVoltage-X/qwen-image-2.1-uncensored-aio-loras",
+    "Daankular/qwen-image-2.1-uncensored-aio-loras",
+    "xyzanonimous5/Qwen-Image-2.1-Studio",
+    "devSuman/sumanonline-qwen-image-2.1-uncensored",
+    "apuapi2020/qwen-image-2.1-uncensored-aio-loras",
+    "Anygork/qwen-image-2.1-uncensored-aio-loras-2",
+    "Pradeepccc/a",
+    "Guaryn/qwen-image-2.1-uncensored-aio-loras",
+    "anonymousbhumikapatel/qwen-image-2.1-uncensored-aio-loras-2",
+    "Smile1305/qwen-image-2.1-uncensored-aio-loras",
+    "bhailoxzc/qwen-image-2.1-uncensored-aio-loras",
+    "arudradey/qwen-image-2.1-uncensored-aio-loras",
+    "JaxK49/qwen-image-2.1-uncensored-aio-loras",
+    "fivequibick/qwen-image-2.1-uncensored-aio-loras",
+    "timfromhcs/qwen-image-2.1-uncensored-aio-loras",
+    "AronTomas/qwen-image-2.1-uncensored-aio-loras",
+    "Appvideoface01/omni-studio-demo",
+    "Smile1305/qwen-image-2.1-uncensored-aio-loras-cool",
+    "mcqjcbx/qwen-image-2.1-uncensored-aio-loras",
+    "mcqjcbx/qwen-image-2.1-uncensored-aio-loras-2",
+    "Anygork/qwen-image-2.1-uncensored-aio-loras",
+    "hitoshifreak/qwen-image-2.1-uncensored-aio-loras",
+    "KevinJustinSpredlhuaba/qwen-image-2.1-loras",
+    "jasfn/qwen-image-2.1-uncensored-aio-loras",
+    "silf563/qwen-image-2.1-uncensored-aio-loras",
+    "Tr2882/LP6",
+    "yamunacr/qwen-image-2.1-uncensored-aio-loras",
+    "bcbagalihog/qwen-image-2.1-uncensored-aio-loras",
+    "Hatracc/qwen-image-2.1-uncensored-aio-loras",
+    "korrante/qwen-image-2.1-uncensored-aio-loras",
+    "Futchzy/qwen-image-2.1-uncensored-aio-loras3",
+    "gly29368/qwen-image-2.1-uncensored-aio-loras",
+    "Daverrrr75/qwen-image-2.1-uncensored-aio-loras",
+    "kevinppaulo/qwen-image-2.1-uncensored-aio-loras",
+    "dfdfsfsdf/qwen-image-2.1-uncensored-aio-loras",
+    "vcats/qwen-image-2.1-uncensored-aio-loras",
+    "mstevensjerkface/qwen-image-2.1-uncensored-aio-loras",
+    "hidolax/qwen-image-2.1-uncensored-aio-loras",
+    "jasonobrien1/qwen-image-2.1-uncensored-aio-loras",
+    "Fxcvxsrv/qwen-image-2.1-uncensored-aio-loras",
+    "SeymourFroyo/qwen-image-2.1-uncensored-aio-loras",
+    "Chanolp/qwen-image-2.1-uncensored-aio-loras",
+    "Hu20026/qwen-image-2.1-uncensored-aio-loras",
+    "huangsongqing0/qwen-image-2.1-uncensored-aio-loras",
+    "Pablo2815/qwen-image-2.1-uncensored-aio-loras",
+    "Lavanet/qwen-image-2.1-uncensored-aio-loras-2",
+    "robertbschuette/qwen-image-2.1-uncensored-aio-loras-2",
+    "diaryafford563/qwen-image-2.1-uncensored-aio-loras-2",
+    "Gerrybrain/qwen-image-2.1-uncensored-aio-loras-2",
+    "sdfdsfsf32e3/damn26",
+    "phatbi/qwen-image-2.1-uncensored-aio-loras-2",
+    "dodofordrive/qwen-image-2.1-uncensored-aio-loras",
+    "thatsparks/qwen-image-2.1-uncensored-aio-loras",
+    "abidis45/qwen-image-2.1-uncensored-aio-loras",
+    "madsse/qwen-image-2.1-uncensored-aio-loras",
+    "jinguotianxin/qwen-image-2.1-uncensored-aio-loras",
+    "Tenebreus/qwen-image-2.1-uncensored-aio-loras",
+    "Abi-CG12/qwen-image-2.1-uncensored-aio-loras",
+    "Biscogyew/qwen-image-2.1-uncensored-aio-loras",
+    "xphillyx/qwen-image-2.1-uncensored-aio-loras",
+    "kevin7770/qwen-image-2.1-uncensored-aio-loras",
+    "5yearblip/qwen-image-2.1-uncensored-aio-loras",
+    "0ldManSplinter/qwen-image-2.1-uncensored-aio-loras",
+    "priyapandey4/qwen-image-2.1-uncensored-aio-loras-2",
+    "Valentinom56/qwen-image-2.1-uncensored-aio-loras",
+    "AustraliaZoo/qwen-image-2.1-uncensored-aio-loras",
+    "Appvideoface01/criates.phot.moves",
+    "dbqpLI/qwen-image-2.1-uncensored-aio-loras",
+    "bitBanshee6633/qwen-image-2.1-prvt",
+    "Yellowchopper/qwen-image-2.1-uncensored-aio-loras-2",
+    "Yellowchopper/qwen-image-2.1-uncensored-aio-loras",
+    "STA2000/Qwen-Image-2.1-Studio",
+    "Sam281jm/qwen-image-2.1-uncensored-aio-loras",
+    "Quantumbraid/qwen-image-2.1-uncensored-aio-loras",
+    "gxlzlu2025/qwen-image-2.1-uncensored-aio-loras",
+    "mobbrain/qwen-image-2.1-uncensored-aio-loras",
+    "techhey/qwen-image-2.1-uncensored-aio-loras",
+    "filter-spam/swap",
+    "leivisondias/QUS",
+    "Aryan7778338/qwen-image-2.1-uncensored-aio-loras",
+    "ddjc745/qwen-image-2.1-uncensored-aio-loras",
+    "pysag1122/qwen-image-2.1-uncensored-aio-loras",
+    "sellapits/Qwen-Image-2.1-Studio",
+    "Dobby94/Qwen-Image-2.1-Studio",
+    "anormaluser2/qwen-image-2.1-uncensored-aio-loras",
+    "LeoTheLionKing/qwen-image-2.1-uncensored-aio-loras",
+    "pandolfo357/qwen-image-2.1-uncensored-aio-loras",
+    "gvenkat/Qwen-Image-2.1-Studio",
+    "rhaps0dy/qwen-image-2.1-uncensored-aio-loras",
+    "9-Frost-7-Cab-4-Wind/qwen-image-2.1-uncensored-aio-loras",
+    "fromkias/qwen-image-2.1-uncensored-aio-loras",
+    "Amirchik1998/qwen-image-2.1-uncensored-aio-loras",
+    "DiVibez/qwen-image-2.1-uncensored-aio-loras",
+    "Cristianopato82/qwen-image-2.1-uncensored-aio-loras",
+    "mkcodepy/qwen-image-2.1-uncensored-aio-loras",
+    "OviscaleXI/qwen-image-2.1-uncensored-aio-loras",
+    "ERSAI21/qwen-image-2.1-uncensored-aio-loras",
+    "inneimv/qwen-image-2.1-uncensored-aio-loras"
+  ],
+  "createdAt": "2026-09-24T08:35:55.000Z",
+  "usedStorage": 467164744
+}

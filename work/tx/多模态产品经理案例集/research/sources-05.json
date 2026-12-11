@@ -1,0 +1,10 @@
+[
+  {"id":"gemini-storybook","url":"https://gemini.google/overview/storybook/"},
+  {"id":"gemini-storybook-blog","url":"https://blog.google/products/gemini/storybook/"},
+  {"id":"lovart-marketers","url":"https://www.lovart.ai/marketers"},
+  {"id":"lovart-designers","url":"https://www.lovart.ai/designers"},
+  {"id":"lovart-docs","url":"https://www.lovart.ai/docs"},
+  {"id":"runway-references","url":"https://help.runwayml.com/hc/en-us/articles/40042719269267-Creating-with-Gen-4-Image-References"},
+  {"id":"runway-api-pricing","url":"https://docs.dev.runwayml.com/guides/pricing/"},
+  {"id":"luma-learning","url":"https://lumalabs.ai/learning-center"}
+]

@@ -1,0 +1,474 @@
+[
+  {
+    "text": "Skip to content",
+    "href": "#_top"
+  },
+  {
+    "text": "Kling 4.0 is on Runway Dev 20% off Through November 30 Get started",
+    "href": "https://dev.runway.com/login"
+  },
+  {
+    "text": "Runway Dev",
+    "href": "/"
+  },
+  {
+    "text": "Docs",
+    "href": "/"
+  },
+  {
+    "text": "API Reference",
+    "href": "/api"
+  },
+  {
+    "text": "Changelog",
+    "href": "/changelog"
+  },
+  {
+    "text": "Log In",
+    "href": "https://dev.runway.com/login"
+  },
+  {
+    "text": "Docs",
+    "href": "/"
+  },
+  {
+    "text": "API Reference",
+    "href": "/api"
+  },
+  {
+    "text": "Changelog",
+    "href": "/changelog"
+  },
+  {
+    "text": "Quickstart",
+    "href": "/guides/quickstart/"
+  },
+  {
+    "text": "Create your account",
+    "href": "/guides/setup/"
+  },
+  {
+    "text": "Install the plugin (recommended)",
+    "href": "/guides/plugin/"
+  },
+  {
+    "text": "Connect the MCP only",
+    "href": "/guides/mcp/"
+  },
+  {
+    "text": "Using the API",
+    "href": "/guides/using-the-api/"
+  },
+  {
+    "text": "Models",
+    "href": "/guides/models/"
+  },
+  {
+    "text": "Professional outputs",
+    "href": "/guides/professional-outputs/"
+  },
+  {
+    "text": "Pricing",
+    "href": "/guides/pricing/"
+  },
+  {
+    "text": "Go-live checklist",
+    "href": "/guides/go-live/"
+  },
+  {
+    "text": "Playground â",
+    "href": "https://dev.runway.com/models"
+  },
+  {
+    "text": "Overview",
+    "href": "/model-routers/"
+  },
+  {
+    "text": "Configuration",
+    "href": "/model-routers/configuration/"
+  },
+  {
+    "text": "Generating",
+    "href": "/model-routers/generating/"
+  },
+  {
+    "text": "Overview",
+    "href": "/characters/"
+  },
+  {
+    "text": "Quickstart",
+    "href": "/characters/quickstart/"
+  },
+  {
+    "text": "Custom Avatars",
+    "href": "/characters/create-your-own/"
+  },
+  {
+    "text": "Core Concepts",
+    "href": "/characters/concepts/"
+  },
+  {
+    "text": "Building Your Integration",
+    "href": "/characters/integration/"
+  },
+  {
+    "text": "Embedded Widget",
+    "href": "/characters/widget/"
+  },
+  {
+    "text": "Knowledge Base",
+    "href": "/characters/documents/"
+  },
+  {
+    "text": "Custom Voices",
+    "href": "/characters/custom-voice/"
+  },
+  {
+    "text": "Overview",
+    "href": "/characters/tools/"
+  },
+  {
+    "text": "Client tools",
+    "href": "/characters/tools/client-tools/"
+  },
+  {
+    "text": "Server tools",
+    "href": "/characters/tools/server-tools/"
+  },
+  {
+    "text": "Best practices",
+    "href": "/characters/tools/best-practices/"
+  },
+  {
+    "text": "Reference",
+    "href": "/characters/tools/reference/"
+  },
+  {
+    "text": "Video Meeting",
+    "href": "/characters/video-meeting/"
+  },
+  {
+    "text": "Camera and Screen Sharing",
+    "href": "/characters/screens/"
+  },
+  {
+    "text": "LiveKit Agents",
+    "href": "/characters/livekit/"
+  },
+  {
+    "text": "ElevenLabs Agents",
+    "href": "/characters/elevenlabs/"
+  },
+  {
+    "text": "Troubleshooting",
+    "href": "/characters/troubleshooting/"
+  },
+  {
+    "text": "SDK on GitHub â",
+    "href": "https://github.com/runwayml/avatars-sdk-react"
+  },
+  {
+    "text": "Overview",
+    "href": "/recipes/"
+  },
+  {
+    "text": "Product Ad",
+    "href": "/recipes/product-ad/"
+  },
+  {
+    "text": "Product Swap",
+    "href": "/recipes/product-swap/"
+  },
+  {
+    "text": "Product UGC",
+    "href": "/recipes/product-ugc/"
+  },
+  {
+    "text": "Multi-Shot Video",
+    "href": "/recipes/multi-shot-video/"
+  },
+  {
+    "text": "Ad Localization",
+    "href": "/recipes/ad-localization/"
+  },
+  {
+    "text": "Marketing Stock Image",
+    "href": "/recipes/marketing-stock-image/"
+  },
+  {
+    "text": "Product Campaign Image",
+    "href": "/recipes/product-campaign-image/"
+  },
+  {
+    "text": "Reference media guidelines",
+    "href": "/recipes/reference-media/"
+  },
+  {
+    "text": "Overview",
+    "href": "/workflows/"
+  },
+  {
+    "text": "Publishing",
+    "href": "/workflows/publishing/"
+  },
+  {
+    "text": "Running",
+    "href": "/workflows/running/"
+  },
+  {
+    "text": "SDKs",
+    "href": "/api-details/sdks/"
+  },
+  {
+    "text": "Inputs",
+    "href": "/assets/inputs/"
+  },
+  {
+    "text": "Outputs",
+    "href": "/assets/outputs/"
+  },
+  {
+    "text": "Uploads",
+    "href": "/assets/uploads/"
+  },
+  {
+    "text": "Content moderation",
+    "href": "/api-details/moderation/"
+  },
+  {
+    "text": "Autobilling",
+    "href": "/usage/autobilling/"
+  },
+  {
+    "text": "Usage tiers",
+    "href": "/usage/tiers/"
+  },
+  {
+    "text": "Attribution",
+    "href": "/usage/attribution/"
+  },
+  {
+    "text": "Projects and roles",
+    "href": "/usage/organizations-and-roles/"
+  },
+  {
+    "text": "Request tags",
+    "href": "/usage/request-tags/"
+  },
+  {
+    "text": "Workspace reporting",
+    "href": "/usage/workspace-reporting/"
+  },
+  {
+    "text": "AWS Marketplace",
+    "href": "/usage/aws-marketplace/"
+  },
+  {
+    "text": "Web app: Hair makeover",
+    "href": "https://github.com/runwayml/hair-makeover-api-demo"
+  },
+  {
+    "text": "Chrome extension: Generate video from any image",
+    "href": "https://github.com/runwayml/chrome-extension-tutorial"
+  },
+  {
+    "text": "Chrome extension: Virtual try on",
+    "href": "https://github.com/runwayml/try-on-chrome-extension"
+  },
+  {
+    "text": "Figma plugin: Image and Video Generator",
+    "href": "https://github.com/runwayml/figma-plugin"
+  },
+  {
+    "text": "HTTP Errors",
+    "href": "/errors/errors/"
+  },
+  {
+    "text": "Task failures",
+    "href": "/errors/task-failures/"
+  },
+  {
+    "text": "Troubleshooting",
+    "href": "/errors/troubleshooting/"
+  },
+  {
+    "text": "Changelog",
+    "href": "/changelog/"
+  },
+  {
+    "text": "Overview",
+    "href": "/api-details/versioning/"
+  },
+  {
+    "text": "Version 2024-11-06",
+    "href": "/api-details/versions/2024-11-06/"
+  },
+  {
+    "text": "Overview",
+    "href": "#_top"
+  },
+  {
+    "text": "Models",
+    "href": "#models"
+  },
+  {
+    "text": "Start Building",
+    "href": "#start-building"
+  },
+  {
+    "text": "Quickstart",
+    "href": "#quickstart"
+  },
+  {
+    "text": "Enterprise Scale",
+    "href": "#enterprise-scale"
+  },
+  {
+    "text": "Enterprise Benefits",
+    "href": "#enterprise-benefits"
+  },
+  {
+    "text": "Overview",
+    "href": "#_top"
+  },
+  {
+    "text": "Models",
+    "href": "#models"
+  },
+  {
+    "text": "Start Building",
+    "href": "#start-building"
+  },
+  {
+    "text": "Quickstart",
+    "href": "#quickstart"
+  },
+  {
+    "text": "Enterprise Scale",
+    "href": "#enterprise-scale"
+  },
+  {
+    "text": "Enterprise Benefits",
+    "href": "#enterprise-benefits"
+  },
+  {
+    "text": "View as Markdown Open this page as Markdown",
+    "href": "#"
+  },
+  {
+    "text": "Open in ChatGPT Get insights from ChatGPT",
+    "href": "#"
+  },
+  {
+    "text": "Open in Claude Get insights from Claude",
+    "href": "#"
+  },
+  {
+    "text": "Connect to Cursor Open page context in Cursor",
+    "href": "#"
+  },
+  {
+    "text": "Get started today",
+    "href": "https://dev.runway.com/"
+  },
+  {
+    "text": "",
+    "href": "#models"
+  },
+  {
+    "text": "Section titled âModelsâ",
+    "href": "#models"
+  },
+  {
+    "text": "",
+    "href": "/api#tag/Start-generating/paths/~1v1~1image_to_video/post"
+  },
+  {
+    "text": "",
+    "href": "/api#tag/Start-generating/paths/~1v1~1image_to_video/post"
+  },
+  {
+    "text": "",
+    "href": "/api/#tag/Start-generating/paths/~1v1~1video_to_video/post"
+  },
+  {
+    "text": "",
+    "href": "/api#tag/Start-generating/paths/~1v1~1text_to_image/post"
+  },
+  {
+    "text": "here",
+    "href": "guides/models"
+  },
+  {
+    "text": "",
+    "href": "#start-building"
+  },
+  {
+    "text": "Section titled âStart Buildingâ",
+    "href": "#start-building"
+  },
+  {
+    "text": "Quickstart",
+    "href": "/guides/quickstart"
+  },
+  {
+    "text": "Install the plugin",
+    "href": "/guides/plugin"
+  },
+  {
+    "text": "Using the API",
+    "href": "/guides/using-the-api"
+  },
+  {
+    "text": "API Reference",
+    "href": "/api"
+  },
+  {
+    "text": "Go-live checklist",
+    "href": "/guides/go-live"
+  },
+  {
+    "text": "Runway Agent Skills",
+    "href": "https://github.com/runwayml/skills"
+  },
+  {
+    "text": "",
+    "href": "#quickstart"
+  },
+  {
+    "text": "Section titled âQuickstartâ",
+    "href": "#quickstart"
+  },
+  {
+    "text": "Quickstart",
+    "href": "/guides/quickstart"
+  },
+  {
+    "text": "Node",
+    "href": "#tab-panel-439"
+  },
+  {
+    "text": "Python",
+    "href": "#tab-panel-440"
+  },
+  {
+    "text": "",
+    "href": "#enterprise-scale"
+  },
+  {
+    "text": "Section titled âEnterprise Scaleâ",
+    "href": "#enterprise-scale"
+  },
+  {
+    "text": "the self-serve tiers",
+    "href": "./usage/tiers#tiers"
+  },
+  {
+    "text": "",
+    "href": "#enterprise-benefits"
+  },
+  {
+    "text": "Section titled âEnterprise Benefitsâ",
+    "href": "#enterprise-benefits"
+  }
+]

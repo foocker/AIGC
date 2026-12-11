@@ -1,0 +1,90 @@
+[
+  {
+    "id": "gemini-storybook",
+    "url": "https://gemini.google/overview/storybook/",
+    "accessed_at": "2026-12-10T10:56:01.734462+08:00",
+    "status": 200,
+    "final_url": "https://gemini.google/overview/storybook/",
+    "sha256": "439f0abb3097ffe3666b3e4cb978d3196d0179479b62ce635a4e4b6cfd3554fb",
+    "title": "Gemini Storybook — for the stories only you could imagine",
+    "chars": 7609,
+    "text_file": "gemini-storybook.txt"
+  },
+  {
+    "id": "gemini-storybook-blog",
+    "url": "https://blog.google/products/gemini/storybook/",
+    "accessed_at": "2026-12-10T10:56:01.734462+08:00",
+    "status": 404,
+    "final_url": "https://blog.google/products/gemini/storybook/",
+    "sha256": "8405d1be238785ca8fd974d5e7c3f76f7cf3bba29d8d12bd0243e922249127ea",
+    "title": "Error 404 (Not Found)!!!",
+    "chars": 1415,
+    "text_file": "gemini-storybook-blog.txt"
+  },
+  {
+    "id": "lovart-marketers",
+    "url": "https://www.lovart.ai/marketers",
+    "accessed_at": "2026-12-10T10:56:01.735461+08:00",
+    "status": 200,
+    "final_url": "https://www.lovart.ai/marketers",
+    "sha256": "ca8b7360c630d5fed3af34f3614e9fb9fdc5a92016094fe557c999b46b754055",
+    "title": "Lovart for Marketers | AI Marketing Creative",
+    "chars": 3725,
+    "text_file": "lovart-marketers.txt"
+  },
+  {
+    "id": "lovart-designers",
+    "url": "https://www.lovart.ai/designers",
+    "accessed_at": "2026-12-10T10:56:01.735461+08:00",
+    "status": 200,
+    "final_url": "https://www.lovart.ai/designers",
+    "sha256": "8ad9bcf94be2fab4fd411e10049fe22c5cf55e2c41a9cd297ad643d80b966d98",
+    "title": "Lovart for Designers | AI Design Agent",
+    "chars": 4257,
+    "text_file": "lovart-designers.txt"
+  },
+  {
+    "id": "lovart-docs",
+    "url": "https://www.lovart.ai/docs",
+    "accessed_at": "2026-12-10T10:56:01.735461+08:00",
+    "status": 200,
+    "final_url": "https://www.lovart.ai/docs/getting-started/how-lovart-works",
+    "sha256": "ead7b3b3cca54fd0d07e56eb70de5d4ccdbe74433ea5b27004ef88bc4facfb84",
+    "title": "How Lovart Works",
+    "chars": 4202,
+    "text_file": "lovart-docs.txt"
+  },
+  {
+    "id": "runway-references",
+    "url": "https://help.runwayml.com/hc/en-us/articles/40042719269267-Creating-with-Gen-4-Image-References",
+    "accessed_at": "2026-12-10T10:56:01.735461+08:00",
+    "status": 403,
+    "final_url": "https://help.runwayml.com/hc/en-us/articles/40042719269267-Creating-with-Gen-4-Image-References",
+    "sha256": "e723cbed4428f24d1c1ca0e567ea31007aa682bace0a9ee3651f4751a2b70fb7",
+    "title": "Just a moment...",
+    "chars": 16,
+    "text_file": "runway-references.txt"
+  },
+  {
+    "id": "runway-api-pricing",
+    "url": "https://docs.dev.runwayml.com/guides/pricing/",
+    "accessed_at": "2026-12-10T10:56:03.139449+08:00",
+    "status": 200,
+    "final_url": "https://docs.dev.runwayml.com/guides/pricing/",
+    "sha256": "4cffb396ddf3e933b4632ace4b83273272887f19e503b30b000d398598b212ab",
+    "title": "API Pricing & Costs | Runway Dev",
+    "chars": 31185,
+    "text_file": "runway-api-pricing.txt"
+  },
+  {
+    "id": "luma-learning",
+    "url": "https://lumalabs.ai/learning-center",
+    "accessed_at": "2026-12-10T10:56:04.108229+08:00",
+    "status": 200,
+    "final_url": "https://lumalabs.ai/learning-center",
+    "sha256": "bb61bcf9f5f18ce3d3c0a2c4b125e5fb13f1e41ac73e3651a06155b9aea9e64d",
+    "title": "Luma Learning Center | Luma",
+    "chars": 6078,
+    "text_file": "luma-learning.txt"
+  }
+]

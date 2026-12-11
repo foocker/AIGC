@@ -1,0 +1,106 @@
+{
+  "_id": "6ab8ccb2d68b158968382625",
+  "id": "ML-Intern-lab/Qwen-Image-2.1-doodle-in-LoRA",
+  "private": false,
+  "pipeline_tag": "image-to-image",
+  "library_name": "diffusers",
+  "tags": [
+    "diffusers",
+    "lora",
+    "qwen-image",
+    "image-editing",
+    "inpainting",
+    "scribble",
+    "image-to-image",
+    "dataset:ML-Intern-lab/doodle-in-pairs",
+    "base_model:Qwen/Qwen-Image-2.1",
+    "base_model:adapter:Qwen/Qwen-Image-2.1",
+    "license:other",
+    "region:us"
+  ],
+  "downloads": 663,
+  "likes": 21,
+  "modelId": "ML-Intern-lab/Qwen-Image-2.1-doodle-in-LoRA",
+  "author": "ML-Intern-lab",
+  "sha": "cd3fe4d2d568d7224e18d06a732c3b49e55defad",
+  "lastModified": "2026-09-29T05:11:05.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "base_model": [
+      "Qwen/Qwen-Image-2.1"
+    ],
+    "library_name": "diffusers",
+    "pipeline_tag": "image-to-image",
+    "license": "other",
+    "license_name": "qwen-research",
+    "license_link": "LICENSE",
+    "datasets": [
+      "ML-Intern-lab/doodle-in-pairs"
+    ],
+    "tags": [
+      "lora",
+      "qwen-image",
+      "image-editing",
+      "inpainting",
+      "scribble"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "LICENSE"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "checkpoints/doodle_in_lora_qwen21/doodle_in_lora_qwen21.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/doodle_in_lora_qwen21/doodle_in_lora_qwen21_000000500.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/doodle_in_lora_qwen21/doodle_in_lora_qwen21_000001000.safetensors"
+    },
+    {
+      "rfilename": "checkpoints/doodle_in_lora_qwen21/doodle_in_lora_qwen21_000001500.safetensors"
+    },
+    {
+      "rfilename": "config.yaml"
+    },
+    {
+      "rfilename": "convert_lora.py"
+    },
+    {
+      "rfilename": "doodle_in_lora_qwen21.safetensors"
+    },
+    {
+      "rfilename": "doodle_in_lora_qwen21_000000500.safetensors"
+    },
+    {
+      "rfilename": "doodle_in_lora_qwen21_000001000.safetensors"
+    },
+    {
+      "rfilename": "doodle_in_lora_qwen21_000001500.safetensors"
+    },
+    {
+      "rfilename": "doodle_in_lora_qwen21_gate_up_split.safetensors"
+    },
+    {
+      "rfilename": "optimizer.pt"
+    }
+  ],
+  "spaces": [
+    "prithivMLmods/Qwen-Image-2.1-LoRAs-PnP",
+    "ML-Intern-lab/Qwen-Image-2.1-doodle-in-LoRA",
+    "SudoRmRfMe/Qwen-Image-2.1-LoRAs-PnP",
+    "tteq/Qwen-Image-2.1-LoRAs-PnP"
+  ],
+  "createdAt": "2026-09-27T07:58:42.000Z",
+  "usedStorage": 967906021
+}

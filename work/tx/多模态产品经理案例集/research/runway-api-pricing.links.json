@@ -1,0 +1,806 @@
+[
+  {
+    "text": "Skip to content",
+    "href": "#_top"
+  },
+  {
+    "text": "Kling 4.0 is on Runway Dev 20% off Through November 30 Get started",
+    "href": "https://dev.runway.com/login"
+  },
+  {
+    "text": "Runway Dev",
+    "href": "/"
+  },
+  {
+    "text": "Docs",
+    "href": "/"
+  },
+  {
+    "text": "API Reference",
+    "href": "/api"
+  },
+  {
+    "text": "Changelog",
+    "href": "/changelog"
+  },
+  {
+    "text": "Log In",
+    "href": "https://dev.runway.com/login"
+  },
+  {
+    "text": "Docs",
+    "href": "/"
+  },
+  {
+    "text": "API Reference",
+    "href": "/api"
+  },
+  {
+    "text": "Changelog",
+    "href": "/changelog"
+  },
+  {
+    "text": "Quickstart",
+    "href": "/guides/quickstart/"
+  },
+  {
+    "text": "Create your account",
+    "href": "/guides/setup/"
+  },
+  {
+    "text": "Install the plugin (recommended)",
+    "href": "/guides/plugin/"
+  },
+  {
+    "text": "Connect the MCP only",
+    "href": "/guides/mcp/"
+  },
+  {
+    "text": "Using the API",
+    "href": "/guides/using-the-api/"
+  },
+  {
+    "text": "Models",
+    "href": "/guides/models/"
+  },
+  {
+    "text": "Professional outputs",
+    "href": "/guides/professional-outputs/"
+  },
+  {
+    "text": "Pricing",
+    "href": "/guides/pricing/"
+  },
+  {
+    "text": "Go-live checklist",
+    "href": "/guides/go-live/"
+  },
+  {
+    "text": "Playground â",
+    "href": "https://dev.runway.com/models"
+  },
+  {
+    "text": "Overview",
+    "href": "/model-routers/"
+  },
+  {
+    "text": "Configuration",
+    "href": "/model-routers/configuration/"
+  },
+  {
+    "text": "Generating",
+    "href": "/model-routers/generating/"
+  },
+  {
+    "text": "Overview",
+    "href": "/characters/"
+  },
+  {
+    "text": "Quickstart",
+    "href": "/characters/quickstart/"
+  },
+  {
+    "text": "Custom Avatars",
+    "href": "/characters/create-your-own/"
+  },
+  {
+    "text": "Core Concepts",
+    "href": "/characters/concepts/"
+  },
+  {
+    "text": "Building Your Integration",
+    "href": "/characters/integration/"
+  },
+  {
+    "text": "Embedded Widget",
+    "href": "/characters/widget/"
+  },
+  {
+    "text": "Knowledge Base",
+    "href": "/characters/documents/"
+  },
+  {
+    "text": "Custom Voices",
+    "href": "/characters/custom-voice/"
+  },
+  {
+    "text": "Overview",
+    "href": "/characters/tools/"
+  },
+  {
+    "text": "Client tools",
+    "href": "/characters/tools/client-tools/"
+  },
+  {
+    "text": "Server tools",
+    "href": "/characters/tools/server-tools/"
+  },
+  {
+    "text": "Best practices",
+    "href": "/characters/tools/best-practices/"
+  },
+  {
+    "text": "Reference",
+    "href": "/characters/tools/reference/"
+  },
+  {
+    "text": "Video Meeting",
+    "href": "/characters/video-meeting/"
+  },
+  {
+    "text": "Camera and Screen Sharing",
+    "href": "/characters/screens/"
+  },
+  {
+    "text": "LiveKit Agents",
+    "href": "/characters/livekit/"
+  },
+  {
+    "text": "ElevenLabs Agents",
+    "href": "/characters/elevenlabs/"
+  },
+  {
+    "text": "Troubleshooting",
+    "href": "/characters/troubleshooting/"
+  },
+  {
+    "text": "SDK on GitHub â",
+    "href": "https://github.com/runwayml/avatars-sdk-react"
+  },
+  {
+    "text": "Overview",
+    "href": "/recipes/"
+  },
+  {
+    "text": "Product Ad",
+    "href": "/recipes/product-ad/"
+  },
+  {
+    "text": "Product Swap",
+    "href": "/recipes/product-swap/"
+  },
+  {
+    "text": "Product UGC",
+    "href": "/recipes/product-ugc/"
+  },
+  {
+    "text": "Multi-Shot Video",
+    "href": "/recipes/multi-shot-video/"
+  },
+  {
+    "text": "Ad Localization",
+    "href": "/recipes/ad-localization/"
+  },
+  {
+    "text": "Marketing Stock Image",
+    "href": "/recipes/marketing-stock-image/"
+  },
+  {
+    "text": "Product Campaign Image",
+    "href": "/recipes/product-campaign-image/"
+  },
+  {
+    "text": "Reference media guidelines",
+    "href": "/recipes/reference-media/"
+  },
+  {
+    "text": "Overview",
+    "href": "/workflows/"
+  },
+  {
+    "text": "Publishing",
+    "href": "/workflows/publishing/"
+  },
+  {
+    "text": "Running",
+    "href": "/workflows/running/"
+  },
+  {
+    "text": "SDKs",
+    "href": "/api-details/sdks/"
+  },
+  {
+    "text": "Inputs",
+    "href": "/assets/inputs/"
+  },
+  {
+    "text": "Outputs",
+    "href": "/assets/outputs/"
+  },
+  {
+    "text": "Uploads",
+    "href": "/assets/uploads/"
+  },
+  {
+    "text": "Content moderation",
+    "href": "/api-details/moderation/"
+  },
+  {
+    "text": "Autobilling",
+    "href": "/usage/autobilling/"
+  },
+  {
+    "text": "Usage tiers",
+    "href": "/usage/tiers/"
+  },
+  {
+    "text": "Attribution",
+    "href": "/usage/attribution/"
+  },
+  {
+    "text": "Projects and roles",
+    "href": "/usage/organizations-and-roles/"
+  },
+  {
+    "text": "Request tags",
+    "href": "/usage/request-tags/"
+  },
+  {
+    "text": "Workspace reporting",
+    "href": "/usage/workspace-reporting/"
+  },
+  {
+    "text": "AWS Marketplace",
+    "href": "/usage/aws-marketplace/"
+  },
+  {
+    "text": "Web app: Hair makeover",
+    "href": "https://github.com/runwayml/hair-makeover-api-demo"
+  },
+  {
+    "text": "Chrome extension: Generate video from any image",
+    "href": "https://github.com/runwayml/chrome-extension-tutorial"
+  },
+  {
+    "text": "Chrome extension: Virtual try on",
+    "href": "https://github.com/runwayml/try-on-chrome-extension"
+  },
+  {
+    "text": "Figma plugin: Image and Video Generator",
+    "href": "https://github.com/runwayml/figma-plugin"
+  },
+  {
+    "text": "HTTP Errors",
+    "href": "/errors/errors/"
+  },
+  {
+    "text": "Task failures",
+    "href": "/errors/task-failures/"
+  },
+  {
+    "text": "Troubleshooting",
+    "href": "/errors/troubleshooting/"
+  },
+  {
+    "text": "Changelog",
+    "href": "/changelog/"
+  },
+  {
+    "text": "Overview",
+    "href": "/api-details/versioning/"
+  },
+  {
+    "text": "Version 2024-11-06",
+    "href": "/api-details/versions/2024-11-06/"
+  },
+  {
+    "text": "Overview",
+    "href": "#_top"
+  },
+  {
+    "text": "Video Generation Pricing",
+    "href": "#video-generation-pricing"
+  },
+  {
+    "text": "Professional and HDR output formats",
+    "href": "#professional-and-hdr-output-formats"
+  },
+  {
+    "text": "3D generation pricing",
+    "href": "#3d-generation-pricing"
+  },
+  {
+    "text": "Tripo H3.1 options",
+    "href": "#tripo-h31-options"
+  },
+  {
+    "text": "Hunyuan 3D 3.1 Pro options",
+    "href": "#hunyuan-3d-31-pro-options"
+  },
+  {
+    "text": "Image Generation Pricing",
+    "href": "#image-generation-pricing"
+  },
+  {
+    "text": "Grok Imagine Image 2",
+    "href": "#grok-imagine-image-2"
+  },
+  {
+    "text": "MiniMax H3 Image",
+    "href": "#minimax-h3-image"
+  },
+  {
+    "text": "Seedream 5.5",
+    "href": "#seedream-55"
+  },
+  {
+    "text": "Seedream 5.5 Layers",
+    "href": "#seedream-55-layers"
+  },
+  {
+    "text": "Seedream 5 Pro Layers",
+    "href": "#seedream-5-pro-layers"
+  },
+  {
+    "text": "Ideogram 4.5 and 4.0",
+    "href": "#ideogram-45-and-40"
+  },
+  {
+    "text": "Ideogram Vector",
+    "href": "#ideogram-vector"
+  },
+  {
+    "text": "GPT Image 2",
+    "href": "#gpt-image-2"
+  },
+  {
+    "text": "GPT Image 2.6 Flare and Sunburst",
+    "href": "#gpt-image-26-flare-and-sunburst"
+  },
+  {
+    "text": "GPT Image 2.5 Flare and Sunburst",
+    "href": "#gpt-image-25-flare-and-sunburst"
+  },
+  {
+    "text": "Image Upscale Pricing",
+    "href": "#image-upscale-pricing"
+  },
+  {
+    "text": "Video Upscale Pricing",
+    "href": "#video-upscale-pricing"
+  },
+  {
+    "text": "Enhance Frame Rate Pricing",
+    "href": "#enhance-frame-rate-pricing"
+  },
+  {
+    "text": "SDR to HDR Pricing",
+    "href": "#sdr-to-hdr-pricing"
+  },
+  {
+    "text": "Audio Generation Pricing",
+    "href": "#audio-generation-pricing"
+  },
+  {
+    "text": "Real-time Pricing",
+    "href": "#real-time-pricing"
+  },
+  {
+    "text": "Recipe Pricing",
+    "href": "#recipe-pricing"
+  },
+  {
+    "text": "Cost calculator",
+    "href": "#cost-calculator"
+  },
+  {
+    "text": "Overview",
+    "href": "#_top"
+  },
+  {
+    "text": "Video Generation Pricing",
+    "href": "#video-generation-pricing"
+  },
+  {
+    "text": "Professional and HDR output formats",
+    "href": "#professional-and-hdr-output-formats"
+  },
+  {
+    "text": "3D generation pricing",
+    "href": "#3d-generation-pricing"
+  },
+  {
+    "text": "Tripo H3.1 options",
+    "href": "#tripo-h31-options"
+  },
+  {
+    "text": "Hunyuan 3D 3.1 Pro options",
+    "href": "#hunyuan-3d-31-pro-options"
+  },
+  {
+    "text": "Image Generation Pricing",
+    "href": "#image-generation-pricing"
+  },
+  {
+    "text": "Grok Imagine Image 2",
+    "href": "#grok-imagine-image-2"
+  },
+  {
+    "text": "MiniMax H3 Image",
+    "href": "#minimax-h3-image"
+  },
+  {
+    "text": "Seedream 5.5",
+    "href": "#seedream-55"
+  },
+  {
+    "text": "Seedream 5.5 Layers",
+    "href": "#seedream-55-layers"
+  },
+  {
+    "text": "Seedream 5 Pro Layers",
+    "href": "#seedream-5-pro-layers"
+  },
+  {
+    "text": "Ideogram 4.5 and 4.0",
+    "href": "#ideogram-45-and-40"
+  },
+  {
+    "text": "Ideogram Vector",
+    "href": "#ideogram-vector"
+  },
+  {
+    "text": "GPT Image 2",
+    "href": "#gpt-image-2"
+  },
+  {
+    "text": "GPT Image 2.6 Flare and Sunburst",
+    "href": "#gpt-image-26-flare-and-sunburst"
+  },
+  {
+    "text": "GPT Image 2.5 Flare and Sunburst",
+    "href": "#gpt-image-25-flare-and-sunburst"
+  },
+  {
+    "text": "Image Upscale Pricing",
+    "href": "#image-upscale-pricing"
+  },
+  {
+    "text": "Video Upscale Pricing",
+    "href": "#video-upscale-pricing"
+  },
+  {
+    "text": "Enhance Frame Rate Pricing",
+    "href": "#enhance-frame-rate-pricing"
+  },
+  {
+    "text": "SDR to HDR Pricing",
+    "href": "#sdr-to-hdr-pricing"
+  },
+  {
+    "text": "Audio Generation Pricing",
+    "href": "#audio-generation-pricing"
+  },
+  {
+    "text": "Real-time Pricing",
+    "href": "#real-time-pricing"
+  },
+  {
+    "text": "Recipe Pricing",
+    "href": "#recipe-pricing"
+  },
+  {
+    "text": "Cost calculator",
+    "href": "#cost-calculator"
+  },
+  {
+    "text": "View as Markdown Open this page as Markdown",
+    "href": "#"
+  },
+  {
+    "text": "Open in ChatGPT Get insights from ChatGPT",
+    "href": "#"
+  },
+  {
+    "text": "Open in Claude Get insights from Claude",
+    "href": "#"
+  },
+  {
+    "text": "Connect to Cursor Open page context in Cursor",
+    "href": "#"
+  },
+  {
+    "text": "Create an account",
+    "href": "https://dev.runway.com/"
+  },
+  {
+    "text": "Model Router",
+    "href": "/model-routers"
+  },
+  {
+    "text": "",
+    "href": "#video-generation-pricing"
+  },
+  {
+    "text": "Section titled âVideo Generation Pricingâ",
+    "href": "#video-generation-pricing"
+  },
+  {
+    "text": "draft mode",
+    "href": "/guides/models#seedance-25-draft-mode"
+  },
+  {
+    "text": "",
+    "href": "#professional-and-hdr-output-formats"
+  },
+  {
+    "text": "Section titled âProfessional and HDR output formatsâ",
+    "href": "#professional-and-hdr-output-formats"
+  },
+  {
+    "text": "Professional outputs",
+    "href": "/guides/professional-outputs#editorial-containers"
+  },
+  {
+    "text": "",
+    "href": "#3d-generation-pricing"
+  },
+  {
+    "text": "Section titled â3D generation pricingâ",
+    "href": "#3d-generation-pricing"
+  },
+  {
+    "text": "",
+    "href": "#tripo-h31-options"
+  },
+  {
+    "text": "Section titled âTripo H3.1 optionsâ",
+    "href": "#tripo-h31-options"
+  },
+  {
+    "text": "",
+    "href": "#hunyuan-3d-31-pro-options"
+  },
+  {
+    "text": "Section titled âHunyuan 3D 3.1 Pro optionsâ",
+    "href": "#hunyuan-3d-31-pro-options"
+  },
+  {
+    "text": "",
+    "href": "#image-generation-pricing"
+  },
+  {
+    "text": "Section titled âImage Generation Pricingâ",
+    "href": "#image-generation-pricing"
+  },
+  {
+    "text": "details",
+    "href": "#grok-imagine-image-2"
+  },
+  {
+    "text": "details",
+    "href": "#minimax-h3-image"
+  },
+  {
+    "text": "details",
+    "href": "#seedream-55"
+  },
+  {
+    "text": "details",
+    "href": "#seedream-55-layers"
+  },
+  {
+    "text": "details",
+    "href": "#seedream-5-pro-layers"
+  },
+  {
+    "text": "details",
+    "href": "#ideogram-45-and-40"
+  },
+  {
+    "text": "details",
+    "href": "#ideogram-45-and-40"
+  },
+  {
+    "text": "details",
+    "href": "#ideogram-vector"
+  },
+  {
+    "text": "details",
+    "href": "#gpt-image-2"
+  },
+  {
+    "text": "details",
+    "href": "#gpt-image-26-flare-and-sunburst"
+  },
+  {
+    "text": "details",
+    "href": "#gpt-image-26-flare-and-sunburst"
+  },
+  {
+    "text": "details",
+    "href": "#gpt-image-25-flare-and-sunburst"
+  },
+  {
+    "text": "details",
+    "href": "#gpt-image-25-flare-and-sunburst"
+  },
+  {
+    "text": "",
+    "href": "#grok-imagine-image-2"
+  },
+  {
+    "text": "Section titled âGrok Imagine Image 2â",
+    "href": "#grok-imagine-image-2"
+  },
+  {
+    "text": "",
+    "href": "#minimax-h3-image"
+  },
+  {
+    "text": "Section titled âMiniMax H3 Imageâ",
+    "href": "#minimax-h3-image"
+  },
+  {
+    "text": "cost calculator",
+    "href": "#cost-calculator"
+  },
+  {
+    "text": "",
+    "href": "#seedream-55"
+  },
+  {
+    "text": "Section titled âSeedream 5.5â",
+    "href": "#seedream-55"
+  },
+  {
+    "text": "",
+    "href": "#seedream-55-layers"
+  },
+  {
+    "text": "Section titled âSeedream 5.5 Layersâ",
+    "href": "#seedream-55-layers"
+  },
+  {
+    "text": "",
+    "href": "#seedream-5-pro-layers"
+  },
+  {
+    "text": "Section titled âSeedream 5 Pro Layersâ",
+    "href": "#seedream-5-pro-layers"
+  },
+  {
+    "text": "",
+    "href": "#ideogram-45-and-40"
+  },
+  {
+    "text": "Section titled âIdeogram 4.5 and 4.0â",
+    "href": "#ideogram-45-and-40"
+  },
+  {
+    "text": "",
+    "href": "#ideogram-vector"
+  },
+  {
+    "text": "Section titled âIdeogram Vectorâ",
+    "href": "#ideogram-vector"
+  },
+  {
+    "text": "",
+    "href": "#gpt-image-2"
+  },
+  {
+    "text": "Section titled âGPT Image 2â",
+    "href": "#gpt-image-2"
+  },
+  {
+    "text": "",
+    "href": "#gpt-image-26-flare-and-sunburst"
+  },
+  {
+    "text": "Section titled âGPT Image 2.6 Flare and Sunburstâ",
+    "href": "#gpt-image-26-flare-and-sunburst"
+  },
+  {
+    "text": "GPT Image 2.5",
+    "href": "#gpt-image-25-flare-and-sunburst"
+  },
+  {
+    "text": "",
+    "href": "#gpt-image-25-flare-and-sunburst"
+  },
+  {
+    "text": "Section titled âGPT Image 2.5 Flare and Sunburstâ",
+    "href": "#gpt-image-25-flare-and-sunburst"
+  },
+  {
+    "text": "",
+    "href": "#image-upscale-pricing"
+  },
+  {
+    "text": "Section titled âImage Upscale Pricingâ",
+    "href": "#image-upscale-pricing"
+  },
+  {
+    "text": "",
+    "href": "#video-upscale-pricing"
+  },
+  {
+    "text": "Section titled âVideo Upscale Pricingâ",
+    "href": "#video-upscale-pricing"
+  },
+  {
+    "text": "Enhance Frame Rate pricing",
+    "href": "#enhance-frame-rate-pricing"
+  },
+  {
+    "text": "",
+    "href": "#enhance-frame-rate-pricing"
+  },
+  {
+    "text": "Section titled âEnhance Frame Rate Pricingâ",
+    "href": "#enhance-frame-rate-pricing"
+  },
+  {
+    "text": "",
+    "href": "#sdr-to-hdr-pricing"
+  },
+  {
+    "text": "Section titled âSDR to HDR Pricingâ",
+    "href": "#sdr-to-hdr-pricing"
+  },
+  {
+    "text": "",
+    "href": "#audio-generation-pricing"
+  },
+  {
+    "text": "Section titled âAudio Generation Pricingâ",
+    "href": "#audio-generation-pricing"
+  },
+  {
+    "text": "",
+    "href": "#real-time-pricing"
+  },
+  {
+    "text": "Section titled âReal-time Pricingâ",
+    "href": "#real-time-pricing"
+  },
+  {
+    "text": "",
+    "href": "#recipe-pricing"
+  },
+  {
+    "text": "Section titled âRecipe Pricingâ",
+    "href": "#recipe-pricing"
+  },
+  {
+    "text": "Image Generation Pricing",
+    "href": "#image-generation-pricing"
+  },
+  {
+    "text": "",
+    "href": "#cost-calculator"
+  },
+  {
+    "text": "Section titled âCost calculatorâ",
+    "href": "#cost-calculator"
+  },
+  {
+    "text": "Professional outputs",
+    "href": "/guides/professional-outputs/"
+  },
+  {
+    "text": "Go-live checklist",
+    "href": "/guides/go-live/"
+  }
+]

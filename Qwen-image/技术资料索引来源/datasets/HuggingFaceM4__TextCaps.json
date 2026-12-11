@@ -1,0 +1,34 @@
+{
+  "_id": "638fac6c2ddd69e70b88c4a4",
+  "id": "HuggingFaceM4/TextCaps",
+  "author": "HuggingFaceM4",
+  "sha": "4e7b9d3eb67b6ce54ef37ea23f276ebe21f63aa2",
+  "lastModified": "2022-12-09T01:38:32.000Z",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "tags": [
+    "license:cc-by-4.0",
+    "region:us"
+  ],
+  "citation": "@article{sidorov2019textcaps,\n    title={TextCaps: a Dataset for Image Captioningwith Reading Comprehension},\n    author={Sidorov, Oleksii and Hu, Ronghang and Rohrbach, Marcus and Singh, Amanpreet},\n    journal={arXiv preprint arXiv:2003.12462},\n    year={2020}\n}",
+  "description": "extCaps requires models to read and reason about text in images to generate captions about them. Specifically, models need to incorporate a new modality of text present in the images and reason over it and visual content in the image to generate image descriptions.\nCurrent state-of-the-art models fail to generate captions for images in TextCaps because they do not have text reading and reasoning capabilities. See the examples in the image to compare ground truth answers and corresponding predictions by a state-of-the-art model.",
+  "downloads": 127,
+  "likes": 1,
+  "cardData": {
+    "license": "cc-by-4.0"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "TextCaps.py"
+    }
+  ],
+  "createdAt": "2022-12-06T20:56:12.000Z",
+  "usedStorage": 8075843107
+}

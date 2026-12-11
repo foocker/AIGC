@@ -1,0 +1,94 @@
+{
+  "_id": "6ab89048523bc89cc35f4ea3",
+  "id": "chriswritescode/Turbo8-LoRA-Qwen-Image-2.1",
+  "private": false,
+  "pipeline_tag": "text-to-image",
+  "library_name": "diffusers",
+  "tags": [
+    "diffusers",
+    "lora",
+    "distillation",
+    "dmd2",
+    "few-step",
+    "text-to-image",
+    "image-editing",
+    "rgba",
+    "comfyui",
+    "base_model:Qwen/Qwen-Image-2.1",
+    "base_model:adapter:Qwen/Qwen-Image-2.1",
+    "license:other",
+    "region:us"
+  ],
+  "downloads": 9332,
+  "likes": 28,
+  "modelId": "chriswritescode/Turbo8-LoRA-Qwen-Image-2.1",
+  "author": "chriswritescode",
+  "sha": "611a3f86d0cc53d21a1a09d07ea7dc82df3d68a1",
+  "lastModified": "2026-09-27T03:43:12.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "other",
+    "license_name": "qwen-research",
+    "license_link": "LICENSE",
+    "base_model": "Qwen/Qwen-Image-2.1",
+    "base_model_relation": "adapter",
+    "pipeline_tag": "text-to-image",
+    "library_name": "diffusers",
+    "tags": [
+      "lora",
+      "distillation",
+      "dmd2",
+      "few-step",
+      "text-to-image",
+      "image-editing",
+      "rgba",
+      "comfyui"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "LICENSE"
+    },
+    {
+      "rfilename": "NOTICE"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "assets/showcase.jpg"
+    },
+    {
+      "rfilename": "assets/teacher_vs_turbo8.jpg"
+    },
+    {
+      "rfilename": "comfyui/turbo8_edit.json"
+    },
+    {
+      "rfilename": "comfyui/turbo8_t2i.json"
+    },
+    {
+      "rfilename": "turbo8_lora_step2500.safetensors"
+    }
+  ],
+  "spaces": [
+    "M3st3rJ4k3l/qwen-image-2.1-multi-Loras",
+    "hugging-apps/turbo8-qwen-image-2-1",
+    "Maximofn/Qwen-Image-2.1-studio",
+    "sefulretelei/Qwen-Image-2.1-studio",
+    "MariucaFuckingGood/Qwen-Image-2.1-studio",
+    "PaulVodafone/Qwen-Image-2.1-studio",
+    "Ahmedweer/qwen-image-2.1-multi-Loras",
+    "Rastafar/qwen-image-2.1-multi-Loras",
+    "chriswritescode/turbo8-qwen-image-2-1",
+    "ctb6970/Private-media-editing-qwen"
+  ],
+  "createdAt": "2026-09-27T03:40:56.000Z",
+  "usedStorage": 1360573822
+}

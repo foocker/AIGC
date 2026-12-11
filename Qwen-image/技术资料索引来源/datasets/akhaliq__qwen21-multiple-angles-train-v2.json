@@ -1,0 +1,113 @@
+{
+  "_id": "6ac5eb6753d044926cb36fb3",
+  "id": "akhaliq/qwen21-multiple-angles-train-v2",
+  "author": "akhaliq",
+  "sha": "e445e9226674a1e697055f5d69d874bbe72a0d2a",
+  "lastModified": "2026-10-07T10:01:14.000Z",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "tags": [
+    "task_categories:image-to-image",
+    "license:cc-by-4.0",
+    "size_categories:10K<n<100K",
+    "format:parquet",
+    "modality:text",
+    "library:datasets",
+    "library:dask",
+    "library:polars",
+    "library:mlcroissant",
+    "region:us",
+    "qwen-image-2.1",
+    "lora",
+    "multiple-angles",
+    "camera-control",
+    "dome-objaverse"
+  ],
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tQwen-Image-2.1 Multiple-Angles training pairs — v2\n\t\n\n16,670 image-edit pairs in 18 parquet shards\n(columns: input_png, target_png, caption, source).\nv2 expands v1\n(5,028 pairs, 2,514 objects) on the axis v1 was weakest: subject diversity, especially\ncharacters and creatures.\n\n\t\n\t\t\nSource\nShards\nObjects\nPairs\nLicense\n\n\n\t\t\nzeyuanyin/Dome-Objaverse 48-view dome renders, category-filtered toward characters/creatures via Cap3D captions\ntrain-0000{0-9}\n4,688\n9,376\nrenders CC-BY-4.0… See the full description on the dataset page: https://huggingface.co/datasets/akhaliq/qwen21-multiple-angles-train-v2.",
+  "downloads": 213,
+  "likes": 3,
+  "cardData": {
+    "license": "cc-by-4.0",
+    "task_categories": [
+      "image-to-image"
+    ],
+    "tags": [
+      "qwen-image-2.1",
+      "lora",
+      "multiple-angles",
+      "camera-control",
+      "dome-objaverse"
+    ],
+    "size_categories": [
+      "10K<n<100K"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "data/train-00000.parquet"
+    },
+    {
+      "rfilename": "data/train-00001.parquet"
+    },
+    {
+      "rfilename": "data/train-00002.parquet"
+    },
+    {
+      "rfilename": "data/train-00003.parquet"
+    },
+    {
+      "rfilename": "data/train-00004.parquet"
+    },
+    {
+      "rfilename": "data/train-00005.parquet"
+    },
+    {
+      "rfilename": "data/train-00006.parquet"
+    },
+    {
+      "rfilename": "data/train-00007.parquet"
+    },
+    {
+      "rfilename": "data/train-00008.parquet"
+    },
+    {
+      "rfilename": "data/train-00009.parquet"
+    },
+    {
+      "rfilename": "data/train-00020.parquet"
+    },
+    {
+      "rfilename": "data/train-00021.parquet"
+    },
+    {
+      "rfilename": "data/train-00022.parquet"
+    },
+    {
+      "rfilename": "data/train-00023.parquet"
+    },
+    {
+      "rfilename": "data/train-00030.parquet"
+    },
+    {
+      "rfilename": "data/train-00031.parquet"
+    },
+    {
+      "rfilename": "data/train-00032.parquet"
+    },
+    {
+      "rfilename": "data/train-00033.parquet"
+    },
+    {
+      "rfilename": "manifest.json"
+    }
+  ],
+  "createdAt": "2026-10-07T06:49:11.000Z",
+  "usedStorage": 8783365780
+}

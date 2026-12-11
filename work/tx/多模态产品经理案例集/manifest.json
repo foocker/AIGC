@@ -1,0 +1,66 @@
+{
+  "version": "1.0",
+  "research_date": "2026-12-10",
+  "type": "simulated_product_case_study",
+  "source": "WorkBuddy_多模态产品经理六项能力案例.md",
+  "chapters": [
+    {
+      "chapter": 1,
+      "file": "chapters\\01_生成产品全流程.md",
+      "chars": 4940,
+      "sha256": "4487c6718e5421146496daa9d2a126c4b240876ebfbf829dd95fc51614980ad4"
+    },
+    {
+      "chapter": 2,
+      "file": "chapters\\02_模型边界与选型.md",
+      "chars": 4019,
+      "sha256": "1a3509a78891f7071dfd059a5c2c3b596c3328050f0c4487dc60c80fbf4b784f"
+    },
+    {
+      "chapter": 3,
+      "file": "chapters\\03_Agent原生交互.md",
+      "chars": 3677,
+      "sha256": "92b316839854f73c1bd650db8fe32672ef48927f3a433bbbdeed18361dc7fec4"
+    },
+    {
+      "chapter": 4,
+      "file": "chapters\\04_质量评测与迭代.md",
+      "chars": 4531,
+      "sha256": "03434e11145a234b918b5f0a67e7f6e02e1601ca3881d4423ee7819f74c3eb8b"
+    },
+    {
+      "chapter": 5,
+      "file": "chapters\\05_场景与商业.md",
+      "chars": 4676,
+      "sha256": "f63e15de5f82a7aa431a713082cc01643d8671f6d26d37db35534f3492af63ba"
+    },
+    {
+      "chapter": 6,
+      "file": "chapters\\06_审美多端与付费.md",
+      "chars": 4506,
+      "sha256": "744a172f187411e64c98e95e786dbc1205279ff689085dfd900af7e3c31e1af0"
+    }
+  ],
+  "artifacts": [
+    "WorkBuddy_多模态产品经理六项能力案例.md",
+    "WorkBuddy_多模态产品经理六项能力案例.docx",
+    "WorkBuddy_多模态产品经理六项能力案例.pdf"
+  ],
+  "limitations": [
+    "Official product pages researched; no account-based generation comparison executed.",
+    "Numerical evaluation and budget examples are explicitly illustrative.",
+    "This is not an employment-history claim or an official WorkBuddy roadmap."
+  ],
+  "supplements": [
+    {
+      "title": "Qwen-Image_技术拆解与六项能力落地",
+      "markdown": "Qwen-Image_技术拆解与六项能力落地.md",
+      "pdf": "Qwen-Image_技术拆解与六项能力落地.pdf",
+      "pdf_pages": 15,
+      "research_date": "2026-12-10",
+      "evidence_manifest": "research/qwen-image/sources.json",
+      "type": "technical_analysis_and_proposed_product_cases",
+      "generation_tests_run": false
+    }
+  ]
+}

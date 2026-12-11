@@ -1,0 +1,560 @@
+[
+  {
+    "query": "OpenGPT-4o-Image",
+    "results": [
+      {
+        "id": "WINDop/OpenGPT-4o-Image",
+        "downloads": 2607,
+        "tags": [
+          "license:apache-2.0"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "OmniEdit",
+    "results": [
+      {
+        "id": "TIGER-Lab/OmniEdit-Filtered-1.2M",
+        "downloads": 47703,
+        "tags": [
+          "license:mit",
+          "size_categories:1M<n<10M"
+        ]
+      },
+      {
+        "id": "OmniEdit-Bench/OmniEdit-Bench",
+        "downloads": 1121,
+        "tags": [
+          "license:cc-by-nc-4.0",
+          "size_categories:n<1K"
+        ]
+      },
+      {
+        "id": "Runware/OmniEdit-Filtered-1.2M-SimpleTuner",
+        "downloads": 795,
+        "tags": [
+          "size_categories:1M<n<10M"
+        ]
+      },
+      {
+        "id": "phanviethoang1512/omniedit-removal-only",
+        "downloads": 783,
+        "tags": [
+          "size_categories:100K<n<1M"
+        ]
+      },
+      {
+        "id": "sayakpaul/OmniEdit-mini",
+        "downloads": 401,
+        "tags": [
+          "size_categories:10K<n<100K"
+        ]
+      },
+      {
+        "id": "amit-1111/OmniEdit-Filtered-1.2M",
+        "downloads": 303,
+        "tags": [
+          "license:mit",
+          "size_categories:1M<n<10M"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "MagicBrush",
+    "results": [
+      {
+        "id": "osunlp/MagicBrush",
+        "downloads": 19328,
+        "tags": [
+          "license:cc-by-4.0",
+          "size_categories:10K<n<100K"
+        ]
+      },
+      {
+        "id": "akshayg08/MagicBrushTest",
+        "downloads": 95,
+        "tags": [
+          "size_categories:1K<n<10K"
+        ]
+      },
+      {
+        "id": "TainU/magicbrush_pico_augmented",
+        "downloads": 77,
+        "tags": [
+          "size_categories:1K<n<10K"
+        ]
+      },
+      {
+        "id": "taesiri/magic_brush_captioned",
+        "downloads": 46,
+        "tags": [
+          "size_categories:1K<n<10K"
+        ]
+      },
+      {
+        "id": "Spandan1rout/magicbrush_qflux_2k",
+        "downloads": 32,
+        "tags": [
+          "size_categories:1K<n<10K"
+        ]
+      },
+      {
+        "id": "TainU/magicbrush_augmented",
+        "downloads": 31,
+        "tags": [
+          "size_categories:1K<n<10K"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "instructpix2pix",
+    "results": [
+      {
+        "id": "timbrooks/instructpix2pix-clip-filtered",
+        "downloads": 3835,
+        "tags": [
+          "size_categories:100K<n<1M"
+        ]
+      },
+      {
+        "id": "theojiang/instruct-pix2pix_image-text-pairs",
+        "downloads": 2510,
+        "tags": [
+          "size_categories:100K<n<1M"
+        ]
+      },
+      {
+        "id": "hf-internal-testing/instructpix2pix-10-samples",
+        "downloads": 1479,
+        "tags": [
+          "size_categories:n<1K"
+        ]
+      },
+      {
+        "id": "SherryXTChen/InstructCLIP-InstructPix2Pix-Data",
+        "downloads": 321,
+        "tags": [
+          "license:apache-2.0",
+          "size_categories:100K<n<1M"
+        ]
+      },
+      {
+        "id": "fusing/instructpix2pix-1000-samples",
+        "downloads": 315,
+        "tags": [
+          "size_categories:1K<n<10K"
+        ]
+      },
+      {
+        "id": "guyue-wa/instructpix2pix-clip-filtered",
+        "downloads": 246,
+        "tags": [
+          "size_categories:100K<n<1M"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "AnyText",
+    "results": [
+      {
+        "id": "W4ng1204/anytext2",
+        "downloads": 7,
+        "tags": []
+      }
+    ]
+  },
+  {
+    "query": "TextCaps",
+    "results": [
+      {
+        "id": "lmms-lab-encoder/TextCaps",
+        "downloads": 2557,
+        "tags": [
+          "size_categories:10K<n<100K"
+        ]
+      },
+      {
+        "id": "naorm/desktop-git-large-textcaps",
+        "downloads": 295,
+        "tags": [
+          "size_categories:n<1K"
+        ]
+      },
+      {
+        "id": "HuggingFaceM4/TextCaps",
+        "downloads": 127,
+        "tags": [
+          "license:cc-by-4.0"
+        ]
+      },
+      {
+        "id": "shwetkm/TextCaps-Caption-Summary",
+        "downloads": 99,
+        "tags": [
+          "size_categories:10K<n<100K"
+        ]
+      },
+      {
+        "id": "rebnej/textcaps-train-git-large-5best-alpaca",
+        "downloads": 67,
+        "tags": [
+          "size_categories:100K<n<1M"
+        ]
+      },
+      {
+        "id": "nielsr/textcaps-sample",
+        "downloads": 63,
+        "tags": [
+          "size_categories:n<1K"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "DocLayNet",
+    "results": [
+      {
+        "id": "docling-project/DocLayNet-v1.2",
+        "downloads": 9084,
+        "tags": [
+          "size_categories:10K<n<100K"
+        ]
+      },
+      {
+        "id": "docling-project/DocLayNet-v1.1",
+        "downloads": 3140,
+        "tags": [
+          "license:other",
+          "size_categories:10K<n<100K"
+        ]
+      },
+      {
+        "id": "docling-project/DocLayNet",
+        "downloads": 972,
+        "tags": [
+          "license:other",
+          "size_categories:10K<n<100K"
+        ]
+      },
+      {
+        "id": "pierreguillou/DocLayNet-small",
+        "downloads": 761,
+        "tags": [
+          "license:other",
+          "size_categories:1K<n<10K"
+        ]
+      },
+      {
+        "id": "docling-project/doclaynet-pt-enriched-formula",
+        "downloads": 745,
+        "tags": [
+          "size_categories:100K<n<1M"
+        ]
+      },
+      {
+        "id": "pierreguillou/DocLayNet-base",
+        "downloads": 649,
+        "tags": [
+          "license:other",
+          "size_categories:1K<n<10K"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "WebSight",
+    "results": [
+      {
+        "id": "HuggingFaceM4/WebSight",
+        "downloads": 56713,
+        "tags": [
+          "license:cc-by-4.0",
+          "size_categories:1M<n<10M"
+        ]
+      },
+      {
+        "id": "haidark1/WebSightDescribed",
+        "downloads": 415,
+        "tags": [
+          "license:cc-by-4.0",
+          "size_categories:100K<n<1M"
+        ]
+      },
+      {
+        "id": "mrm8488/WebSight_70k",
+        "downloads": 161,
+        "tags": [
+          "size_categories:10K<n<100K"
+        ]
+      },
+      {
+        "id": "xDAN-Vision/Websight_Mantis_Data",
+        "downloads": 126,
+        "tags": [
+          "license:apache-2.0",
+          "size_categories:1M<n<10M"
+        ]
+      },
+      {
+        "id": "arnob229x/WebSight",
+        "downloads": 79,
+        "tags": [
+          "license:cc-by-4.0",
+          "size_categories:1M<n<10M"
+        ]
+      },
+      {
+        "id": "argilla/websight-5K-multimodal",
+        "downloads": 39,
+        "tags": [
+          "size_categories:1K<n<10K"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "ImageReward",
+    "results": [
+      {
+        "id": "zai-org/ImageRewardDB",
+        "downloads": 9122,
+        "tags": [
+          "license:apache-2.0",
+          "size_categories:100K<n<1M"
+        ]
+      },
+      {
+        "id": "brl-xfact/polaris_imagereward",
+        "downloads": 374,
+        "tags": [
+          "size_categories:100K<n<1M"
+        ]
+      },
+      {
+        "id": "brl-xfact/polaris_imagereward_v3",
+        "downloads": 272,
+        "tags": [
+          "size_categories:10K<n<100K"
+        ]
+      },
+      {
+        "id": "BraceZHY/qwen100K-preferred-ImageReward-pickapic",
+        "downloads": 118,
+        "tags": [
+          "size_categories:10K<n<100K"
+        ]
+      },
+      {
+        "id": "kenjiqq/imagereward-evaluation",
+        "downloads": 95,
+        "tags": [
+          "license:cc0-1.0",
+          "size_categories:n<1K"
+        ]
+      },
+      {
+        "id": "BraceZHY/qwen100K-unpreferred-ImageReward-pickapic",
+        "downloads": 64,
+        "tags": [
+          "size_categories:10K<n<100K"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "Pick-a-Pic",
+    "results": [
+      {
+        "id": "liuhuohuo2/pick-a-pic-v2",
+        "downloads": 7830,
+        "tags": [
+          "size_categories:1M<n<10M"
+        ]
+      },
+      {
+        "id": "pickapic-anonymous/pickapic_v1",
+        "downloads": 3972,
+        "tags": [
+          "size_categories:100K<n<1M"
+        ]
+      },
+      {
+        "id": "CarperAI/pickapic_v1_no_images_training_sfw",
+        "downloads": 3930,
+        "tags": [
+          "license:mit",
+          "size_categories:100K<n<1M"
+        ]
+      },
+      {
+        "id": "rwcuffney/autotrain-data-pick_a_card",
+        "downloads": 1704,
+        "tags": []
+      },
+      {
+        "id": "RobotisSW/Task_000943_Pick_up_a_white_sanitary_pad_with_left_hand_MCAP",
+        "downloads": 1360,
+        "tags": []
+      },
+      {
+        "id": "RobotisSW/Task_000905_Pick_up_a_white_sanitary_pad_with_right_hand_MCAP",
+        "downloads": 1090,
+        "tags": []
+      }
+    ]
+  },
+  {
+    "query": "Dome-Objaverse",
+    "results": [
+      {
+        "id": "zeyuanyin/Dome-Objaverse",
+        "downloads": 100142,
+        "tags": [
+          "license:cc-by-4.0",
+          "size_categories:10K<n<100K"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "GenEval",
+    "results": [
+      {
+        "id": "wenwenw945/umm-geneval",
+        "downloads": 20483,
+        "tags": []
+      },
+      {
+        "id": "Astound/Art-GenEvalGPT",
+        "downloads": 340,
+        "tags": [
+          "license:cc-by-4.0",
+          "size_categories:10K<n<100K"
+        ]
+      },
+      {
+        "id": "gsarti/mt_geneval",
+        "downloads": 320,
+        "tags": [
+          "license:cc-by-sa-3.0",
+          "size_categories:1K<n<10K"
+        ]
+      },
+      {
+        "id": "shi-labs/GenEval",
+        "downloads": 190,
+        "tags": [
+          "size_categories:n<1K"
+        ]
+      },
+      {
+        "id": "diffusion-bench/geneval",
+        "downloads": 103,
+        "tags": [
+          "size_categories:1K<n<10K"
+        ]
+      },
+      {
+        "id": "shi-labs/GenEval2",
+        "downloads": 76,
+        "tags": [
+          "size_categories:n<1K"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "GEdit-Bench",
+    "results": [
+      {
+        "id": "GEditBench-v2/GEditBench-v2-CandidatesGallery",
+        "downloads": 3718,
+        "tags": [
+          "license:mit",
+          "size_categories:1K<n<10K"
+        ]
+      },
+      {
+        "id": "stepfun-ai/GEdit-Bench",
+        "downloads": 3083,
+        "tags": [
+          "license:mit",
+          "size_categories:1K<n<10K"
+        ]
+      },
+      {
+        "id": "GEditBench-v2/GEditBench-v2",
+        "downloads": 1052,
+        "tags": [
+          "size_categories:1K<n<10K"
+        ]
+      },
+      {
+        "id": "GEditBench-v2/VCReward-Bench",
+        "downloads": 324,
+        "tags": [
+          "size_categories:1K<n<10K"
+        ]
+      },
+      {
+        "id": "wyh6666/GEditBench_ImgEditBench_with_mask",
+        "downloads": 210,
+        "tags": [
+          "license:apache-2.0"
+        ]
+      },
+      {
+        "id": "Moutozf01/GEdit-Bench-Sampled",
+        "downloads": 12,
+        "tags": [
+          "size_categories:n<1K"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "LongText-Bench",
+    "results": [
+      {
+        "id": "X-Omni/LongText-Bench",
+        "downloads": 324,
+        "tags": [
+          "license:apache-2.0",
+          "size_categories:n<1K"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "ChineseWord",
+    "results": [
+      {
+        "id": "lopentu/Chinese-Wordnet-SemCor",
+        "downloads": 193,
+        "tags": [
+          "license:mit",
+          "size_categories:100K<n<1M"
+        ]
+      },
+      {
+        "id": "jnext/chinese_word_frequency",
+        "downloads": 120,
+        "tags": [
+          "license:apache-2.0",
+          "size_categories:10M<n<100M"
+        ]
+      },
+      {
+        "id": "ewwerpm/Chinese_word",
+        "downloads": 20,
+        "tags": [
+          "size_categories:1K<n<10K"
+        ]
+      }
+    ]
+  }
+]

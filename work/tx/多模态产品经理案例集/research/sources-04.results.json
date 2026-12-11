@@ -1,0 +1,145 @@
+[
+  {
+    "id": "workbuddy-tencent-product",
+    "url": "https://cloud.tencent.com/product/workbuddy",
+    "accessed_at": "2026-12-10T10:23:41.392712+08:00",
+    "status": 200,
+    "final_url": "https://cloud.tencent.com/product/workbuddy",
+    "sha256": "6a1c88bd7d37705fc42e74ce552348f08568849a52a011dce112b0e0c109bf1f",
+    "title": "WorkBuddy",
+    "chars": 2417,
+    "text_file": "workbuddy-tencent-product.txt"
+  },
+  {
+    "id": "workbuddy-cn",
+    "url": "https://www.workbuddy.cn/",
+    "accessed_at": "2026-12-10T10:23:41.392712+08:00",
+    "status": 200,
+    "final_url": "https://www.workbuddy.cn/",
+    "sha256": "5155def3d065400cb5677d3000d4de6cd6a197d50956716106d8348df01f5252",
+    "title": "WorkBuddy - AI Agent 办公新范式",
+    "chars": 26,
+    "text_file": "workbuddy-cn.txt"
+  },
+  {
+    "id": "workbuddy-cn-docs",
+    "url": "https://www.workbuddy.cn/docs",
+    "accessed_at": "2026-12-10T10:23:41.393787+08:00",
+    "status": 200,
+    "final_url": "https://www.workbuddy.cn/docs/",
+    "sha256": "2a710ee684584f9221d3dae81aa61f6a6d9524d68e7d30e37f3e15067685a3bc",
+    "title": "腾讯云代码助手 CodeBuddy – AI 代码编辑器",
+    "chars": 28,
+    "text_file": "workbuddy-cn-docs.txt"
+  },
+  {
+    "id": "workbuddy-cn-download",
+    "url": "https://www.workbuddy.cn/download",
+    "accessed_at": "2026-12-10T10:23:41.393787+08:00",
+    "status": 200,
+    "final_url": "https://www.workbuddy.cn/download",
+    "sha256": "5155def3d065400cb5677d3000d4de6cd6a197d50956716106d8348df01f5252",
+    "title": "WorkBuddy - AI Agent 办公新范式",
+    "chars": 26,
+    "text_file": "workbuddy-cn-download.txt"
+  },
+  {
+    "id": "workbuddy-global",
+    "url": "https://www.workbuddy.ai/",
+    "accessed_at": "2026-12-10T10:23:41.393787+08:00",
+    "status": 200,
+    "final_url": "https://www.workbuddy.ai/",
+    "sha256": "a8429f5b339244e4ab9696833e67e713429fe13b76ccbc44aa2b80605c4c79cc",
+    "title": "WorkBuddy - AI Agent for Everyday Office Work",
+    "chars": 45,
+    "text_file": "workbuddy-global.txt"
+  },
+  {
+    "id": "workbuddy-global-pricing",
+    "url": "https://www.workbuddy.ai/pricing",
+    "accessed_at": "2026-12-10T10:23:41.393787+08:00",
+    "status": 200,
+    "final_url": "https://www.workbuddy.ai/pricing/",
+    "sha256": "1f3808aa85959cc604d773ed28d1d1d81a4774e2e5f1dfbf221f92e7362be78e",
+    "title": "WorkBuddy Pricing - AI Agent for Everyday Office Work",
+    "chars": 53,
+    "text_file": "workbuddy-global-pricing.txt"
+  },
+  {
+    "id": "rosebud-ai-storyteller",
+    "url": "https://rosebud.ai/interactive-story-maker",
+    "accessed_at": "2026-12-10T10:23:41.518970+08:00",
+    "status": 404,
+    "final_url": "https://rosebud.ai/interactive-story-maker",
+    "sha256": "4e21218c0d47433bf6a6f303bf27b277d3fc61b9f41f05634ec383ac42e0f598",
+    "title": "Page Not Found | Rosebud AI",
+    "chars": 168,
+    "text_file": "rosebud-ai-storyteller.txt"
+  },
+  {
+    "id": "rosebud-characters",
+    "url": "https://rosebud.ai/ai-character-creator",
+    "accessed_at": "2026-12-10T10:23:41.551560+08:00",
+    "status": 200,
+    "final_url": "https://rosebud.ai/ai-character-creator",
+    "sha256": "b7de6f2ff72f9a9566cf384cd850bb4bb03191e49538e33463616cf7a68c7004",
+    "title": "Free AI Character Generator: Create AI Characters Online, Art + Chat | Rosebud AI",
+    "chars": 6166,
+    "text_file": "rosebud-characters.txt"
+  },
+  {
+    "id": "luma-brand-kit",
+    "url": "https://lumalabs.ai/create/brand-character-kit",
+    "accessed_at": "2026-12-10T10:23:41.675420+08:00",
+    "status": 200,
+    "final_url": "https://lumalabs.ai/create/brand-character-kit",
+    "sha256": "b0ada7d53704f85afb76cfb8036dc0b5cc4b185ae403b4881a089c2f18a3f0aa",
+    "title": "Brand Kit and Character Library | Luma",
+    "chars": 4174,
+    "text_file": "luma-brand-kit.txt"
+  },
+  {
+    "id": "luma-ray-news",
+    "url": "https://lumalabs.ai/news/luma-introduces-ray3-2",
+    "accessed_at": "2026-12-10T10:23:41.703579+08:00",
+    "status": 404,
+    "final_url": "https://lumalabs.ai/news/luma-introduces-ray3-2",
+    "sha256": "6cd9c8a543f5eaf89ffafb5eecde14f297e541293a0599ce181eb33eca3d2a90",
+    "title": "Luma | AI Agents for Creative Work",
+    "chars": 34,
+    "text_file": "luma-ray-news.txt"
+  },
+  {
+    "id": "runway-agent",
+    "url": "https://runway.com/product/agent",
+    "accessed_at": "2026-12-10T10:23:43.706405+08:00",
+    "status": 200,
+    "final_url": "https://runway.com/product/agent",
+    "sha256": "6730924074cef34267dc75ca835368e3f0ba11c3757f4b3927a89f0ebef5dbe7",
+    "title": "Runway Agent | Marketing content that drives revenue",
+    "chars": 7556,
+    "text_file": "runway-agent.txt"
+  },
+  {
+    "id": "runway-app-studio",
+    "url": "https://runway.com/news/company-news/introducing-runway-app-studio",
+    "accessed_at": "2026-12-10T10:23:43.864961+08:00",
+    "status": 200,
+    "final_url": "https://runway.com/news/company-news/introducing-runway-app-studio",
+    "sha256": "b573c7e6e82aa60336ec893a92fa1df4a2718162599b978e76f66fb3e705f2cd",
+    "title": "Runway News | Introducing Runway App Studio",
+    "chars": 13807,
+    "text_file": "runway-app-studio.txt"
+  },
+  {
+    "id": "runway-model-router",
+    "url": "https://docs.dev.runwayml.com/",
+    "accessed_at": "2026-12-10T10:23:44.005339+08:00",
+    "status": 200,
+    "final_url": "https://docs.dev.runwayml.com/",
+    "sha256": "ffea50e3f5610c8b8b7f07efc7d8baca0299873ea77cf1abe562949c972c607c",
+    "title": "API Documentation | Runway Dev",
+    "chars": 4600,
+    "text_file": "runway-model-router.txt"
+  }
+]

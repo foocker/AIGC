@@ -1,0 +1,345 @@
+API Documentation | Runway Dev
+Skip to content
+Kling 4.0 is on Runway Dev
+20% off
+Through November 30
+Get started
+Runway Dev
+Search
+Ctrl
+K
+Cancel
+Docs
+API Reference
+Changelog
+Log In
+Docs
+API Reference
+Changelog
+Quickstart
+Build with the Runway API
+Create your account
+Install the plugin (recommended)
+Connect the MCP only
+Using the API
+Models
+Professional outputs
+Pricing
+Go-live checklist
+Playground â
+Model Routers
+Overview
+Configuration
+Generating
+Characters
+Overview
+Quickstart
+Custom Avatars
+Core Concepts
+Building Your Integration
+Embedded Widget
+Knowledge Base
+Custom Voices
+Tool calling
+Overview
+Client tools
+Server tools
+Best practices
+Reference
+Video Meeting
+Camera and Screen Sharing
+Integrations
+LiveKit Agents
+ElevenLabs Agents
+Troubleshooting
+SDK on GitHub â
+Recipes
+Overview
+Video recipes
+Product Ad
+Product Swap
+Product UGC
+Multi-Shot Video
+Image recipes
+Ad Localization
+Marketing Stock Image
+Product Campaign Image
+Reference media guidelines
+Workflows
+Overview
+Publishing
+Running
+API details
+SDKs
+Inputs
+Outputs
+Uploads
+Content moderation
+Usage & Billing
+Autobilling
+Usage tiers
+Attribution
+Projects and roles
+Request tags
+Workspace reporting
+AWS Marketplace
+Sample Apps
+Web app: Hair makeover
+Chrome extension: Generate video from any image
+Chrome extension: Virtual try on
+Figma plugin: Image and Video Generator
+Errors
+HTTP Errors
+Task failures
+Troubleshooting
+API versions
+Changelog
+Overview
+Version 2024-11-06
+Theme Selector
+Dark mode
+Light mode
+System default
+On this page
+Overview
+Models
+Start Building
+Quickstart
+Enterprise Scale
+Enterprise Benefits
+On this page
+Overview
+Models
+Start Building
+Quickstart
+Enterprise Scale
+Enterprise Benefits
+API Documentation
+Copy
+Copy for LLM
+Copy page as Markdown
+View as Markdown
+Open this page as Markdown
+Open in ChatGPT
+Get insights from ChatGPT
+Open in Claude
+Get insights from Claude
+Connect to Cursor
+Open page context in Cursor
+Runway Dev lets you bring video, image and audio models from Runway and other labs, including Kling, Seedance and GPT Image, directly into your apps, products, platforms and websites through one API.
+Get started today
+.
+Models
+Section titled âModelsâ
+View available models and details
+here
+.
+Start Building
+Section titled âStart Buildingâ
+Quickstart
+Generate your first image and video in a few steps
+Install the plugin
+Set up Codex, Cursor, Claude Code or Grok Bot to build with Runway Dev
+Using the API
+Create your first generation on Runway Dev
+API Reference
+Read about how to interact with the API
+Go-live checklist
+Prepare your integration for launch
+Runway Agent Skills
+Community tools, examples, and agent skills for Runway Dev
+Quickstart
+Section titled âQuickstartâ
+Follow the
+Quickstart
+or jump right into the example of using the Seedance 2.5 model below:
+Node
+Python
+import
+RunwayML, { TaskFailedError }
+from
+'
+@runwayml/sdk
+'
+;
+const
+client
+=
+new
+RunwayML
+();
+try
+{
+// Create a new text-to-video task using the "seedance2_5" model
+const
+task
+= await
+client
+.
+textToVideo
+.
+create
+({
+model:
+'
+seedance2_5
+'
+,
+promptText:
+'
+A serene mountain landscape at sunrise with mist rolling through the valleys
+'
+,
+ratio:
+'
+1280:720
+'
+,
+duration:
+5
+,
+})
+.
+waitForTaskOutput
+();
+console
+.
+log
+(
+'
+Task complete:
+'
+, task);
+console
+.
+log
+(
+'
+Video URL:
+'
+, task
+.
+output
+[
+0
+]);
+}
+catch
+(error) {
+if
+(error
+instanceof
+TaskFailedError
+) {
+console
+.
+error
+(
+'
+The video failed to generate.
+'
+);
+console
+.
+error
+(error
+.
+taskDetails
+);
+}
+else
+{
+console
+.
+error
+(error);
+}
+}
+from
+runwayml
+import
+RunwayML, TaskFailedError
+client
+=
+RunwayML
+()
+try
+:
+task
+=
+client.text_to_video.
+create
+(
+model
+=
+'
+seedance2_5
+'
+,
+prompt_text
+=
+'
+A serene mountain landscape at sunrise with mist rolling through the valleys
+'
+,
+ratio
+=
+'
+1280:720
+'
+,
+duration
+=
+5
+,
+).
+wait_for_task_output
+()
+print
+(
+'
+Task complete:
+'
+,
+task
+)
+print
+(
+'
+Video URL:
+'
+,
+task.output
+[
+0
+])
+except
+TaskFailedError
+as
+e:
+print
+(
+'
+The video failed to generate.
+'
+)
+print
+(
+e.task_details
+)
+Enterprise Scale
+Section titled âEnterprise Scaleâ
+Runway Dev has been used by the worldâs largest consumer technology companies to reliably generate millions
+of videos for their users.
+To request higher usage than
+the self-serve tiers
+, you can submit an exception
+request on the usage page of your developer portal.
+Enterprise Benefits
+Section titled âEnterprise Benefitsâ
+In addition to higher rate limits, enterprise customers receive:
+Faster support via Slack (or email) channels
+Earliest access to new features
+Direct access to provide product feedback and request features
+Implementation and usage tips
+Custom payment terms

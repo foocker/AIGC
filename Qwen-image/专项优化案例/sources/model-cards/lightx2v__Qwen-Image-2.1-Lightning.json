@@ -1,0 +1,246 @@
+{
+  "_id": "6ace2932d08d5b89c851ee1b",
+  "id": "lightx2v/Qwen-Image-2.1-Lightning",
+  "private": false,
+  "pipeline_tag": "text-to-image",
+  "library_name": "diffusers",
+  "tags": [
+    "diffusers",
+    "lora",
+    "diffusion",
+    "distillation",
+    "image-generation",
+    "image-editing",
+    "lightx2v",
+    "text-to-image",
+    "base_model:Qwen/Qwen-Image-2.1",
+    "base_model:adapter:Qwen/Qwen-Image-2.1",
+    "region:us"
+  ],
+  "downloads": 15558,
+  "likes": 126,
+  "modelId": "lightx2v/Qwen-Image-2.1-Lightning",
+  "author": "lightx2v",
+  "sha": "6b0a1176327c01522a44276c5da67331a025b6fc",
+  "lastModified": "2026-10-14T06:43:37.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "base_model": "Qwen/Qwen-Image-2.1",
+    "base_model_relation": "adapter",
+    "library_name": "diffusers",
+    "pipeline_tag": "text-to-image",
+    "tags": [
+      "lora",
+      "diffusion",
+      "distillation",
+      "image-generation",
+      "image-editing",
+      "lightx2v"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "assets/edit/01/base_40step.png"
+    },
+    {
+      "rfilename": "assets/edit/01/input_1.png"
+    },
+    {
+      "rfilename": "assets/edit/01/lightning_4step.png"
+    },
+    {
+      "rfilename": "assets/edit/01/prompt.txt"
+    },
+    {
+      "rfilename": "assets/edit/02/base_40step.png"
+    },
+    {
+      "rfilename": "assets/edit/02/input_1.png"
+    },
+    {
+      "rfilename": "assets/edit/02/input_2.png"
+    },
+    {
+      "rfilename": "assets/edit/02/input_3.png"
+    },
+    {
+      "rfilename": "assets/edit/02/lightning_4step.png"
+    },
+    {
+      "rfilename": "assets/edit/02/prompt.txt"
+    },
+    {
+      "rfilename": "assets/edit/03/base_40step.png"
+    },
+    {
+      "rfilename": "assets/edit/03/input_1.png"
+    },
+    {
+      "rfilename": "assets/edit/03/input_2.png"
+    },
+    {
+      "rfilename": "assets/edit/03/input_3.png"
+    },
+    {
+      "rfilename": "assets/edit/03/lightning_4step.png"
+    },
+    {
+      "rfilename": "assets/edit/03/prompt.txt"
+    },
+    {
+      "rfilename": "assets/edit/04/base_40step.png"
+    },
+    {
+      "rfilename": "assets/edit/04/input_1.png"
+    },
+    {
+      "rfilename": "assets/edit/04/input_2.png"
+    },
+    {
+      "rfilename": "assets/edit/04/input_3.png"
+    },
+    {
+      "rfilename": "assets/edit/04/lightning_4step.png"
+    },
+    {
+      "rfilename": "assets/edit/04/prompt.txt"
+    },
+    {
+      "rfilename": "assets/edit/05/base_40step.png"
+    },
+    {
+      "rfilename": "assets/edit/05/input_1.png"
+    },
+    {
+      "rfilename": "assets/edit/05/input_2.png"
+    },
+    {
+      "rfilename": "assets/edit/05/input_3.png"
+    },
+    {
+      "rfilename": "assets/edit/05/lightning_4step.png"
+    },
+    {
+      "rfilename": "assets/edit/05/prompt.txt"
+    },
+    {
+      "rfilename": "assets/edit/06/base_40step.png"
+    },
+    {
+      "rfilename": "assets/edit/06/input_1.png"
+    },
+    {
+      "rfilename": "assets/edit/06/input_2.png"
+    },
+    {
+      "rfilename": "assets/edit/06/lightning_4step.png"
+    },
+    {
+      "rfilename": "assets/edit/06/prompt.txt"
+    },
+    {
+      "rfilename": "assets/edit/07/base_40step.png"
+    },
+    {
+      "rfilename": "assets/edit/07/input_1.png"
+    },
+    {
+      "rfilename": "assets/edit/07/input_2.png"
+    },
+    {
+      "rfilename": "assets/edit/07/input_3.png"
+    },
+    {
+      "rfilename": "assets/edit/07/lightning_4step.png"
+    },
+    {
+      "rfilename": "assets/edit/07/prompt.txt"
+    },
+    {
+      "rfilename": "assets/edit/08/base_40step.png"
+    },
+    {
+      "rfilename": "assets/edit/08/input_1.png"
+    },
+    {
+      "rfilename": "assets/edit/08/input_2.png"
+    },
+    {
+      "rfilename": "assets/edit/08/input_3.png"
+    },
+    {
+      "rfilename": "assets/edit/08/lightning_4step.png"
+    },
+    {
+      "rfilename": "assets/edit/08/prompt.txt"
+    },
+    {
+      "rfilename": "assets/t2i/01/base_40step.png"
+    },
+    {
+      "rfilename": "assets/t2i/01/lightning_4step.png"
+    },
+    {
+      "rfilename": "assets/t2i/01/prompt.txt"
+    },
+    {
+      "rfilename": "assets/t2i/02/base_40step.png"
+    },
+    {
+      "rfilename": "assets/t2i/02/lightning_4step.png"
+    },
+    {
+      "rfilename": "assets/t2i/02/prompt.txt"
+    },
+    {
+      "rfilename": "assets/t2i/03/base_40step.png"
+    },
+    {
+      "rfilename": "assets/t2i/03/lightning_4step.png"
+    },
+    {
+      "rfilename": "assets/t2i/03/prompt.txt"
+    },
+    {
+      "rfilename": "assets/t2i/04/base_40step.png"
+    },
+    {
+      "rfilename": "assets/t2i/04/lightning_4step.png"
+    },
+    {
+      "rfilename": "assets/t2i/04/prompt.txt"
+    },
+    {
+      "rfilename": "assets/t2i/05/base_40step.png"
+    },
+    {
+      "rfilename": "assets/t2i/05/lightning_4step.png"
+    },
+    {
+      "rfilename": "assets/t2i/05/prompt.txt"
+    },
+    {
+      "rfilename": "pytorch_lora_weights.safetensors"
+    }
+  ],
+  "spaces": [
+    "hehyhub/Qwen-Image-2.1-Uncencored-with-LoRA",
+    "M3st3rJ4k3l/qwen-image-2.1-multi-Loras",
+    "hugging-apps/qwen-image-2-1-lightning",
+    "1mviews3/Qwen-Image-2.1-LORA",
+    "Ahmedweer/qwen-image-2.1-multi-Loras",
+    "Rastafar/qwen-image-2.1-multi-Loras",
+    "ctb6970/Private-media-editing-qwen"
+  ],
+  "createdAt": "2026-10-13T12:50:58.000Z",
+  "usedStorage": 153083294
+}

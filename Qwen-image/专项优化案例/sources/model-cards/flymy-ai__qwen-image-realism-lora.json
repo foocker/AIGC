@@ -1,0 +1,128 @@
+{
+  "_id": "6892f3ba16b3a4afe1e8a521",
+  "id": "flymy-ai/qwen-image-realism-lora",
+  "private": false,
+  "pipeline_tag": "text-to-image",
+  "library_name": "diffusers",
+  "tags": [
+    "diffusers",
+    "lora",
+    "qwen",
+    "qwen-image",
+    "realism",
+    "realism-lora",
+    "text-to-image",
+    "en",
+    "base_model:Qwen/Qwen-Image",
+    "base_model:adapter:Qwen/Qwen-Image",
+    "license:apache-2.0",
+    "region:us"
+  ],
+  "downloads": 2925,
+  "likes": 142,
+  "modelId": "flymy-ai/qwen-image-realism-lora",
+  "author": "flymy-ai",
+  "sha": "9b5a5951d4f9c998349000aeb84bc2823fc7975f",
+  "lastModified": "2025-08-13T12:28:31.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "apache-2.0",
+    "language": [
+      "en"
+    ],
+    "base_model": [
+      "Qwen/Qwen-Image"
+    ],
+    "pipeline_tag": "text-to-image",
+    "tags": [
+      "lora",
+      "qwen",
+      "qwen-image",
+      "realism",
+      "realism-lora"
+    ],
+    "library_name": "diffusers"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "assets/comfyui_workflow.png"
+    },
+    {
+      "rfilename": "assets/flymy_realism.png"
+    },
+    {
+      "rfilename": "assets/prompt_004_comparison.png"
+    },
+    {
+      "rfilename": "assets/prompt_006_comparison.png"
+    },
+    {
+      "rfilename": "assets/prompt_010_comparison.png"
+    },
+    {
+      "rfilename": "assets/prompt_013_comparison.png"
+    },
+    {
+      "rfilename": "flymy_realism.safetensors"
+    }
+  ],
+  "spaces": [
+    "multimodalart/Qwen-Image-Fast",
+    "ovi054/Z-Image-LORA",
+    "prithivMLmods/Qwen-Image-LoRA-DLC",
+    "multimodalart/Qwen-Image-LoRA-Explorer",
+    "prithivMLmods/Qwen-Image-2512-LoRA-DLC",
+    "mcp-tools/Qwen-Image-Fast",
+    "r3gm/Ani2Real-qwen-image-edit",
+    "Heartsync/Qwen-Image-LORA",
+    "ovi054/Qwen-Image-2.1-LORA",
+    "instaagent/Qwen-Image-Fast-8steps",
+    "r3gm/AniReal-qwen-image",
+    "1mviews3/Qwen-Image-2.1-LORA",
+    "Vector857/d-rex-studio",
+    "vclmax/Qwen-Image-2512-LORA",
+    "johngriffin62w/AniReal-qwen-image",
+    "hari7261/ChitraKala",
+    "jin-cai/Qwen-Image-Fast",
+    "mathiaseggert/Qwen-Image-Fast",
+    "Qasham08/Qwen-Image-Fast",
+    "za7792420/flymy-ai-qwen-image-realism-lora",
+    "rahul7star/qwen-image-prune-lora-explorer",
+    "AleeexUst/flymy-ai-qwen-image-realism-lora",
+    "asharfaraz1/flymy-ai-qwen-image-realism-lora",
+    "bipul22/cyt",
+    "Harnoor123/Qwen-Image-Fast",
+    "Moritz123213213/Z-Image-LORA",
+    "Slaz55/flymy-ai-qwen-image-realism-lora",
+    "anokimchen/Qwen-Image-Fast",
+    "alexcore1/flymy-ai-qwen-image-realism-lora",
+    "Killer1863N/flymy-ai-qwen-image-realism-lora",
+    "00Boobs00/Qwen-Image-LORA",
+    "nikofrost/Z-Image-LORA",
+    "fredmelo82/Qwen-Image-Fast",
+    "dosesnrolls1/Z-Image-LORA",
+    "dosesnrolls1/Qwen-Image-2512-LORA",
+    "pongping/Z-Image-LORA",
+    "eowyndark/Z-Image-LORA",
+    "sdfsdf324423/Ani2Real-qwen-image-edit",
+    "StaticExposure/Qwen-Image-LoRA-Explorer",
+    "cmartinjr001/Ani2Real-qwen-image-edit",
+    "tzjwlm/Ani2Real-qwen-image-edit",
+    "raubatz/Ani2Real-qwen-image-edit",
+    "JohnZee00/Qwen-Image-Fast",
+    "Nao99/Z-Image-LORA",
+    "1mviews2/Z-Image-LORA"
+  ],
+  "createdAt": "2025-08-06T06:18:34.000Z",
+  "inference": "warm",
+  "usedStorage": 154583004
+}

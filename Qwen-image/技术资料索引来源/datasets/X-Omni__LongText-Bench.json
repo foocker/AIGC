@@ -1,0 +1,58 @@
+{
+  "_id": "688c2f4216b7123e44a1c300",
+  "id": "X-Omni/LongText-Bench",
+  "author": "X-Omni",
+  "sha": "429e30e9c1e0dea535038ae4238ea6ec42823098",
+  "lastModified": "2025-08-01T04:34:19.000Z",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "tags": [
+    "task_categories:text-to-image",
+    "language:en",
+    "language:zh",
+    "license:apache-2.0",
+    "size_categories:n<1K",
+    "format:json",
+    "modality:tabular",
+    "modality:text",
+    "library:datasets",
+    "library:dask",
+    "library:polars",
+    "library:mlcroissant",
+    "arxiv:2507.22058",
+    "region:us"
+  ],
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\t📊Dataset Card for LongText-Bench\n\t\n\nLongText-Bench, proposed in X-Omni, focuses on evaluating the performance on rendering longer texts in both English and Chinese.\n\n\t\n\t\t\n\t\n\t\n\t\tLeaderboard\n\t\n\n\n\t\n\t\t\nMethod\nOpen-source\nAvg.\nEnglish\nChinese\n\n\n\t\t\nSeedream 3.0\n\n0.887\n0.896\n0.878\n\n\nX-Omni\n✓\n0.857\n0.900\n0.814\n\n\nGPT-4o\n\n0.788\n0.956\n0.619\n\n\nBAGEL\n✓\n0.342\n0.373\n0.310\n\n\nOmniGen2\n✓\n0.310\n0.561\n0.059\n\n\nFLUX.1-dev\n✓\n0.306\n0.607\n0.005\n\n\nKolors 2.0\n\n0.294\n0.258\n0.329\n\n\nHiDream-I1-Full\n✓\n0.284… See the full description on the dataset page: https://huggingface.co/datasets/X-Omni/LongText-Bench.",
+  "downloads": 324,
+  "likes": 8,
+  "cardData": {
+    "license": "apache-2.0",
+    "task_categories": [
+      "text-to-image"
+    ],
+    "language": [
+      "en",
+      "zh"
+    ],
+    "size_categories": [
+      "n<1K"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "text_prompts.jsonl"
+    },
+    {
+      "rfilename": "text_prompts_zh.jsonl"
+    }
+  ],
+  "createdAt": "2025-08-01T03:06:42.000Z",
+  "usedStorage": 221820
+}

@@ -1,0 +1,24 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Icon from '../../components/Icon.astro';
+import { url } from '../../lib/book';
+---
+<Layout title="源码浏览" description="在浏览器里阅读锁定版本的 LightX2V、Qwen 官方代码与原始资料。">
+  <main id="main-content" class="source-page" data-pagefind-ignore="all">
+    <div class="source-intro"><div><p class="eyebrow">CODE / 固定版本源码</p><h1>源码浏览</h1><p>从训练入口继续读，也可以查找配置、函数与原始资料。</p></div><a class="text-link" href={url('code/map/')}>代码阅读导航 <Icon name="arrow" size={16} /></a></div>
+    <div class="source-layout">
+      <aside class="source-sidebar" aria-label="源文件列表">
+        <label for="source-scope">浏览范围</label><select id="source-scope"><option value="train">LightX2V · 训练</option><option value="inference">LightX2V · 2.1 推理</option><option value="rl">LightX2V · 强化学习</option><option value="lightx2v">LightX2V · 全仓库</option><option value="qwen-official">Qwen · 官方仓库</option><option value="research">原始资料与配置</option><option value="all">全部文件</option></select>
+        <label class="file-search-label" for="file-filter"><Icon name="search" size={16} /><input id="file-filter" type="search" placeholder="查找文件，如 qwen_image_2_1" aria-label="查找源文件" /></label>
+        <p id="file-count" class="file-count" role="status">正在载入文件目录…</p><ul id="file-list" class="file-list"></ul>
+      </aside>
+      <section class="source-workspace" aria-label="文件内容">
+        <div class="source-toolbar"><div><p id="source-path" class="source-path">LightX2V</p><h2 id="source-title">选择一个文件</h2><p id="source-meta" class="source-meta"></p></div><div class="source-actions"><button id="copy-source" disabled>复制内容</button><a id="raw-source" download hidden>原始文件 <Icon name="external" size={12} /></a><a id="upstream-source" hidden target="_blank" rel="noreferrer">上游 <Icon name="external" size={12} /></a></div></div>
+        <p id="source-status" class="source-status" role="status">源文件按需加载，使用版本锁定的本地快照。</p>
+        <div id="source-content" class="source-content" tabindex="0" aria-label="可滚动的源代码"><ol id="source-lines"></ol></div>
+        <p id="source-revision" class="source-revision"></p>
+      </section>
+    </div>
+  </main>
+  <script>import '../../scripts/source-viewer';</script>
+</Layout>

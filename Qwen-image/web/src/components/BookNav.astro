@@ -1,0 +1,20 @@
+---
+import { documents, sections, url } from '../lib/book';
+const { current = '' } = Astro.props;
+const activeSection = documents.find((doc) => doc.id === current)?.section || (current === 'code/source' ? 'reproduction' : '');
+---
+<nav class="book-nav" aria-label="阅读目录">
+  <a class="nav-home" href={url()}>阅读首页 <span aria-hidden="true">↗</span></a>
+  {sections.map((section) => (
+    <details class="nav-section nav-pillar" data-section={section.id} open={activeSection === section.id}>
+      <summary><span class="nav-pillar-number">{section.number}</span><a href={url(section.id + '/')} aria-current={current === section.id ? 'page' : undefined}>{section.title}</a><span class="nav-expand" aria-hidden="true">+</span></summary>
+      <ol>{documents.filter((doc) => doc.section === section.id && doc.id !== section.id).map((doc) => (
+        <li><a href={doc.href} aria-current={doc.id === current ? 'page' : undefined}>
+          <span class="nav-number">{doc.number ? String(doc.number).padStart(2, '0') : '·'}</span><span>{doc.title}</span>
+        </a></li>
+      ))}</ol>
+    </details>
+  ))}
+  <div class="nav-extras">{documents.filter((doc) => doc.section === 'meta').map((doc) => <a href={doc.href} aria-current={doc.id === current ? 'page' : undefined}>{doc.title}<span>↗</span></a>)}<a href={url('code/source/')} aria-current={current === 'code/source' ? 'page' : undefined}>浏览上游源文件 <span>↗</span></a></div>
+  <p class="nav-footnote">从具体问题开始，<br />把理解落到证据和代码。</p>
+</nav>

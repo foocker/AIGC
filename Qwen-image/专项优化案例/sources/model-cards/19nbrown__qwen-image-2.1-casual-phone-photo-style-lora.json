@@ -1,0 +1,55 @@
+{
+  "_id": "6ac2fbb60330fc67aedd44bb",
+  "id": "19nbrown/qwen-image-2.1-casual-phone-photo-style-lora",
+  "private": false,
+  "pipeline_tag": "text-to-image",
+  "tags": [
+    "lora",
+    "qwen-image-2.1",
+    "image-generation",
+    "text-to-image",
+    "base_model:Qwen/Qwen-Image-2.1",
+    "base_model:adapter:Qwen/Qwen-Image-2.1",
+    "region:us"
+  ],
+  "downloads": 0,
+  "likes": 30,
+  "modelId": "19nbrown/qwen-image-2.1-casual-phone-photo-style-lora",
+  "author": "19nbrown",
+  "sha": "3ace7de571892ac5fa6245aed4f0500ae1da795a",
+  "lastModified": "2026-10-05T01:30:58.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "base_model": "Qwen/Qwen-Image-2.1",
+    "pipeline_tag": "text-to-image",
+    "tags": [
+      "lora",
+      "qwen-image-2.1",
+      "image-generation"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "lbxstyle-qwen-image-2.1-step-1890.safetensors"
+    }
+  ],
+  "spaces": [
+    "xyzanonimous5/Qwen-Image-2.1-Studio",
+    "hehyhub/Qwen-Image-2.1-Uncencored-with-LoRA",
+    "STA2000/Qwen-Image-2.1-Studio",
+    "sellapits/Qwen-Image-2.1-Studio",
+    "Dobby94/Qwen-Image-2.1-Studio",
+    "gvenkat/Qwen-Image-2.1-Studio"
+  ],
+  "createdAt": "2026-10-05T01:21:58.000Z",
+  "usedStorage": 167830056
+}

@@ -1,0 +1,453 @@
+Gemini Storybook — for the stories only you could imagine
+Skip to main content
+For Students
+For Business
+Features
+Gemini Live
+Image Generation
+Video Generation
+Music Generation
+Deep Research
+Personal Intelligence
+Daily Brief
+Canvas
+Gemini in Chrome
+Productivity
+Subscriptions
+What's New
+Gemini for desktop
+Latest News
+Try Gemini
+Gemini
+Storybook
+Create personalized, illustrated stories about anything with read-aloud narration. Just describe the story you want, add files and photos if you like, and Gemini will create a unique 10-page storybook. Leave no story left untold.
+Start your story
+For the stories only you could imagine
+Turn cherished memories, inside jokes, and complex concepts into a story you can read, listen to, print, and share.
+1
+2
+3
+4
+5
+6
+7
+8
+9
+From files to fables
+You can also create stories from photos, documents, and files. Even in your native language.
+Turn personalized memories into fiction
+Create a storybook about our first apartment in New York City, reimagining the quirky neighbors and strange building sounds as elements of a supernatural mystery.
+Tackle tough challenges
+Create a storybook about navigating a major career change, framed as an epic fantasy quest where old skills are forgotten, and new colleagues are an unfamiliar adventuring party.
+Understand complex concepts
+Create a storybook about this deep research report I’ve uploaded.
+Relive your favorite travel memories
+I just got back from an amazing backpacking trip. Here are a couple of photos of the sights I saw and the foods I discovered. Create a storybook I can share with my family, recounting all my adventures.
+Get stories in 45+ languages
+I’m learning how to speak Japanese. Create a storybook in that language for a beginner level speaker, to help me practice.
+Frequently asked questions
+What is Storybook in Gemini?
+Storybook is a feature in the Gemini app that helps you co-create personalized, illustrated stories with read-aloud narration. It's designed for everyone. From a parent creating a bedtime story for their child to an adult capturing a fun memory. You bring the idea and Gemini helps bring it to life.
+How do I make a storybook in Gemini?
+Simply start a chat with Gemini and describe the storybook you want to create. Try something like: “Create a storybook about a shy dinosaur who learns to dance and their favorite food is fish.” For a truly personal touch, you can also upload your own files, photos, or drawings for Gemini to use as inspiration for the story and art.
+Is Storybook available in my country and language?
+Storybook in Gemini is available in all countries and languages where Gemini is supported. However, narration is currently limited to certain languages. The narration feature will not be accessible for unsupported languages.
+Can I use my own photos or files?
+Yes. Uploading photos of your family, pets, a special place, a PDF, or even a screenshot of that hilarious group chat is a wonderful way to create a story that is uniquely yours. Gemini will generate a story and illustrations inspired by the images you provide.
+Can I edit my story?
+While you can't edit text directly on the page, you can easily ask Gemini to refine and regenerate the story. Just continue the conversation with prompts like, "Now, make the story funnier," or "Change the illustration style to watercolor." Gemini will create a new version with all new images based on your feedback.
+Where can I use Storybook?
+Storybook is available on web and mobile. You can create and read your stories wherever you use Gemini.
+How can I share my Storybook?
+Each storybook you create can be shared via a public link, perfect for sending to family and friends. For a screen-free option, you can also print your storybook directly from your web browser or listen to it via narration. If you want to share your story, make sure you're signed in to your personal account. Workspace and Student accounts can't share storybooks.
+Who can access Storybook?
+Storybook is available to all Gemini users over the age of 18.
+Check responses. Compatibility and availability vary. 18+.
+What Gemini Can Do
+Gemini Live
+Image Generation
+Video Generation
+Music Generation
+Deep Research
+Personal Intelligence
+Daily Brief
+Canvas
+Gemini in Chrome
+Storybook
+Apps
+Productivity
+Long Context
+Students
+Import your memory
+About Gemini
+Overview
+Our Approach
+Policy Guidelines
+Latest News
+Subscriptions
+Release Notes
+Gemini for desktop
+YouTube
+Social Media
+X
+Instagram
+GitHub
+Discord
+Privacy
+Gemini Apps Privacy Hub
+Terms
+Close
+Change your region and language
+Americas
+United States
+English
+Antigua & Barbuda
+English
+Argentina
+español
+Aruba
+English
+Bermuda
+English
+Bolivia
+español
+Brasil
+português
+Bahamas
+English
+Belize
+English
+Canada
+English
+Canada
+français
+Chile
+español
+Colombia
+español
+Costa Rica
+español
+República Dominicana
+español
+Ecuador
+español
+Greenland
+English
+Guadeloupe
+English
+Guatemala
+español
+Honduras
+español
+Haiti
+English
+Jamaica
+English
+Cayman Islands
+English
+Martinique
+English
+México
+español
+Nicaragua
+español
+Panamá
+español
+Perú
+español
+Puerto Rico
+español
+Paraguay
+español
+El Salvador
+español
+Trinidad & Tobago
+English
+Uruguay
+español
+Venezuela
+español
+British Virgin Islands
+English
+U.S. Virgin Islands
+English
+Asia Pacific
+الإمارات العربية المتحدة
+العربية
+Armenia
+English
+American Samoa
+English
+Australia
+English
+Azerbaijan
+English
+বাংলাদেশ
+বাংলা
+البحرين
+العربية
+Fiji
+English
+Micronesia
+English
+Georgia
+English
+Guam
+English
+Indonesia
+Indonesia
+ישראל
+עברית
+India
+English
+ભારત
+ગુજરાતી
+भारत
+हिन्दी
+ಭಾರತ
+ಕನ್ನಡ
+ഇന്ത്യ
+മലയാളം
+भारत
+मराठी
+இந்தியா
+தமிழ்
+భారతదేశం
+తెలుగు
+العراق
+العربية
+الأردن
+العربية
+日本
+日本語
+Kyrgyzstan
+English
+Cambodia
+English
+대한민국
+한국어
+الكويت
+العربية
+Kazakhstan
+English
+Laos
+English
+لبنان
+العربية
+Sri Lanka
+English
+Marshall Islands
+English
+Myanmar (Burma)
+English
+Northern Mariana Islands
+English
+Maldives
+English
+Malaysia
+English
+Nepal
+English
+New Zealand
+English
+عُمان
+العربية
+French Polynesia
+English
+Papua New Guinea
+English
+Philippines
+English
+پاکستان
+اردو
+Palau
+English
+قطر
+العربية
+المملكة العربية السعودية
+العربية
+Singapore
+English
+ไทย
+ไทย
+Tajikistan
+English
+Turkmenistan
+English
+Tonga
+English
+Türkiye
+Türkçe
+台灣
+中文
+Uzbekistan
+English
+Việt Nam
+Tiếng Việt
+اليمن
+العربية
+Europe & Africa
+Albania
+English
+Angola
+English
+Österreich
+Deutsch
+Bosnia & Herzegovina
+English
+België
+Nederlands
+Belgique
+français
+Burkina Faso
+English
+България
+български
+Benin
+English
+Botswana
+English
+Schweiz
+Deutsch
+Suisse
+français
+Svizzera
+italiano
+Switzerland
+English
+Côte d’Ivoire
+English
+Cameroon
+English
+Cape Verde
+English
+Cyprus
+English
+Česko
+čeština
+Deutschland
+Deutsch
+Danmark
+dansk
+الجزائر
+العربية
+Eesti
+eesti
+مصر
+العربية
+España
+español
+Suomi
+suomi
+Finland
+svenska
+Faroe Islands
+English
+France
+français
+Gabon
+English
+United Kingdom
+English
+Ghana
+English
+Gibraltar
+English
+Ελλάδα
+Ελληνικά
+Guinea-Bissau
+English
+Hrvatska
+hrvatski
+Magyarország
+magyar
+Ireland
+English
+Iceland
+English
+Italia
+italiano
+Kenya
+English
+Kenya
+Kiswahili
+Liechtenstein
+Deutsch
+Lietuva
+lietuvių
+Luxembourg
+français
+Luxemburg
+Deutsch
+Latvija
+latviešu
+المغرب
+العربية
+Monaco
+français
+Moldova
+English
+North Macedonia
+English
+Mali
+français
+Malta
+English
+Mauritius
+English
+Mozambique
+English
+Namibia
+English
+Niger
+English
+Nigeria
+English
+Nederland
+Nederlands
+Norge
+norsk
+Polska
+polski
+Portugal
+português
+Réunion
+English
+România
+română
+Србија
+српски
+Rwanda
+English
+Seychelles
+English
+Sverige
+svenska
+Slovenija
+slovenščina
+Slovensko
+slovenčina
+Sierra Leone
+English
+San Marino
+English
+Senegal
+English
+Togo
+English
+تونس
+العربية
+Tanzania
+English
+Україна
+українська
+Uganda
+English
+Mayotte
+English
+South Africa
+English
+Zambia
+English
+Zimbabwe
+English

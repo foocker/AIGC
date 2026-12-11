@@ -1,0 +1,56 @@
+[
+  {
+    "id": "repo:notofonts/noto-cjk",
+    "url": "https://api.github.com/repos/notofonts/noto-cjk",
+    "status": 200,
+    "final_url": "https://api.github.com/repos/notofonts/noto-cjk"
+  },
+  {
+    "id": "repo:google/fonts",
+    "url": "https://api.github.com/repos/google/fonts",
+    "status": 200,
+    "final_url": "https://api.github.com/repos/google/fonts"
+  },
+  {
+    "id": "repo:Belval/TextRecognitionDataGenerator",
+    "url": "https://api.github.com/repos/Belval/TextRecognitionDataGenerator",
+    "status": 200,
+    "final_url": "https://api.github.com/repos/Belval/TextRecognitionDataGenerator"
+  },
+  {
+    "id": "repo:PaddlePaddle/PaddleOCR",
+    "url": "https://api.github.com/repos/PaddlePaddle/PaddleOCR",
+    "status": 200,
+    "final_url": "https://api.github.com/repos/PaddlePaddle/PaddleOCR"
+  },
+  {
+    "id": "repo:facebookresearch/sam2",
+    "url": "https://api.github.com/repos/facebookresearch/sam2",
+    "status": 200,
+    "final_url": "https://api.github.com/repos/facebookresearch/sam2"
+  },
+  {
+    "id": "repo:HumanSignal/label-studio",
+    "url": "https://api.github.com/repos/HumanSignal/label-studio",
+    "status": 200,
+    "final_url": "https://api.github.com/repos/HumanSignal/label-studio"
+  },
+  {
+    "id": "repo:QwenLM/Qwen-Image-Bench",
+    "url": "https://api.github.com/repos/QwenLM/Qwen-Image-Bench",
+    "status": 200,
+    "final_url": "https://api.github.com/repos/QwenLM/Qwen-Image-Bench"
+  },
+  {
+    "id": "repo:modelscope/DiffSynth-Studio",
+    "url": "https://api.github.com/repos/modelscope/DiffSynth-Studio",
+    "status": 200,
+    "final_url": "https://api.github.com/repos/modelscope/DiffSynth-Studio"
+  },
+  {
+    "id": "S06",
+    "url": "https://raw.githubusercontent.com/huggingface/diffusers/aa974d5c837e748b8b75ed6192088db3910c489e/src/diffusers/models/transformers/transformer_qwenimage21.py",
+    "status": 200,
+    "final_url": "https://raw.githubusercontent.com/huggingface/diffusers/aa974d5c837e748b8b75ed6192088db3910c489e/src/diffusers/models/transformers/transformer_qwenimage21.py"
+  }
+]

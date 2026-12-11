@@ -1,0 +1,106 @@
+{
+  "_id": "6adb3b006bbe74fec126b415",
+  "id": "linoyts/Qwen-Image-2.1-DMD2-2steps",
+  "private": false,
+  "pipeline_tag": "image-to-image",
+  "library_name": "diffusers",
+  "tags": [
+    "diffusers",
+    "lora",
+    "qwen-image",
+    "text-to-image",
+    "image-to-image",
+    "image-editing",
+    "distillation",
+    "dmd",
+    "few-step",
+    "base_model:Qwen/Qwen-Image-2.1",
+    "base_model:adapter:Qwen/Qwen-Image-2.1",
+    "license:other",
+    "region:us"
+  ],
+  "downloads": 16127,
+  "likes": 73,
+  "modelId": "linoyts/Qwen-Image-2.1-DMD2-2steps",
+  "author": "linoyts",
+  "sha": "88455a22d4aae892da41302de1122a560d9fe2dc",
+  "lastModified": "2026-11-02T15:49:45.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "base_model": "Qwen/Qwen-Image-2.1",
+    "license": "other",
+    "license_name": "qwen-research",
+    "license_link": "https://huggingface.co/Qwen/Qwen-Image-2.1/blob/main/LICENSE",
+    "library_name": "diffusers",
+    "pipeline_tag": "image-to-image",
+    "tags": [
+      "lora",
+      "qwen-image",
+      "text-to-image",
+      "image-to-image",
+      "image-editing",
+      "distillation",
+      "dmd",
+      "few-step"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "NOTICE"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "assets/edit_space_examples.png"
+    },
+    {
+      "rfilename": "pytorch_lora_weights.safetensors"
+    },
+    {
+      "rfilename": "pytorch_lora_weights_v1_5.safetensors"
+    }
+  ],
+  "spaces": [
+    "amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "linoyts/qwen-image-2-1-realtime",
+    "Yarl23/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "DirtMud/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "Onise/qwen-image-2-1-realtime",
+    "Shurjoka/qwen-image-2-1-realtime",
+    "priyapandey4/qwen-image-2-1-realtime",
+    "linoyts/Qwen-Image-2.1-WebGPU",
+    "benji/qwen-image-2-1-realtime",
+    "injurylawdog/qwen-image-2-1-realtime",
+    "GHHG10/qwen-image-2-1-realtime",
+    "GTO83/qwen-image-2-1-realtime",
+    "Srecko123/qwen-image-2-1-realtime",
+    "sno-w/qwen-image-2-1-realtime",
+    "sherwin217/Face-Swap-MOSS-Image-Edit-Outpaint-Detail-Enhancer",
+    "Bsbbss12331/qwen-image-2-1-realtime",
+    "Indirii20/qwen-image-2-1-realtime",
+    "Bruxaa/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "STA2000/qwen-image-2-1-realtime",
+    "userdemox/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "Whitechopper/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "biange/qwen-image-2-1-realtime",
+    "userkyw/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "vaistudio/qwen-image-2-1-realtime",
+    "Bndcilds/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "rabbit1000/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "miguelitohuevofrito/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "luckycanucky/fdssvxvxvswe",
+    "wajirab/qwen-image-2-1-realtime",
+    "Shourabhji500/qwen-image-21-uncensored",
+    "BaldurRobofreund/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "vinan0001/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer"
+  ],
+  "createdAt": "2026-10-23T10:46:24.000Z",
+  "usedStorage": 217455272
+}

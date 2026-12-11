@@ -1,0 +1,169 @@
+{
+  "_id": "6ab3812170e946806e50644d",
+  "id": "alibaba-pai/Qwen-Image-2.1-Fun-Controlnet-Union",
+  "private": false,
+  "pipeline_tag": "text-to-image",
+  "library_name": "videox_fun",
+  "tags": [
+    "videox_fun",
+    "controlnet",
+    "controlnet-union",
+    "text-to-image",
+    "image-to-image",
+    "image-inpainting",
+    "license:other",
+    "region:us"
+  ],
+  "downloads": 33683,
+  "likes": 86,
+  "modelId": "alibaba-pai/Qwen-Image-2.1-Fun-Controlnet-Union",
+  "author": "alibaba-pai",
+  "sha": "8a4702014d4dabb5f896fcba917e2ee0a961465f",
+  "lastModified": "2026-09-24T06:02:12.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "other",
+    "license_link": "LICENSE",
+    "license_name": "qwen-research",
+    "library_name": "videox_fun",
+    "tags": [
+      "controlnet",
+      "controlnet-union",
+      "text-to-image",
+      "image-to-image",
+      "image-inpainting"
+    ],
+    "tasks": [
+      "text-to-image-synthesis"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "LICENSE"
+    },
+    {
+      "rfilename": "Qwen-Image-2.1-Fun-Controlnet-Union.safetensors"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "README_zh.md"
+    },
+    {
+      "rfilename": "asset/control_13_00000494.png"
+    },
+    {
+      "rfilename": "asset/control_1_00014291.png"
+    },
+    {
+      "rfilename": "asset/control_2_00001450.png"
+    },
+    {
+      "rfilename": "asset/control_2_00025069.png"
+    },
+    {
+      "rfilename": "asset/control_4_00000931.png"
+    },
+    {
+      "rfilename": "asset/control_4_00003435.png"
+    },
+    {
+      "rfilename": "asset/control_4_00027496.png"
+    },
+    {
+      "rfilename": "asset/control_5_00005389.png"
+    },
+    {
+      "rfilename": "asset/control_6_00009388.png"
+    },
+    {
+      "rfilename": "asset/control_7_00015359.png"
+    },
+    {
+      "rfilename": "asset/control_7_00018303.png"
+    },
+    {
+      "rfilename": "asset/control_7_00034515.png"
+    },
+    {
+      "rfilename": "asset/inpaint_control.jpg"
+    },
+    {
+      "rfilename": "asset/inpaint_mask.png"
+    },
+    {
+      "rfilename": "asset/inpaint_source.png"
+    },
+    {
+      "rfilename": "configuration.json"
+    },
+    {
+      "rfilename": "results/control_13_00000494.png"
+    },
+    {
+      "rfilename": "results/control_1_00014291.png"
+    },
+    {
+      "rfilename": "results/control_2_00001450.png"
+    },
+    {
+      "rfilename": "results/control_2_00025069.png"
+    },
+    {
+      "rfilename": "results/control_4_00000931.png"
+    },
+    {
+      "rfilename": "results/control_4_00003435.png"
+    },
+    {
+      "rfilename": "results/control_4_00027496.png"
+    },
+    {
+      "rfilename": "results/control_5_00005389.png"
+    },
+    {
+      "rfilename": "results/control_6_00009388.png"
+    },
+    {
+      "rfilename": "results/control_7_00015359.png"
+    },
+    {
+      "rfilename": "results/control_7_00018303.png"
+    },
+    {
+      "rfilename": "results/control_7_00034515.png"
+    },
+    {
+      "rfilename": "results/inpaint.png"
+    }
+  ],
+  "spaces": [
+    "RioShiina/ImageGen",
+    "ItNero/ImageGen-32",
+    "Gramlin/ImageGennew",
+    "Dekonstruktio/Fluxus",
+    "Or1290/LP12",
+    "hugging-apps/qwen-image-2-1-controlnet-union-demo",
+    "Gramlin/ImageGen",
+    "shinkinokishin/ImageGen2",
+    "krymwsym4/ImageGen",
+    "DollasAndSpence/LP12",
+    "X-HighVoltage-X/qwen-image-2-1-controlnet-union-demo",
+    "P-ShawsterFR/ImageGen",
+    "TY19980928/My_ImageGen",
+    "MandyDeep/ImageGen",
+    "retroemu98/ImageGen",
+    "Gramlin/Image",
+    "Kanameishi/ImageGen",
+    "qayotik/ImageGen"
+  ],
+  "createdAt": "2026-09-23T07:34:57.000Z",
+  "usedStorage": 7588772101
+}

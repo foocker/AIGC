@@ -1,0 +1,122 @@
+{
+  "_id": "6ab46b54c74e133b1b42bfa8",
+  "id": "madebyollin/texture-fix-vae-for-qwen-image-2.1",
+  "private": false,
+  "library_name": "diffusers",
+  "tags": [
+    "diffusers",
+    "safetensors",
+    "vae",
+    "qwen-image",
+    "arxiv:2410.10733",
+    "base_model:Qwen/Qwen-Image-2.1",
+    "base_model:finetune:Qwen/Qwen-Image-2.1",
+    "license:other",
+    "region:us"
+  ],
+  "downloads": 262220,
+  "likes": 245,
+  "modelId": "madebyollin/texture-fix-vae-for-qwen-image-2.1",
+  "author": "madebyollin",
+  "sha": "9a10df811f183323e4e94d255c18add1924ce340",
+  "lastModified": "2026-10-22T12:52:16.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "other",
+    "license_name": "qwen-research",
+    "license_link": "https://huggingface.co/Qwen/Qwen-Image-2.1/blob/main/LICENSE",
+    "base_model": "Qwen/Qwen-Image-2.1",
+    "library_name": "diffusers",
+    "tags": [
+      "vae",
+      "qwen-image"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "LICENSE"
+    },
+    {
+      "rfilename": "NOTICE"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "config.json"
+    },
+    {
+      "rfilename": "diffusion_pytorch_model.safetensors"
+    },
+    {
+      "rfilename": "fp16_demo.py"
+    },
+    {
+      "rfilename": "images/decode-qwen-image-2.1-vae-full.png"
+    },
+    {
+      "rfilename": "images/decode-qwen-image-2.1-vae-zoomed-1.png"
+    },
+    {
+      "rfilename": "images/decode-qwen-image-2.1-vae-zoomed-2.png"
+    },
+    {
+      "rfilename": "images/decode-qwen-image-2.1-vae.png"
+    },
+    {
+      "rfilename": "images/decode-texture-fix-vae-full.png"
+    },
+    {
+      "rfilename": "images/decode-texture-fix-vae-zoomed-1.png"
+    },
+    {
+      "rfilename": "images/decode-texture-fix-vae-zoomed-2.png"
+    },
+    {
+      "rfilename": "images/decode-texture-fix-vae.png"
+    },
+    {
+      "rfilename": "images/fp16-demo-official-bf16.png"
+    },
+    {
+      "rfilename": "images/fp16-demo-official-fp16.png"
+    },
+    {
+      "rfilename": "images/fp16-demo-texture-fix-fp16.png"
+    },
+    {
+      "rfilename": "images/pnw_meadow_stream_2048.latent.pt"
+    },
+    {
+      "rfilename": "images/rgba_dragon_sticker_1024.latent.pt"
+    },
+    {
+      "rfilename": "texture_fix_vae_for_qwen_image_2.1_bf16.safetensors"
+    }
+  ],
+  "spaces": [
+    "amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "mrfakename/qwen-image-texture-fix-vae",
+    "jesleocizi/qwen-image-21-comfy-zerogpu",
+    "ghjjhv/q21-lab2",
+    "Bndcilds/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "rabbit1000/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "miguelitohuevofrito/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "BaldurRobofreund/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+    "vinan0001/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer"
+  ],
+  "createdAt": "2026-09-24T00:14:12.000Z",
+  "safetensors": {
+    "parameters": {
+      "F32": 337740404
+    },
+    "total": 337740404
+  },
+  "usedStorage": 4093466188
+}

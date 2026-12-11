@@ -1,0 +1,24 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Icon from '../components/Icon.astro';
+import { documents, cases, sections, url } from '../lib/book';
+const route = sections.map((section) => [section.number, section.title, section.id + '/']);
+const groups = [
+  { title: '画质与角色', caption: '01—05', numbers: [1, 2, 3, 4, 5] },
+  { title: '控制与编辑', caption: '06—10', numbers: [6, 7, 8, 9, 10] },
+  { title: '效率与结构', caption: '11—16', numbers: [11, 12, 13, 14, 15, 16] },
+];
+---
+<Layout>
+  <main id="main-content" class="home" data-pagefind-ignore="all">
+    <section class="home-hero">
+      <div class="hero-copy"><p class="eyebrow"><span></span> QWEN-IMAGE / 技术与产品研究</p><h1>理解图像模型，<br /><em>从建模读到应用。</em></h1><p class="hero-description">原始建模、源码复现、训练与部署。<br />再到专项训练，以及产品中的真实任务。</p><div class="hero-actions"><a class="button primary" href={url('modeling/')}>开始阅读 <Icon name="arrow" size={18} /></a><a class="text-link" href="#reading">浏览五条主线 ↓</a></div><p class="hero-note">Qwen-Image 2.1 / 3.0 · 原文资料持续整理</p></div>
+      <aside class="reading-route" aria-label="五条阅读主线"><div class="route-heading"><span>研究结构</span><span class="route-pill">五条主线</span></div><h2>找到你的研究入口</h2><p>原理、工程和产品，分别展开。</p><ol>{route.map(([number, label, href]) => <li><a href={url(href)}><span class="route-number">{number}</span><span>{label}</span><Icon name="arrow" size={16} /></a></li>)}</ol><a class="route-bottom" href={url('start/')}>阅读方法与资料边界 <span aria-hidden="true">↗</span></a></aside>
+    </section>
+    <div class="book-facts"><span><strong>5</strong> 条研究主线</span><span><strong>27</strong> 项技术问题</span><span><strong>{cases.length}</strong> 个专项案例</span><span><strong>22</strong> 个数据入口</span><span class="facts-description">从原理到工程，再到用户任务</span></div>
+    <a id="continue-reading" class="continue-reading" hidden href={url('start/')}><span><small>继续上次的阅读</small><strong data-continue-title></strong></span><span class="continue-progress" data-continue-progress></span><Icon name="arrow" /></a>
+    <section class="chapters-section" id="reading"><div class="section-heading"><div><p class="eyebrow">FIVE PILLARS / 五条主线</p><h2>按研究层次，逐步深入。</h2></div><a class="text-link" href={url('code/source/')}>直接读源码 <Icon name="code" size={16} /></a></div><div class="pillar-grid">{sections.map((section) => <a class="pillar-card" href={url(section.id + '/')}><span class="chapter-number">{section.number}</span><div><h3>{section.title}</h3><p>{section.description}</p><span class="pillar-topics">{section.topics}</span><span class="chapter-time">{documents.filter((doc) => doc.section === section.id).length} 篇资料 · 查看阅读入口</span></div><Icon name="arrow" class="pillar-arrow" size={18} /></a>)}</div></section>
+    <section class="chapters-section case-section" id="cases"><div class="section-heading"><div><p class="eyebrow">04 / 专项训练选题</p><h2>一个问题，一份证据。</h2></div><a class="text-link" href={url('specialization/')}>专项训练主线 <Icon name="arrow" size={16} /></a></div><div class="case-groups">{groups.map((group) => <div class="case-group"><div class="case-group-heading"><h3>{group.title}</h3><span>{group.caption}</span></div><ol>{cases.filter((doc) => group.numbers.includes(doc.number!)).map((doc) => <li><a href={doc.href}><span class="case-number">{String(doc.number).padStart(2, '0')}</span><span class="case-label">{doc.title.split('：')[0]}<small>{doc.description}</small></span><Icon name="arrow" size={15} /></a></li>)}</ol></div>)}</div></section>
+    <section class="resource-band"><div><p class="eyebrow">SOURCE / 留下研究依据</p><h2>原文、数据和源码，随时回看。</h2><p>资料中的结论区分官方披露、作者报告与待验证方案。<br />阅读时可以直接追到原始模型卡或固定版本代码。</p></div><div class="resource-links"><a href={url('research/sources/')}>来源与版本快照 <Icon name="arrow" size={17} /></a><a href={url('theory/problems/') + '#5-公开数据集目录'}>公开数据集目录 <Icon name="arrow" size={17} /></a><a href={url('code/source/')}>浏览 LightX2V 源码 <Icon name="arrow" size={17} /></a><a href={url('files/documents/Qwen-Image%20Technical%20Report.pdf')}>原版技术报告 PDF <Icon name="external" size={15} /></a></div></section>
+  </main>
+</Layout>
