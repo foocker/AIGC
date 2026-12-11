@@ -24,7 +24,9 @@ async function add(source, key, origin = null) {
   }
   const destination = path.join(output, 'files/source', key);
   await mkdir(path.dirname(destination), { recursive: true });
-  await cp(source, destination);
+  // Pages artifacts cannot contain symlinks. Linux upstream checkouts contain
+  // linked scripts, so publish their file contents instead of the link itself.
+  await cp(source, destination, { dereference: true });
   const isText = textExtensions.has(path.extname(source).toLowerCase()) || /^(LICENSE|NOTICE|Dockerfile|Makefile|\.gitignore|\.gitmodules)$/.test(path.basename(source));
   if (isText && info.size <= 2 * 1024 * 1024) items.push({ key, name: path.basename(key), bytes: info.size, scope: key.split('/')[0], original: origin });
 }

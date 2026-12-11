@@ -1,7 +1,5 @@
 # Qwen-Image Astro 阅读器
 
-对应参考项目 `tools/ai-agent-book-readable/web` 的阅读方式，独立运行于 Qwen-Image 目录。所有正文直接读取上一层 Markdown；不复制一套正文到网页工程。
-
 包含分组目录、页内提纲、中文全文搜索、主题/字号调整、阅读进度恢复、代码复制、PDF 入口，以及固定版本源文件浏览。来源材料与代码以静态快照提供，不运行模型或训练代码。
 
 首页与侧栏统一按五条主线组织：原始建模与技术解析、源码复现、训练与部署、专项训练、产品侧。各主线入口来自上一级 `主线/` 目录；综合原稿保留，通过章节链接把不同内容接回所属主线。阅读指南、来源与候选记录放在共用资料入口。
@@ -42,6 +40,18 @@ npm run dev
 
 Windows 也可以运行同目录 `start.ps1`。它检查 Node 版本，默认构建并启动完整阅读站，不改变系统 Node 或原有项目。
 
+## 部署到 GitHub Pages
+
+已配置仓库根目录的工作流 [qwen-image-pages.yml](../../.github/workflows/qwen-image-pages.yml)，只构建和发布本阅读站。
+
+1. 在 GitHub 仓库的 **Settings → Pages → Build and deployment** 中，将 **Source** 设为 **GitHub Actions**。
+2. 提交 `Qwen-image/` 的修改和 `.github/workflows/qwen-image-pages.yml`，然后推送到 `main`。
+3. 在 **Actions → Deploy Qwen-Image reader to Pages** 查看构建和部署结果，也可以通过 **Run workflow** 手动部署。
+
+当前仓库 `foocker/AIGC` 的默认地址为 **https://foocker.github.io/AIGC/**。工作流自动读取 Pages 的站点地址和子路径；导航、中文搜索、PDF 与源码文件都使用同一前缀。更换仓库名或配置自定义域名时，无需改页面链接。
+
+GitHub Actions 会按 `code/upstream.lock.json` 还原两个上游源码仓库，安装网页依赖，执行检查和构建，再发布 `web/dist/`。上游 checkout、`node_modules` 和 `dist` 继续忽略，均不需要提交。
+
 ## 数据来源与组织
 
 - `src/lib/catalog.mjs`：目录、标题、分组、Markdown 路由和相对链接映射。编号专项案例自动加入目录。
@@ -69,7 +79,7 @@ npm run test:browser
 
 浏览器测试使用可用的 Chrome/Edge，或 Playwright 安装的 Chromium。`CHROME_PATH` 可指定浏览器可执行文件。
 
-支持子路径：构建和预览时设置相同的 `BASE_PATH`，例如 `/qwen-image/`。本工程没有配置自动发布；本地启动不会发布到外部网站。
+本地验证部署子路径时，构建和预览设置相同的 `BASE_PATH`（例如 `/AIGC/`）；`SITE_URL` 设置站点域名（例如 `https://foocker.github.io`）。GitHub Pages 工作流会自动传入这两个变量。本地启动仅供预览。
 
 ## 许可
 
