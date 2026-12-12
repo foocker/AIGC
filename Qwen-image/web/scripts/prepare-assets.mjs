@@ -7,7 +7,8 @@ const root = fileURLToPath(new URL('../../', import.meta.url));
 const output = fileURLToPath(new URL('../public/', import.meta.url));
 const lock = JSON.parse(await readFile(path.join(root, 'code/upstream.lock.json'), 'utf8'));
 const items = [];
-const textExtensions = new Set(['.md', '.py', '.yaml', '.yml', '.json', '.jsonl', '.toml', '.txt', '.sh', '.bash', '.ps1', '.mjs', '.js', '.ts', '.html', '.css', '.cpp', '.cc', '.c', '.h', '.hpp', '.cu', '.cuh', '.cmake', '.ini', '.cfg']);
+const textExtensions = new Set(['.md', '.py', '.yaml', '.yml', '.json', '.jsonl', '.toml', '.txt', '.sh', '.bash', '.ps1', '.mjs', '.js', '.ts', '.html', '.css', '.cpp', '.cc', '.c', '.h', '.hpp', '.cu', '.cuh', '.cmake', '.ini', '.cfg', '.lua', '.xmp']);
+const imageExtensions = new Set(['.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg']);
 const ignored = new Set(['.git', 'node_modules', '__pycache__', '.venv', 'web', 'dist', 'output_train', 'output_infer', 'runs', 'weights']);
 const normalize = (value) => value.split(path.sep).join('/');
 const git = (directory, ...args) => execFileSync('git', ['-C', directory, ...args], { encoding: 'utf8', maxBuffer: 12 * 1024 * 1024 }).trim();
@@ -38,7 +39,7 @@ async function research(directory) {
     if (entry.isDirectory()) {
       if (file === path.join(root, 'Qwen-Image-2.1') || file === path.join(root, 'code/upstream')) continue;
       await research(file);
-    } else if (textExtensions.has(path.extname(entry.name).toLowerCase()) || path.extname(entry.name) === '.pdf') {
+    } else if (textExtensions.has(path.extname(entry.name).toLowerCase()) || imageExtensions.has(path.extname(entry.name).toLowerCase()) || path.extname(entry.name) === '.pdf') {
       await add(file, 'research/' + normalize(path.relative(root, file)));
     }
   }

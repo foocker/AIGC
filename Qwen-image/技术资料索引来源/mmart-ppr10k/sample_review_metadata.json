@@ -1,0 +1,63 @@
+{
+  "selected_samples": [
+    "global/1000_1",
+    "global/305_5",
+    "global/9_2"
+  ],
+  "images": [
+    {
+      "sample": "global/1000_1",
+      "file": "before.jpg",
+      "size": [
+        1024,
+        683
+      ],
+      "mode": "RGB"
+    },
+    {
+      "sample": "global/1000_1",
+      "file": "processed.jpg",
+      "size": [
+        1024,
+        683
+      ],
+      "mode": "RGB"
+    },
+    {
+      "sample": "global/305_5",
+      "file": "before.jpg",
+      "size": [
+        680,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "sample": "global/305_5",
+      "file": "processed.jpg",
+      "size": [
+        680,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "sample": "global/9_2",
+      "file": "before.jpg",
+      "size": [
+        682,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "sample": "global/9_2",
+      "file": "processed.jpg",
+      "size": [
+        682,
+        1024
+      ],
+      "mode": "RGB"
+    }
+  ]
+}

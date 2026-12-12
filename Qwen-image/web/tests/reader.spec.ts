@@ -43,6 +43,31 @@ test('all five research tracks have working landing pages and consistent navigat
   }
 });
 
+test('training question IDs stay aligned across the index, answer pages and sidebar', async ({ page }) => {
+  const answers = [
+    ['T01', '预训练图文数据来自哪里、覆盖哪些领域', 'training/data-sources/'],
+    ['T02', '数据清洗与质量控制', 'training/data-quality/'],
+    ['T07', 'RGB/RGBA 与透明边缘训练数据', 'training/matting-data/'],
+    ['T08', '图像编辑三元组如何制作', 'training/editing-data/'],
+    ['T13', '风格、纹理、曝光和修复数据', 'training/retouching-data/'],
+  ];
+  for (const [id, title, route] of answers) {
+    await page.goto('./theory/problems/');
+    const row = page.locator('.prose tr').filter({ has: page.locator('td').getByText(id, { exact: true }) });
+    await expect(row).toHaveCount(1);
+    await expect(row.locator('td').nth(1)).toHaveText(title);
+    const answerHref = new URL(route, new URL('../../', page.url())).pathname;
+    await expect(row.locator('td').nth(4).getByRole('link')).toHaveAttribute('href', answerHref);
+    await row.locator('td').nth(4).getByRole('link').click();
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText(`${id} ${title}`);
+    const sidebarLink = page.locator(`.book-sidebar [data-section="training"] a[href$="${route}"]`);
+    await expect(sidebarLink.locator('.nav-number')).toHaveText(id);
+    await expect(sidebarLink.locator('.nav-number + span')).toHaveText(title);
+    await page.locator('.article-meta').getByRole('link', { name: /查看 Markdown/ }).click();
+    await expect(page).toHaveURL(new RegExp(`file=research%2F${id}_`));
+  }
+});
+
 test('Chinese full text search and keyboard navigation', async ({ page }) => {
   const errors: string[] = [];
   page.on('pageerror', (error) => errors.push(error.message));

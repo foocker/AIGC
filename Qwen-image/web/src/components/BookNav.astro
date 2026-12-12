@@ -10,7 +10,7 @@ const activeSection = documents.find((doc) => doc.id === current)?.section || (c
       <summary><span class="nav-pillar-number">{section.number}</span><a href={url(section.id + '/')} aria-current={current === section.id ? 'page' : undefined}>{section.title}</a><span class="nav-expand" aria-hidden="true">+</span></summary>
       <ol>{documents.filter((doc) => doc.section === section.id && doc.id !== section.id).map((doc) => (
         <li><a href={doc.href} aria-current={doc.id === current ? 'page' : undefined}>
-          <span class="nav-number">{doc.number ? String(doc.number).padStart(2, '0') : '·'}</span><span>{doc.title}</span>
+          <span class="nav-number">{doc.itemId || (doc.number ? String(doc.number).padStart(2, '0') : '·')}</span><span>{doc.itemId ? doc.title.slice(doc.itemId.length).trim() : doc.title}</span>
         </a></li>
       ))}</ol>
     </details>

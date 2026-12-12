@@ -28,7 +28,7 @@ const sourceHref = resolveContentLink('', current.file, import.meta.env.BASE_URL
       {headings.length > 0 && <details class="mobile-toc" data-pagefind-ignore><summary>本页目录 <span aria-hidden="true">⌄</span></summary><Toc headings={headings} /></details>}
       <button class="resume-banner" data-resume-position hidden></button>
       <article data-pagefind-body={archived ? undefined : true} data-pagefind-ignore={archived ? 'all' : undefined}>
-        <header class="article-header"><p class="eyebrow">{section?.title} {current.number ? ` / CASE ${String(current.number).padStart(2, '0')}` : ' / QWEN-IMAGE'}</p><h1 data-pagefind-meta="title">{current.title}</h1><p class="article-deck">{current.description}</p><div class="article-meta"><span>约 {current.minutes} 分钟阅读</span><span aria-hidden="true">·</span><a href={sourceHref} data-pagefind-ignore>查看 Markdown <Icon name="code" size={13} /></a></div></header>
+        <header class="article-header"><p class="eyebrow">{section?.title} {current.itemId || (current.number ? ` / CASE ${String(current.number).padStart(2, '0')}` : ' / QWEN-IMAGE')}</p><h1 data-pagefind-meta="title">{current.title}</h1><p class="article-deck">{current.description}</p><div class="article-meta"><span>约 {current.minutes} 分钟阅读</span><span aria-hidden="true">·</span><a href={sourceHref} data-pagefind-ignore>查看 Markdown <Icon name="code" size={13} /></a></div></header>
         {archived && <aside class="article-notice" aria-label="草稿状态"><strong>尚未人工审校</strong><p>这是技术与产品综合草稿。逐项研究请进入<a href={url('theory/problems/')}>技术问题与资料索引（填写中）</a>，查看研究问题与对应答案。</p></aside>}
         <div class="prose"><Content /></div>
       </article>

@@ -15,7 +15,38 @@ export const sections = [
   { id: 'product', number: '05', title: '产品侧', description: '把模型能力放回用户任务，研究交互、交付与成本。', topics: '场景 · 工作流 · 质量 · 商业验证' },
 ];
 
-const entry = (id, file, title, description, section, number = null) => ({ id, file, title, description, section, number });
+const entry = (id, file, title, description, section, number = null, itemId = '', draft = false) =>
+  ({ id, file, title, description, section, number, itemId, draft });
+
+// The index owns the question titles and selects one Markdown file per answer.
+const indexFile = 'Qwen-Image-2.1与3.0_技术问题与数据资料索引.md';
+const indexText = readFileSync(join(contentRoot, indexFile), 'utf8');
+export const datasetCount = (indexText.match(/^\| D\d+ \|/gm) || []).length;
+const existingRoutes = {
+  T01: 'training/data-sources', T02: 'training/data-quality', T07: 'training/matting-data',
+  T08: 'training/editing-data', T13: 'training/retouching-data',
+};
+const seen = new Set();
+export const questions = indexText.split(/\r?\n/)
+  .filter((line) => /^\|\s*(?:P(?:21|30)-|T)\d+\s*\|/.test(line))
+  .map((line) => {
+    const [, itemId, question, detail, , answer] = line.split('|').map((cell) => cell.trim());
+    if (seen.has(itemId)) throw new Error(`Duplicate question: ${itemId}`);
+    seen.add(itemId);
+    const section = itemId.startsWith('T') ? 'training' : 'modeling';
+    if (/^待填(?:写)?$/.test(answer)) return { itemId, question, section, doc: null };
+    const file = answer?.match(/^\[[^\]]+\]\(([^)]+\.md)\)$/)?.[1];
+    if (!file?.startsWith(itemId + '_')) throw new Error(`Check answer link for ${itemId}: ${answer}`);
+    const title = `${itemId} ${question}`;
+    const heading = readFileSync(join(contentRoot, file), 'utf8').split('\n', 1)[0].trim();
+    if (heading !== '# ' + title) throw new Error(`Expected "# ${title}" in ${file}`);
+    const route = existingRoutes[itemId] || section + '/' + itemId.toLowerCase();
+    const doc = entry(route, file, title, detail, section, null, itemId, answer.includes('初稿'));
+    return { itemId, question, section, doc };
+  });
+const answersFor = (section) => questions.flatMap((q) => q.section === section && q.doc ? [q.doc] : []);
+export const trainingQuestions = questions.filter((q) => q.section === 'training');
+export const modelQuestionCount = questions.length - trainingQuestions.length;
 const caseDescriptions = [
   '从解码器定位棋盘格纹理与 FP16 数值异常。',
   '拆开 LoRA 与采样设置各自带来的变化。',
@@ -48,11 +79,14 @@ const caseDefinitions = caseFiles.map((file) => {
 export const definitions = [
   entry('start', '阅读指南.md', '阅读指南', '沿着五条主线组织问题、代码、训练与产品研究。', 'meta'),
   entry('modeling', '主线/01_原始建模与技术解析.md', '原始建模与技术解析', sections[0].description, 'modeling'),
-  entry('theory/problems', 'Qwen-Image-2.1与3.0_技术问题与数据资料索引.md', '技术问题与资料索引（填写中）', '27 项能力问题、20 项训练主题、22 个数据入口；按条目补充独立答案文件。', 'modeling'),
+  entry('theory/problems', indexFile, '技术问题与资料索引（填写中）', `${modelQuestionCount} 项能力问题、${trainingQuestions.length} 项训练主题、${datasetCount} 个数据入口。每道题对应一份独立文档。`, 'modeling'),
+  ...answersFor('modeling'),
   entry('reproduction', '主线/02_源码复现.md', '源码复现', sections[1].description, 'reproduction'),
   entry('code/integration', 'code/README.md', 'LightX2V 接入', '完整主仓库、浅历史、版本锁定与外层配置。', 'reproduction'),
   entry('code/map', 'code/READING_MAP.md', '从问题定位到代码', '训练、推理、数据预处理与模型适配的阅读入口。', 'reproduction'),
   entry('training', '主线/03_训练与部署.md', '训练与部署', sections[2].description, 'training'),
+  ...answersFor('training'),
+  entry('training/mmart-ppr10k', 'D25_MMArt-PPR10k_指令与修图参数配对.md', 'D25 MMArt-PPR10k：指令与修图参数配对', 'PPR10K 衍生配对、Lightroom 配置、三对审样与使用判断。', 'training', null, 'D25'),
   entry('code/experiments', 'code/experiments/README.md', '实验配置与数据字段', '沿用上游训练入口，独立管理实验。', 'training'),
   entry('research/evaluation', '专项优化案例/评测与数据设计.md', '评测与数据设计', '基线、任务指标、数据划分与训练记录。', 'training'),
   entry('specialization', '主线/04_专项训练.md', '专项训练', sections[3].description, 'specialization'),

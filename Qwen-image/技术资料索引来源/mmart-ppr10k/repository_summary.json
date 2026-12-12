@@ -1,0 +1,63 @@
+{
+  "id": "JarvisArt/MMArt-PPR10k",
+  "sha": "8c36f7408ca5b4e0e9ec92a3fe115191d3beca61",
+  "lastModified": "2025-12-04T13:38:40.000Z",
+  "cardData": {
+    "license": "apache-2.0",
+    "task_categories": [
+      "image-text-to-text",
+      "image-to-image",
+      "image-to-text",
+      "text-to-image"
+    ],
+    "language": [
+      "en"
+    ],
+    "tags": [
+      "Lightroom",
+      "cot",
+      "lua",
+      "xmp"
+    ],
+    "size_categories": [
+      "1K<n<10K"
+    ]
+  },
+  "file_count": 52717,
+  "complete_pair_directories": 4055,
+  "top_level_counts": {
+    "global": 4055
+  },
+  "selected_samples": [
+    "global/1000_1",
+    "global/305_5",
+    "global/9_2"
+  ],
+  "file_name_counts": {
+    ".gitattributes": 1,
+    "README.md": 1,
+    "before.jpg": 4055,
+    "config.lua": 4055,
+    "config.xmp": 4055,
+    "original_expert_cot.txt": 12165,
+    "revised160_expert_cot.txt": 12165,
+    "user_prompt.txt": 12165,
+    "processed.jpg": 4055
+  },
+  "full_manifest_sha256": "85533721c31162b02f43eb20bd581e89a88e99ef33cb2646dee8217e53d58178",
+  "sample_paths": [
+    "global/1000_1/before.jpg",
+    "global/1000_1/config.lua",
+    "global/1000_1/config.xmp",
+    "global/1000_1/en/user_want_long/original_expert_cot.txt",
+    "global/1000_1/en/user_want_long/revised160_expert_cot.txt",
+    "global/1000_1/en/user_want_long/user_prompt.txt",
+    "global/1000_1/en/user_want_middle/original_expert_cot.txt",
+    "global/1000_1/en/user_want_middle/revised160_expert_cot.txt",
+    "global/1000_1/en/user_want_middle/user_prompt.txt",
+    "global/1000_1/en/user_want_short/original_expert_cot.txt",
+    "global/1000_1/en/user_want_short/revised160_expert_cot.txt",
+    "global/1000_1/en/user_want_short/user_prompt.txt",
+    "global/1000_1/processed.jpg"
+  ]
+}

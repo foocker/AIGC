@@ -1,0 +1,135 @@
+{
+  "metadata_url": "https://huggingface.co/api/datasets/JarvisArt/MMArt-PPR10k",
+  "revision": "8c36f7408ca5b4e0e9ec92a3fe115191d3beca61",
+  "files": [
+    {
+      "file": "README.md",
+      "repository_path": "README.md",
+      "url": "https://huggingface.co/datasets/JarvisArt/MMArt-PPR10k/raw/8c36f7408ca5b4e0e9ec92a3fe115191d3beca61/README.md",
+      "accessed": "2026-12-12",
+      "sha256": "00e81b37e54f3a0d818ca0e49b192399c7589323398a42f7d19a024e3c8f703e",
+      "bytes": 1952
+    },
+    {
+      "file": "samples/global/305_5/en/user_want_short/user_prompt.txt",
+      "repository_path": "global/305_5/en/user_want_short/user_prompt.txt",
+      "url": "https://huggingface.co/datasets/JarvisArt/MMArt-PPR10k/raw/8c36f7408ca5b4e0e9ec92a3fe115191d3beca61/global/305_5/en/user_want_short/user_prompt.txt",
+      "accessed": "2026-12-12",
+      "sha256": "cf158998606934ed64a397484437243e3a80254d28adba683273ffb97a0db2ea",
+      "bytes": 90
+    },
+    {
+      "file": "samples/global/1000_1/en/user_want_short/user_prompt.txt",
+      "repository_path": "global/1000_1/en/user_want_short/user_prompt.txt",
+      "url": "https://huggingface.co/datasets/JarvisArt/MMArt-PPR10k/raw/8c36f7408ca5b4e0e9ec92a3fe115191d3beca61/global/1000_1/en/user_want_short/user_prompt.txt",
+      "accessed": "2026-12-12",
+      "sha256": "ca744a088a0ad05c1a8b77d20272c25b21d94dbf51a26bb956fada98e64592cb",
+      "bytes": 93
+    },
+    {
+      "file": "samples/global/305_5/processed.jpg",
+      "repository_path": "global/305_5/processed.jpg",
+      "url": "https://huggingface.co/datasets/JarvisArt/MMArt-PPR10k/resolve/8c36f7408ca5b4e0e9ec92a3fe115191d3beca61/global/305_5/processed.jpg",
+      "accessed": "2026-12-12",
+      "sha256": "dd13ccd6074f05ed20a5617e438c180c2cf192a7b0b8b643fe89cd2f2ef68cd0",
+      "bytes": 324944
+    },
+    {
+      "file": "samples/global/1000_1/processed.jpg",
+      "repository_path": "global/1000_1/processed.jpg",
+      "url": "https://huggingface.co/datasets/JarvisArt/MMArt-PPR10k/resolve/8c36f7408ca5b4e0e9ec92a3fe115191d3beca61/global/1000_1/processed.jpg",
+      "accessed": "2026-12-12",
+      "sha256": "cbbe1e24e13e293733d32eda766e8633ee612c9f7900074be9af6db0767667f9",
+      "bytes": 281479
+    },
+    {
+      "file": "samples/global/1000_1/before.jpg",
+      "repository_path": "global/1000_1/before.jpg",
+      "url": "https://huggingface.co/datasets/JarvisArt/MMArt-PPR10k/resolve/8c36f7408ca5b4e0e9ec92a3fe115191d3beca61/global/1000_1/before.jpg",
+      "accessed": "2026-12-12",
+      "sha256": "7ab4d8b2721fed3c8d529238b7adf02c9ad4bfdf5c3a2a71a8e095152aca5c44",
+      "bytes": 436950
+    },
+    {
+      "file": "samples/global/1000_1/config.lua",
+      "repository_path": "global/1000_1/config.lua",
+      "url": "https://huggingface.co/datasets/JarvisArt/MMArt-PPR10k/raw/8c36f7408ca5b4e0e9ec92a3fe115191d3beca61/global/1000_1/config.lua",
+      "accessed": "2026-12-12",
+      "sha256": "e479b4a420d72484a65fa2d4726b7bcfe940444f559964b78da1d43f6dff30bd",
+      "bytes": 4274
+    },
+    {
+      "file": "samples/global/9_2/en/user_want_short/user_prompt.txt",
+      "repository_path": "global/9_2/en/user_want_short/user_prompt.txt",
+      "url": "https://huggingface.co/datasets/JarvisArt/MMArt-PPR10k/raw/8c36f7408ca5b4e0e9ec92a3fe115191d3beca61/global/9_2/en/user_want_short/user_prompt.txt",
+      "accessed": "2026-12-12",
+      "sha256": "412ed795be2ffa7797284c1d96732c9504beb4fbee145544cd2c230d2ccb2b0c",
+      "bytes": 108
+    },
+    {
+      "file": "samples/global/9_2/processed.jpg",
+      "repository_path": "global/9_2/processed.jpg",
+      "url": "https://huggingface.co/datasets/JarvisArt/MMArt-PPR10k/resolve/8c36f7408ca5b4e0e9ec92a3fe115191d3beca61/global/9_2/processed.jpg",
+      "accessed": "2026-12-12",
+      "sha256": "c114fde82c03110a2c18a9fe4b27b8ac16240c791e99463265a4d052fee53a2d",
+      "bytes": 238853
+    },
+    {
+      "file": "samples/global/9_2/before.jpg",
+      "repository_path": "global/9_2/before.jpg",
+      "url": "https://huggingface.co/datasets/JarvisArt/MMArt-PPR10k/resolve/8c36f7408ca5b4e0e9ec92a3fe115191d3beca61/global/9_2/before.jpg",
+      "accessed": "2026-12-12",
+      "sha256": "5769bc9bd4487bcc6de64d9094b6f1ca229a874f71edcbdc597537e08a863447",
+      "bytes": 391041
+    },
+    {
+      "file": "samples/global/1000_1/config.xmp",
+      "repository_path": "global/1000_1/config.xmp",
+      "url": "https://huggingface.co/datasets/JarvisArt/MMArt-PPR10k/raw/8c36f7408ca5b4e0e9ec92a3fe115191d3beca61/global/1000_1/config.xmp",
+      "accessed": "2026-12-12",
+      "sha256": "78ec5860c5f458793eda51f44d9ec4594909d74310c94dc72017dca6c7077d75",
+      "bytes": 9648
+    },
+    {
+      "file": "samples/global/1000_1/en/user_want_middle/user_prompt.txt",
+      "repository_path": "global/1000_1/en/user_want_middle/user_prompt.txt",
+      "url": "https://huggingface.co/datasets/JarvisArt/MMArt-PPR10k/raw/8c36f7408ca5b4e0e9ec92a3fe115191d3beca61/global/1000_1/en/user_want_middle/user_prompt.txt",
+      "accessed": "2026-12-12",
+      "sha256": "32ae8f19c41530bd39dbb07ddedbe4458093734e91a333f71a278e6efc9d93ba",
+      "bytes": 143
+    },
+    {
+      "file": "samples/global/1000_1/en/user_want_long/user_prompt.txt",
+      "repository_path": "global/1000_1/en/user_want_long/user_prompt.txt",
+      "url": "https://huggingface.co/datasets/JarvisArt/MMArt-PPR10k/raw/8c36f7408ca5b4e0e9ec92a3fe115191d3beca61/global/1000_1/en/user_want_long/user_prompt.txt",
+      "accessed": "2026-12-12",
+      "sha256": "8f6af078852d3c31e6ab75559f216a4c5cd013e9a9c3d8d0c4f5111a614cb1e2",
+      "bytes": 361
+    },
+    {
+      "file": "samples/global/1000_1/en/user_want_short/revised160_expert_cot.txt",
+      "repository_path": "global/1000_1/en/user_want_short/revised160_expert_cot.txt",
+      "url": "https://huggingface.co/datasets/JarvisArt/MMArt-PPR10k/raw/8c36f7408ca5b4e0e9ec92a3fe115191d3beca61/global/1000_1/en/user_want_short/revised160_expert_cot.txt",
+      "accessed": "2026-12-12",
+      "sha256": "db244c240c3e0f3a69cd1746e17c3970205f471346944c256f2ad993ca6632ea",
+      "bytes": 741
+    },
+    {
+      "file": "samples/global/1000_1/en/user_want_short/original_expert_cot.txt",
+      "repository_path": "global/1000_1/en/user_want_short/original_expert_cot.txt",
+      "url": "https://huggingface.co/datasets/JarvisArt/MMArt-PPR10k/raw/8c36f7408ca5b4e0e9ec92a3fe115191d3beca61/global/1000_1/en/user_want_short/original_expert_cot.txt",
+      "accessed": "2026-12-12",
+      "sha256": "314c1be7f071af987bb4e55b14517aebe08dc1925fc65a227a3184298322542a",
+      "bytes": 3575
+    },
+    {
+      "file": "samples/global/305_5/before.jpg",
+      "repository_path": "global/305_5/before.jpg",
+      "url": "https://huggingface.co/datasets/JarvisArt/MMArt-PPR10k/resolve/8c36f7408ca5b4e0e9ec92a3fe115191d3beca61/global/305_5/before.jpg",
+      "accessed": "2026-12-12",
+      "sha256": "6b52f513e0f746022fb146f953a32d1228c73343d1e0e8739711a90aa70f8f58",
+      "bytes": 412383
+    }
+  ],
+  "errors": []
+}

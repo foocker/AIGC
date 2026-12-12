@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/csjliang/PPR10K/master/README.md",
+    "local": "README.md",
+    "accessed": "2026-12-12",
+    "sha256": "62a8d89ff711d68de1d48110dfad3d0e96888be3d216de1133039ce4b2ec5077"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/csjliang/PPR10K/master/docs/dataset_usage.md",
+    "local": "dataset_usage.md",
+    "accessed": "2026-12-12",
+    "sha256": "6858c6c3c1652420cee32987739d59625c802ceb4a9b99a26826fc5f8dc5af4e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/csjliang/PPR10K/master/imgs/motivation.jpg",
+    "local": "motivation.jpg",
+    "accessed": "2026-12-12",
+    "sha256": "a2f6c3b931bc6478b75946ad7b86452964ddeab5c751633914797615ffebbb29"
+  }
+]
