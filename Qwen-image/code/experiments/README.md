@@ -10,7 +10,7 @@
 
 - `model.name: qwen_image_2_1`，以及真实存在的 `pretrained_model_name_or_path`。
 - `data.processor.name`、图像尺寸与参考图缩放。
-- `data.train.data_path` 和 `data.val.data_path`，使用自己的 JSONL 清单绝对路径。
+- `data.train.data_path` 和 `data.val.data_path` 均为列表，填入对应 JSONL 清单的路径。使用绝对路径可避免启动目录变化影响定位。
 - 训练类型、LoRA targets、步数与验证频率。
 - `training.output_dir` 和 `inference.output_dir`，指向外部结果目录。
 - `resume.auto_resume`，避免新任务误接旧任务检查点。
@@ -19,7 +19,7 @@
 
 ## 当前图像加载器的真实字段
 
-以下结构来自固定版本 `ImageDataset._normalize_record`，不是自创中间格式。
+以下字段来自固定版本的 [`ImageDataset._normalize_record`](../upstream/LightX2V/lightx2v_train/lightx2v_train/data/image_dataset.py#L93)。编辑数据的实际目录和清单示例见 [T08](../../T08_高质量图像编辑配对制作.md#从样本目录生成一条训练记录)。
 
 文生图训练记录：
 
@@ -33,7 +33,7 @@
 {"source_images":["sources/001.png"],"target_image":"targets/001.png","prompt":"Change the cup to blue"}
 ```
 
-`source_images` 是列表；图片相对路径以 **JSONL 所在目录**为基准。数据记录可含 `target_height`、`target_width`。其他研究元数据，例如 source、license、group_id，应在外层数据清单中保留；当前加载器不会自动把它们全部传到训练样本。
+`source_images` 是列表。图片可以写绝对路径，或写相对于 **JSONL 所在目录**的路径。`target_height` 和 `target_width` 是可选字段。来源、授权、分组等研究元数据保留在外层数据清单中，常规训练样本只接收加载器映射的字段。
 
 因此 HF 数据集字段如 `src_img/edited_img/edited_prompt_list` 或 `input_png/target_png/caption` 不能直接冒充已经兼容。转换器应写在这里，保留原始数据来源，再输出加载器需要的 JSONL 和图像文件。
 

@@ -6,12 +6,12 @@
 
 ## 本地启动
 
-需要 Node.js **22.23.4 或以上**（Astro 7 要求）。如当前 `node --version` 更旧，请先切换 Node。
+需要 Node.js **22.23.4 或以上**。首次恢复上游源码还需要 Python 3.10+ 和 Git。以下命令从 AIGC 仓库根目录开始。
 
 上游仓库不随本项目提交。首次拉取或换机器时，先恢复 LightX2V 与 Qwen 官方源码（只下载固定版本源码，不下载模型）：
 
 ```bash
-cd tools/AIGC/Qwen-image
+cd Qwen-image
 python code/sync_upstream.py
 cd web
 npm ci
@@ -22,7 +22,7 @@ npm run preview
 源码已在本地时，直接运行：
 
 ```bash
-cd tools/AIGC/Qwen-image/web
+cd Qwen-image/web
 npm ci
 npm run build
 npm run preview
@@ -36,9 +36,9 @@ npm run preview
 npm run dev
 ```
 
-开发模式用于正文热更新；检查全文搜索使用构建后的 preview。站点与已有 AI Agent 阅读器使用不同端口和浏览器存储键。
+开发模式用于预览正文修改。全文搜索请在 `npm run build` 之后用 `npm run preview` 检查。站点与已有 AI Agent 阅读器使用各自的端口和浏览器存储键。
 
-Windows 也可以运行同目录 `start.ps1`。它检查 Node 版本，默认构建并启动完整阅读站，不改变系统 Node 或原有项目。
+Windows 可以在 `web/` 运行 `./start.ps1`。默认构建并启动预览，也可以使用 `-Mode dev` 进入开发模式。使用便携版 Node.js 时可通过 `-NodePath` 指定 `node.exe`。
 
 ## 部署到 GitHub Pages
 
